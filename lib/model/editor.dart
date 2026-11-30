@@ -7,7 +7,7 @@ import 'dart:convert';
 
 import 'package:flutter/services.dart' show rootBundle;
 import 'package:universities_map/model/poi_note.dart';
-import 'package:universities_map/model/universitiies_package_enum.dart';
+import 'package:universities_map/model/universities_package_enum.dart';
 
 class Editor extends StringPropertyChangeNotifier {
   final IDataProvider _dataProvider;
@@ -15,6 +15,7 @@ class Editor extends StringPropertyChangeNotifier {
   final Map<String, Poi> _poisById = {};
   final Map<String, Poi> _frenchPoisById = {};
   final Map<String, Poi> _germanPoisById = {};
+  final Map<String, Poi> _italianPoisById = {};
   Iterable<Poi> get displayedPois => _filteredPois();
 
   UniversitiesPackage _selectedPackage = UniversitiesPackage.general;
@@ -63,6 +64,9 @@ class Editor extends StringPropertyChangeNotifier {
       if (loadGermanData) {
         await _loadDataPackage(UniversitiesPackage.german);
       }
+      if (loadItalianData) {
+        await _loadDataPackage(UniversitiesPackage.italian);
+      }
       await Future.wait([_populateFavorites(), _populateNotes()]);
       return true;
     } catch (e) {
@@ -85,6 +89,10 @@ class Editor extends StringPropertyChangeNotifier {
       case UniversitiesPackage.german:
         assetPath = 'assets/german_universities.json';
         targetMap = _germanPoisById;
+        break;
+      case UniversitiesPackage.italian:
+        assetPath = 'assets/italian_universities.json';
+        targetMap = _italianPoisById;
         break;
     }
     final String response = await rootBundle.loadString(assetPath);
@@ -220,6 +228,9 @@ class Editor extends StringPropertyChangeNotifier {
         break;
       case UniversitiesPackage.german:
         targetMap = _germanPoisById;
+        break;
+      case UniversitiesPackage.italian:
+        targetMap = _italianPoisById;
         break;
     }
     var matchingPois = targetMap.values;

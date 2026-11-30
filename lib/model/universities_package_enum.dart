@@ -1,4 +1,4 @@
-enum UniversitiesPackage { general, french, german }
+enum UniversitiesPackage { general, french, german, italian }
 
 final Map<UniversitiesPackage, Iterable<String>> _packageToCategories = {
   UniversitiesPackage.general: ["All"],
@@ -10,6 +10,7 @@ final Map<UniversitiesPackage, Iterable<String>> _packageToCategories = {
     "Universität",
     "Verwaltungshochschule",
   ],
+  UniversitiesPackage.italian: ["All", "Università", "IST"],
 };
 
 Iterable<String> getPackageCategories(UniversitiesPackage package) {

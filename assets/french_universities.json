@@ -688,8 +688,8 @@
     {
         "id": 10047,
         "type": "engineer",
-        "description": "",
         "title": "École d'ingénieurs du Littoral-Côte-d'Opale",
+        "description": "",
         "location": "50.95130, 1.85870",
         "country": "FR",
         "subjects": [
@@ -2179,9 +2179,9 @@
     {
         "id": 10148,
         "type": "engineer",
-        "location": "43.56030, 1.46810",
         "title": "Université Toulouse III (UPSSITECH)",
         "description": "",
+        "location": "43.56030, 1.46810",
         "country": "FR",
         "subjects": [
             "Automation & Control",
@@ -3951,6 +3951,7 @@
         "id": 10264,
         "type": "university",
         "title": "Université Savoie Mont Blanc - Chambéry",
+        "description": "",
         "location": "45.64800, 5.86400",
         "country": "FR",
         "subjects": [

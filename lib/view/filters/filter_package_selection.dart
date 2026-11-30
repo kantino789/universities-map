@@ -3,7 +3,7 @@ import 'package:property_change_notifier/property_change_notifier.dart';
 import 'package:universities_map/config.dart';
 import 'package:universities_map/l10n/app_localizations.dart';
 import 'package:universities_map/model/editor.dart';
-import 'package:universities_map/model/universitiies_package_enum.dart';
+import 'package:universities_map/model/universities_package_enum.dart';
 
 class FilterPackageSelection extends StatefulWidget {
   const FilterPackageSelection({super.key});
@@ -49,6 +49,17 @@ class _FilterPackageSelectionState extends State<FilterPackageSelection> {
           child: Builder(
             builder: (context) =>
                 Text(AppLocalizations.of(context)!.packageGermany),
+          ),
+        ),
+      );
+    }
+    if (loadItalianData) {
+      packages.add(
+        DropdownMenuItem(
+          value: 3,
+          child: Builder(
+            builder: (context) =>
+                Text(AppLocalizations.of(context)!.packageItaly),
           ),
         ),
       );

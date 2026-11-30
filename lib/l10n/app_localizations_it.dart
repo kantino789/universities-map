@@ -77,6 +77,9 @@ class AppLocalizationsIt extends AppLocalizations {
   String get packageGermany => 'Germania';
 
   @override
+  String get packageItaly => 'Italia';
+
+  @override
   String get resetFilters => 'Reimposta i filtri';
 
   @override

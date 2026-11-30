@@ -22,6 +22,7 @@
   "packageWorld": "Mundo",
   "packageFrance": "França",
   "packageGermany": "Alemanha",
+  "packageItaly": "Itália",
   "resetFilters": "Redefinir filtros",
   "close": "Fechar",
   "mapLoadError": "Não foi possível carregar o mapa:\n{error}",

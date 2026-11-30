@@ -35,6 +35,10 @@
   "@packageGermany": {
     "description": "German university dataset option in the package selector"
   },
+  "packageItaly": "Italy",
+  "@packageItaly": {
+    "description": "Italian university dataset option in the package selector"
+  },
   "resetFilters": "Reset Filters",
   "close": "Close",
   "mapLoadError": "Could not load map:\n{error}",

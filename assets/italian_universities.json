@@ -1,0 +1,3222 @@
+[
+    {
+        "id": 30000,
+        "type": "Università",
+        "title": "Università degli Studi dell’Aquila",
+        "description": "",
+        "location": "42.35042, 13.39954",
+        "country": "IT",
+        "subjects": [
+            "Automation & Control",
+            "Clinical Medicine",
+            "Computer Science & Engineering",
+            "Instruments Science & Technology"
+        ],
+        "website": "https://www.univaq.it/"
+    },
+    {
+        "id": 30001,
+        "type": "Università",
+        "title": "Università degli Studi di Chieti-Pescara \"Gabriele D'Annunzio\"",
+        "description": "",
+        "location": "42.36889, 14.14444",
+        "country": "IT",
+        "subjects": [
+            "Dentistry & Oral Sciences",
+            "Management",
+            "Medical Technology",
+            "Pharmacy & Pharmaceutical Sciences"
+        ],
+        "website": "https://www.unich.it/"
+    },
+    {
+        "id": 30002,
+        "type": "Università",
+        "title": "Università degli Studi di Teramo",
+        "description": "",
+        "location": "42.66571, 13.68816",
+        "country": "IT",
+        "subjects": [
+            "Agricultural Sciences",
+            "Biological Sciences",
+            "Biotechnology",
+            "Communication",
+            "Food Science & Technology",
+            "Law",
+            "Political Sciences",
+            "Veterinary Sciences"
+        ],
+        "website": "https://www.unite.it/"
+    },
+    {
+        "id": 30003,
+        "type": "Università",
+        "title": "Università degli Studi della Basilicata – Potenza e Matera",
+        "description": "",
+        "location": "40.64611, 15.80806",
+        "country": "IT",
+        "subjects": [
+            "Agricultural Sciences",
+            "Biological Sciences",
+            "Biotechnology",
+            "Chemistry",
+            "Civil Engineering",
+            "Computer Science & Engineering",
+            "Earth Sciences",
+            "Ecology",
+            "Economics",
+            "Environmental Science & Engineering",
+            "Food Science & Technology",
+            "Geography",
+            "Mathematics",
+            "Mechanical Engineering",
+            "Pharmacy & Pharmaceutical Sciences"
+        ],
+        "website": "https://portale.unibas.it/site/home.html"
+    },
+    {
+        "id": 30004,
+        "type": "Università",
+        "title": "Università degli Studi di Catanzaro \"Magna Graecia\"",
+        "description": "",
+        "location": "38.86875, 16.58805",
+        "country": "IT",
+        "subjects": [
+            "Biological Sciences",
+            "Biomedical Engineering",
+            "Biotechnology",
+            "Business Administration",
+            "Clinical Medicine",
+            "Computer Science & Engineering",
+            "Dentistry & Oral Sciences",
+            "Economics",
+            "Human Biological Sciences",
+            "Law",
+            "Medical Technology",
+            "Nursing",
+            "Pharmacy & Pharmaceutical Sciences",
+            "Psychology",
+            "Public Administration",
+            "Public Health",
+            "Sociology"
+        ],
+        "website": "https://web.unicz.it/"
+    },
+    {
+        "id": 30005,
+        "type": "Università",
+        "title": "Università della Calabria – Arcavacata di Rende (CS)",
+        "description": "",
+        "location": "39.36389, 16.22639",
+        "country": "IT",
+        "subjects": [
+            "Computer Science & Engineering",
+            "Mechanical Engineering",
+            "Physics",
+            "Telecommunication Engineering",
+            "Water Resources"
+        ],
+        "website": "https://www.unical.it/"
+    },
+    {
+        "id": 30006,
+        "type": "Università",
+        "title": "Università degli Studi di Reggio Calabria \"Mediterranea\"",
+        "description": "",
+        "location": "38.12083, 15.66417",
+        "country": "IT",
+        "subjects": [
+            "Agricultural Sciences",
+            "Automation & Control",
+            "Biotechnology",
+            "Civil Engineering",
+            "Communication",
+            "Computer Science & Engineering",
+            "Ecology",
+            "Economics",
+            "Education",
+            "Electrical & Electronic Engineering",
+            "Energy Science & Engineering",
+            "Environmental Science & Engineering",
+            "Food Science & Technology",
+            "Law",
+            "Management",
+            "Materials Science & Engineering",
+            "Mechanical Engineering",
+            "Robotic Science & Engineering",
+            "Telecommunication Engineering",
+            "Transportation Science & Technology",
+            "Water Resources"
+        ],
+        "website": "https://unirc.it/"
+    },
+    {
+        "id": 30007,
+        "type": "Università",
+        "title": "Università degli Studi “Federico II” – Napoli",
+        "description": "",
+        "location": "40.84735, 14.25722",
+        "country": "IT",
+        "subjects": [
+            "Aerospace Engineering",
+            "Agricultural Sciences",
+            "Civil Engineering",
+            "Dentistry & Oral Sciences",
+            "Marine/Ocean Engineering",
+            "Pharmacy & Pharmaceutical Sciences",
+            "Physics",
+            "Veterinary Sciences"
+        ],
+        "website": "http://www.unina.it/"
+    },
+    {
+        "id": 30008,
+        "type": "Università",
+        "title": "Università degli Studi “L'Orientale” – Napoli",
+        "description": "",
+        "location": "40.84536, 14.25306",
+        "country": "IT",
+        "subjects": [
+            "Communication",
+            "Political Sciences",
+            "Sociology"
+        ],
+        "website": "https://www.unior.it/"
+    },
+    {
+        "id": 30009,
+        "type": "Università",
+        "title": "Università degli Studi “Parthenope” – Napoli",
+        "description": "",
+        "location": "40.83736, 14.25285",
+        "country": "IT",
+        "subjects": [
+            "Artificial Intelligence",
+            "Atmospheric Science",
+            "Biological Sciences",
+            "Biomedical Engineering",
+            "Biotechnology",
+            "Business Administration",
+            "Civil Engineering",
+            "Computer Science & Engineering",
+            "Earth Sciences",
+            "Economics",
+            "Electrical & Electronic Engineering",
+            "Energy Science & Engineering",
+            "Environmental Science & Engineering",
+            "Finance",
+            "Hospitality & Tourism Management",
+            "Human Biological Sciences",
+            "Law",
+            "Management",
+            "Marine/Ocean Engineering",
+            "Mechanical Engineering",
+            "Oceanography",
+            "Public Administration",
+            "Public Health",
+            "Remote Sensing",
+            "Statistics",
+            "Telecommunication Engineering",
+            "Transportation Science & Technology"
+        ],
+        "website": "https://www.uniparthenope.it/"
+    },
+    {
+        "id": 30010,
+        "type": "Università",
+        "title": "Università degli Studi del Sannio – Benevento",
+        "description": "",
+        "location": "41.13039, 14.78114",
+        "country": "IT",
+        "subjects": [
+            "Automation & Control",
+            "Biological Sciences",
+            "Biotechnology",
+            "Business Administration",
+            "Civil Engineering",
+            "Computer Science & Engineering",
+            "Earth Sciences",
+            "Economics",
+            "Electrical & Electronic Engineering",
+            "Energy Science & Engineering",
+            "Environmental Science & Engineering",
+            "Finance",
+            "Law",
+            "Management",
+            "Statistics",
+            "Telecommunication Engineering"
+        ],
+        "website": "https://unisannio.it/"
+    },
+    {
+        "id": 30011,
+        "type": "Università",
+        "title": "Università degli Studi della Campania \"Luigi Vanvitelli” – Caserta",
+        "description": "",
+        "location": "41.07381, 14.33158",
+        "country": "IT",
+        "subjects": [
+            "Biological Sciences",
+            "Civil Engineering",
+            "Clinical Medicine",
+            "Dentistry & Oral Sciences",
+            "Pharmacy & Pharmaceutical Sciences"
+        ],
+        "website": "https://unicampania.it/"
+    },
+    {
+        "id": 30012,
+        "type": "Università",
+        "title": "Università degli Studi di Salerno",
+        "description": "",
+        "location": "40.77111, 14.79111",
+        "country": "IT",
+        "subjects": [
+            "Computer Science & Engineering",
+            "Environmental Science & Engineering",
+            "Food Science & Technology",
+            "Management",
+            "Medical Technology",
+            "Pharmacy & Pharmaceutical Sciences",
+            "Physics",
+            "Telecommunication Engineering"
+        ],
+        "website": "https://www.unisa.it/"
+    },
+    {
+        "id": 30013,
+        "type": "Università",
+        "title": "Università degli Studi di Bologna",
+        "description": "",
+        "location": "44.49681, 11.35247",
+        "country": "IT",
+        "subjects": [
+            "Agricultural Sciences",
+            "Earth Sciences",
+            "Geography",
+            "Law",
+            "Physics",
+            "Public Administration",
+            "Veterinary Sciences",
+            "Water Resources"
+        ],
+        "website": "https://www.unibo.it/"
+    },
+    {
+        "id": 30014,
+        "type": "Università",
+        "title": "Università degli Studi di Ferrara",
+        "description": "",
+        "location": "44.83316, 11.62247",
+        "country": "IT",
+        "subjects": [
+            "Clinical Medicine",
+            "Dentistry & Oral Sciences",
+            "Earth Sciences",
+            "Medical Technology",
+            "Pharmacy & Pharmaceutical Sciences",
+            "Physics"
+        ],
+        "website": "https://www.unife.it/"
+    },
+    {
+        "id": 30015,
+        "type": "Università",
+        "title": "Università degli Studi di Modena e Reggio Emilia",
+        "description": "",
+        "location": "44.64583, 10.92556",
+        "country": "IT",
+        "subjects": [
+            "Biological Sciences",
+            "Clinical Medicine",
+            "Earth Sciences",
+            "Electrical & Electronic Engineering",
+            "Human Biological Sciences",
+            "Management",
+            "Materials Science & Engineering",
+            "Mechanical Engineering",
+            "Psychology",
+            "Public Health"
+        ],
+        "website": "https://www.unimore.it/"
+    },
+    {
+        "id": 30016,
+        "type": "Università",
+        "title": "Università degli Studi di Parma",
+        "description": "",
+        "location": "44.80111, 10.32806",
+        "country": "IT",
+        "subjects": [
+            "Agricultural Sciences",
+            "Biological Sciences",
+            "Civil Engineering",
+            "Dentistry & Oral Sciences",
+            "Earth Sciences",
+            "Ecology",
+            "Food Science & Technology",
+            "Mathematics",
+            "Mechanical Engineering",
+            "Pharmacy & Pharmaceutical Sciences",
+            "Veterinary Sciences"
+        ],
+        "website": "https://www.unipr.it/"
+    },
+    {
+        "id": 30017,
+        "type": "Università",
+        "title": "Università degli Studi di Trieste",
+        "description": "",
+        "location": "45.65861, 13.79333",
+        "country": "IT",
+        "subjects": [
+            "Chemistry",
+            "Dentistry & Oral Sciences",
+            "Earth Sciences",
+            "Mathematics",
+            "Physics"
+        ],
+        "website": "https://www.units.it/"
+    },
+    {
+        "id": 30018,
+        "type": "Università",
+        "title": "Università degli Studi di Udine",
+        "description": "",
+        "location": "46.06306, 13.23556",
+        "country": "IT",
+        "subjects": [
+            "Agricultural Sciences",
+            "Biological Sciences",
+            "Biotechnology",
+            "Business Administration",
+            "Chemistry",
+            "Civil Engineering",
+            "Clinical Medicine",
+            "Communication",
+            "Computer Science & Engineering",
+            "Economics",
+            "Education",
+            "Electrical & Electronic Engineering",
+            "Energy Science & Engineering",
+            "Environmental Science & Engineering",
+            "Finance",
+            "Food Science & Technology",
+            "Law",
+            "Management",
+            "Mathematics",
+            "Mechanical Engineering",
+            "Nursing",
+            "Physics",
+            "Statistics"
+        ],
+        "website": "https://www.uniud.it/"
+    },
+    {
+        "id": 30019,
+        "type": "Università",
+        "title": "Università degli Studi di Roma “La Sapienza”",
+        "description": "",
+        "location": "41.90333, 12.51583",
+        "country": "IT",
+        "subjects": [
+            "Aerospace Engineering",
+            "Automation & Control",
+            "Mathematics",
+            "Mechanical Engineering",
+            "Pharmacy & Pharmaceutical Sciences",
+            "Physics",
+            "Statistics",
+            "Telecommunication Engineering"
+        ],
+        "website": "https://www.uniroma1.it/"
+    },
+    {
+        "id": 30020,
+        "type": "Università",
+        "title": "Università degli Studi di Roma “Tor Vergata”",
+        "description": "",
+        "location": "41.85361, 12.60333",
+        "country": "IT",
+        "subjects": [
+            "Automation & Control",
+            "Biomedical Engineering",
+            "Economics",
+            "Medical Technology",
+            "Nursing",
+            "Pharmacy & Pharmaceutical Sciences",
+            "Physics",
+            "Statistics"
+        ],
+        "website": "http://web.uniroma2.it/"
+    },
+    {
+        "id": 30021,
+        "type": "Università",
+        "title": "Università degli Studi di Roma Tre",
+        "description": "",
+        "location": "41.85778, 12.48000",
+        "country": "IT",
+        "subjects": [
+            "Architecture",
+            "Business Administration",
+            "Civil Engineering",
+            "Computer Science & Engineering",
+            "Economics",
+            "Education",
+            "Engineering",
+            "Law",
+            "Literature",
+            "Mathematics",
+            "Philosophy",
+            "Political Sciences",
+            "Science",
+            "Statistics"
+        ],
+        "website": "https://www.uniroma3.it/"
+    },
+    {
+        "id": 30022,
+        "type": "Università",
+        "title": "Università degli Studi di Roma “Foro Italico\"",
+        "description": "",
+        "location": "41.93389, 12.45639",
+        "country": "IT",
+        "subjects": [
+            "Education",
+            "Human Biological Sciences",
+            "Public Health"
+        ],
+        "website": "http://www.uniroma4.it/"
+    },
+    {
+        "id": 30023,
+        "type": "Università",
+        "title": "Università degli Studi di Cassino e del Lazio Meridionale",
+        "description": "",
+        "location": "41.48833, 13.81667",
+        "country": "IT",
+        "subjects": [
+            "Civil Engineering",
+            "Economics",
+            "Electrical & Electronic Engineering",
+            "Law",
+            "Letters and Philosophy",
+            "Mechanical Engineering"
+        ],
+        "website": "https://www.unicas.it/"
+    },
+    {
+        "id": 30024,
+        "type": "Università",
+        "title": "Università degli Studi della Tuscia – Viterbo",
+        "description": "",
+        "location": "42.42333, 12.09333",
+        "country": "IT",
+        "subjects": [
+            "Agricultural Sciences",
+            "Biological Sciences",
+            "Ecology",
+            "Economics",
+            "Environmental Science & Engineering",
+            "Law",
+            "Modern Languages"
+        ],
+        "website": "https://www.unitus.it/"
+    },
+    {
+        "id": 30025,
+        "type": "Università",
+        "title": "Università degli Studi di Genova",
+        "description": "",
+        "location": "44.41500, 8.92611",
+        "country": "IT",
+        "subjects": [
+            "Biomedical Engineering",
+            "Civil Engineering",
+            "Clinical Medicine",
+            "Dentistry & Oral Sciences",
+            "Human Biological Sciences",
+            "Marine/Ocean Engineering",
+            "Mechanical Engineering",
+            "Medical Technology",
+            "Nursing",
+            "Physics",
+            "Public Health",
+            "Robotic Science & Engineering"
+        ],
+        "website": "https://unige.it/"
+    },
+    {
+        "id": 30026,
+        "type": "Università",
+        "title": "Università degli Studi di Milano “Statale”",
+        "description": "",
+        "location": "45.46000, 9.19444",
+        "country": "IT",
+        "subjects": [
+            "Biotechnology",
+            "Clinical Medicine",
+            "Earth Sciences",
+            "Food Science & Technology",
+            "Pharmacy & Pharmaceutical Sciences",
+            "Physics",
+            "Sociology",
+            "Veterinary Sciences"
+        ],
+        "website": "https://www.unimi.it/"
+    },
+    {
+        "id": 30027,
+        "type": "Università",
+        "title": "Università degli Studi di Milano “Bicocca”",
+        "description": "",
+        "location": "45.51861, 9.21333",
+        "country": "IT",
+        "subjects": [
+            "Clinical Medicine",
+            "Earth Sciences",
+            "Economics",
+            "Energy Science & Engineering",
+            "Mathematics",
+            "Medical Technology",
+            "Nursing",
+            "Pharmacy & Pharmaceutical Sciences",
+            "Physics",
+            "Psychology",
+            "Public Administration",
+            "Public Health",
+            "Remote Sensing",
+            "Statistics"
+        ],
+        "website": "https://www.unimib.it/"
+    },
+    {
+        "id": 30028,
+        "type": "Università",
+        "title": "Politecnico di Milano",
+        "description": "",
+        "location": "45.47806, 9.22722",
+        "country": "IT",
+        "subjects": [
+            "Aerospace Engineering",
+            "Automation & Control",
+            "Biomedical Engineering",
+            "Civil Engineering",
+            "Instruments Science & Technology",
+            "Management",
+            "Mathematics",
+            "Mechanical Engineering",
+            "Robotic Science & Engineering",
+            "Statistics"
+        ],
+        "website": "https://polimi.it/"
+    },
+    {
+        "id": 30029,
+        "type": "Università",
+        "title": "Università degli Studi di Bergamo",
+        "description": "",
+        "location": "45.70417, 9.66250",
+        "country": "IT",
+        "subjects": [
+            "Automation & Control",
+            "Business Administration",
+            "Civil Engineering",
+            "Communication",
+            "Computer Science & Engineering",
+            "Economics",
+            "Education",
+            "Finance",
+            "Hospitality & Tourism Management",
+            "Law",
+            "Management",
+            "Mechanical Engineering",
+            "Psychology",
+            "Robotic Science & Engineering",
+            "Sociology"
+        ],
+        "website": "https://www.unibg.it/"
+    },
+    {
+        "id": 30030,
+        "type": "Università",
+        "title": "Università degli Studi di Brescia",
+        "description": "",
+        "location": "45.53889, 10.22028",
+        "country": "IT",
+        "subjects": [
+            "Clinical Medicine",
+            "Human Biological Sciences",
+            "Management",
+            "Medical Technology",
+            "Pharmacy & Pharmaceutical Sciences"
+        ],
+        "website": "https://www.unibs.it/"
+    },
+    {
+        "id": 30031,
+        "type": "Università",
+        "title": "Università degli Studi di Pavia",
+        "description": "",
+        "location": "45.18667, 9.15583",
+        "country": "IT",
+        "subjects": [
+            "Biological Sciences",
+            "Civil Engineering",
+            "Clinical Medicine",
+            "Earth Sciences",
+            "Human Biological Sciences",
+            "Mathematics",
+            "Pharmacy & Pharmaceutical Sciences",
+            "Physics",
+            "Psychology",
+            "Public Health",
+            "Statistics"
+        ],
+        "website": "https://web.unipv.it/"
+    },
+    {
+        "id": 30032,
+        "type": "Università",
+        "title": "Università degli Studi dell'Insubria – Varese e Como",
+        "description": "",
+        "location": "45.81278, 8.84833",
+        "country": "IT",
+        "subjects": [
+            "Biological Sciences",
+            "Biotechnology",
+            "Business Administration",
+            "Chemistry",
+            "Clinical Medicine",
+            "Communication",
+            "Computer Science & Engineering",
+            "Dentistry & Oral Sciences",
+            "Ecology",
+            "Economics",
+            "Environmental Science & Engineering",
+            "Finance",
+            "Hospitality & Tourism Management",
+            "Human Biological Sciences",
+            "Law",
+            "Management",
+            "Mathematics",
+            "Medical Technology",
+            "Nursing",
+            "Physics",
+            "Public Health"
+        ],
+        "website": "https://www.uninsubria.it/"
+    },
+    {
+        "id": 30033,
+        "type": "Università",
+        "title": "Università Politecnica delle Marche – Ancona",
+        "description": "",
+        "location": "43.61917, 13.51639",
+        "country": "IT",
+        "subjects": [
+            "Agricultural Sciences",
+            "Biological Sciences",
+            "Environmental Science & Engineering",
+            "Food Science & Technology",
+            "Mechanical Engineering"
+        ],
+        "website": "https://www.univpm.it/"
+    },
+    {
+        "id": 30034,
+        "type": "Università",
+        "title": "Università degli Studi di Camerino – Camerino (MC)",
+        "description": "",
+        "location": "43.13556, 13.06833",
+        "country": "IT",
+        "subjects": [
+            "Biological Sciences",
+            "Biotechnology",
+            "Chemistry",
+            "Civil Engineering",
+            "Computer Science & Engineering",
+            "Earth Sciences",
+            "Environmental Science & Engineering",
+            "Law",
+            "Mathematics",
+            "Pharmacy & Pharmaceutical Sciences",
+            "Physics",
+            "Veterinary Sciences"
+        ],
+        "website": "https://www.unicam.it/"
+    },
+    {
+        "id": 30035,
+        "type": "Università",
+        "title": "Università degli Studi di Macerata",
+        "description": "",
+        "location": "43.30028, 13.45333",
+        "country": "IT",
+        "subjects": [
+            "Business Administration",
+            "Communication",
+            "Economics",
+            "Education",
+            "Finance",
+            "Law",
+            "Management",
+            "Political Sciences",
+            "Sociology"
+        ],
+        "website": "https://www.unimc.it/"
+    },
+    {
+        "id": 30036,
+        "type": "Università",
+        "title": "Università degli Studi di Urbino \"Carlo Bo\"",
+        "description": "",
+        "location": "43.72583, 12.63639",
+        "country": "IT",
+        "subjects": [
+            "Biological Sciences",
+            "Biotechnology",
+            "Business Administration",
+            "Communication",
+            "Earth Sciences",
+            "Economics",
+            "Education",
+            "Human Biological Sciences",
+            "Law",
+            "Management",
+            "Mathematics",
+            "Pharmacy & Pharmaceutical Sciences",
+            "Physics",
+            "Political Sciences",
+            "Psychology",
+            "Public Health",
+            "Sociology",
+            "Statistics"
+        ],
+        "website": "https://www.uniurb.it/"
+    },
+    {
+        "id": 30037,
+        "type": "Università",
+        "title": "Università degli Studi del Molise - Campobasso",
+        "description": "",
+        "location": "41.55639, 14.66694",
+        "country": "IT",
+        "subjects": [
+            "Agricultural Sciences",
+            "Biological Sciences",
+            "Biotechnology",
+            "Business Administration",
+            "Civil Engineering",
+            "Clinical Medicine",
+            "Economics",
+            "Education",
+            "Environmental Science & Engineering",
+            "Food Science & Technology",
+            "Law",
+            "Management",
+            "Nursing",
+            "Public Health"
+        ],
+        "website": "https://www2.unimol.it/"
+    },
+    {
+        "id": 30038,
+        "type": "Università",
+        "title": "Università degli Studi di Torino",
+        "description": "",
+        "location": "45.06944, 7.68889",
+        "country": "IT",
+        "subjects": [
+            "Agricultural Sciences",
+            "Business Administration",
+            "Clinical Medicine",
+            "Food Science & Technology",
+            "Law",
+            "Mathematics",
+            "Physics",
+            "Veterinary Sciences"
+        ],
+        "website": "https://www.unito.it/"
+    },
+    {
+        "id": 30039,
+        "type": "Università",
+        "title": "Politecnico di Torino",
+        "description": "",
+        "location": "45.06222, 7.66222",
+        "country": "IT",
+        "subjects": [
+            "Aerospace Engineering",
+            "Automation & Control",
+            "Civil Engineering",
+            "Computer Science & Engineering",
+            "Electrical & Electronic Engineering",
+            "Energy Science & Engineering",
+            "Geography",
+            "Materials Science & Engineering",
+            "Mathematics",
+            "Mechanical Engineering",
+            "Telecommunication Engineering"
+        ],
+        "website": "https://www.polito.it/"
+    },
+    {
+        "id": 30040,
+        "type": "Università",
+        "title": "Università degli Studi del Piemonte Orientale \"Amedeo Avogadro” – Alessandria, Novara e Vercelli",
+        "description": "",
+        "location": "45.32639, 8.42333",
+        "country": "IT",
+        "subjects": [
+            "Clinical Medicine",
+            "Physics"
+        ],
+        "website": "https://www.uniupo.it/it"
+    },
+    {
+        "id": 30041,
+        "type": "Università",
+        "title": "Università degli Studi di Bari \"Aldo Moro\"",
+        "description": "",
+        "location": "41.12083, 16.86833",
+        "country": "IT",
+        "subjects": [
+            "Agricultural Sciences",
+            "Artificial Intelligence",
+            "Dentistry & Oral Sciences",
+            "Food Science & Technology",
+            "Human Biological Sciences",
+            "Mathematics",
+            "Pharmacy & Pharmaceutical Sciences",
+            "Physics",
+            "Veterinary Sciences"
+        ],
+        "website": "https://www.uniba.it/"
+    },
+    {
+        "id": 30042,
+        "type": "Università",
+        "title": "Politecnico di Bari",
+        "description": "",
+        "location": "41.10861, 16.87889",
+        "country": "IT",
+        "subjects": [
+            "Civil Engineering",
+            "Instruments Science & Technology",
+            "Management",
+            "Mechanical Engineering",
+            "Physics"
+        ],
+        "website": "http://www.poliba.it/"
+    },
+    {
+        "id": 30043,
+        "type": "Università",
+        "title": "Università degli Studi di Foggia",
+        "description": "",
+        "location": "41.45833, 15.54583",
+        "country": "IT",
+        "subjects": [
+            "Agricultural Sciences",
+            "Biological Sciences",
+            "Biotechnology",
+            "Business Administration",
+            "Clinical Medicine",
+            "Communication",
+            "Dentistry & Oral Sciences",
+            "Economics",
+            "Education",
+            "Environmental Science & Engineering",
+            "Finance",
+            "Food Science & Technology",
+            "Hospitality & Tourism Management",
+            "Human Biological Sciences",
+            "Law",
+            "Management",
+            "Medical Technology",
+            "Nursing",
+            "Pharmacy & Pharmaceutical Sciences",
+            "Psychology",
+            "Public Health"
+        ],
+        "website": "https://www.unifg.it/it"
+    },
+    {
+        "id": 30044,
+        "type": "Università",
+        "title": "Università degli Studi del Salento – Lecce",
+        "description": "",
+        "location": "40.35417, 18.17083",
+        "country": "IT",
+        "subjects": [
+            "Environmental Science & Engineering",
+            "Instruments Science & Technology",
+            "Mathematics",
+            "Nanoscience & Nanotechnology",
+            "Physics"
+        ],
+        "website": "https://www.unisalento.it/"
+    },
+    {
+        "id": 30045,
+        "type": "Università",
+        "title": "Università degli Studi di Cagliari",
+        "description": "",
+        "location": "39.21833, 9.11556",
+        "country": "IT",
+        "subjects": [
+            "Dentistry & Oral Sciences",
+            "Human Biological Sciences",
+            "Pharmacy & Pharmaceutical Sciences",
+            "Physics"
+        ],
+        "website": "https://unica.it/"
+    },
+    {
+        "id": 30046,
+        "type": "Università",
+        "title": "Università degli Studi di Sassari",
+        "description": "",
+        "location": "40.72639, 8.56333",
+        "country": "IT",
+        "subjects": [
+            "Agricultural Sciences",
+            "Biological Sciences",
+            "Biotechnology",
+            "Business Administration",
+            "Chemistry",
+            "Clinical Medicine",
+            "Communication",
+            "Dentistry & Oral Sciences",
+            "Ecology",
+            "Economics",
+            "Education",
+            "Environmental Science & Engineering",
+            "Finance",
+            "Food Science & Technology",
+            "Hospitality & Tourism Management",
+            "Human Biological Sciences",
+            "Law",
+            "Management",
+            "Medical Technology",
+            "Nursing",
+            "Pharmacy & Pharmaceutical Sciences",
+            "Political Sciences",
+            "Public Health",
+            "Veterinary Sciences"
+        ],
+        "website": "https://www.uniss.it/"
+    },
+    {
+        "id": 30047,
+        "type": "Università",
+        "title": "Università degli Studi di Palermo",
+        "description": "",
+        "location": "38.10583, 13.34889",
+        "country": "IT",
+        "subjects": [
+            "Agricultural Sciences",
+            "Clinical Medicine",
+            "Earth Sciences",
+            "Electrical & Electronic Engineering",
+            "Management",
+            "Mathematics",
+            "Mechanical Engineering",
+            "Medical Technology",
+            "Pharmacy & Pharmaceutical Sciences",
+            "Water Resources"
+        ],
+        "website": "https://www.unipa.it/"
+    },
+    {
+        "id": 30048,
+        "type": "Università",
+        "title": "Università degli Studi di Catania",
+        "description": "",
+        "location": "37.50361, 15.08639",
+        "country": "IT",
+        "subjects": [
+            "Agricultural Sciences",
+            "Biological Sciences",
+            "Clinical Medicine",
+            "Dentistry & Oral Sciences",
+            "Food Science & Technology",
+            "Instruments Science & Technology",
+            "Mathematics",
+            "Pharmacy & Pharmaceutical Sciences",
+            "Physics",
+            "Public Health"
+        ],
+        "website": "https://www.unict.it/"
+    },
+    {
+        "id": 30049,
+        "type": "Università",
+        "title": "Università degli Studi di Messina",
+        "description": "",
+        "location": "38.19083, 15.55139",
+        "country": "IT",
+        "subjects": [
+            "Agricultural Sciences",
+            "Dentistry & Oral Sciences",
+            "Electrical & Electronic Engineering",
+            "Food Science & Technology",
+            "Management",
+            "Medical Technology",
+            "Pharmacy & Pharmaceutical Sciences",
+            "Veterinary Sciences"
+        ],
+        "website": "https://www.unime.it/"
+    },
+    {
+        "id": 30050,
+        "type": "Università",
+        "title": "Università degli Studi di Firenze",
+        "description": "",
+        "location": "43.77778, 11.25889",
+        "country": "IT",
+        "subjects": [
+            "Agricultural Sciences",
+            "Biological Sciences",
+            "Biotechnology",
+            "Clinical Medicine",
+            "Earth Sciences",
+            "Ecology",
+            "Mathematics",
+            "Medical Technology",
+            "Pharmacy & Pharmaceutical Sciences",
+            "Public Health",
+            "Remote Sensing",
+            "Water Resources"
+        ],
+        "website": "https://www.unifi.it/"
+    },
+    {
+        "id": 30051,
+        "type": "Università",
+        "title": "Università degli Studi di Pisa",
+        "description": "",
+        "location": "43.71611, 10.39861",
+        "country": "IT",
+        "subjects": [
+            "Aerospace Engineering",
+            "Agricultural Sciences",
+            "Energy Science & Engineering",
+            "Mathematics",
+            "Pharmacy & Pharmaceutical Sciences",
+            "Physics",
+            "Robotic Science & Engineering",
+            "Telecommunication Engineering",
+            "Veterinary Sciences"
+        ],
+        "website": "https://www.unipi.it/"
+    },
+    {
+        "id": 30052,
+        "type": "Università",
+        "title": "Università degli Studi di Siena",
+        "description": "",
+        "location": "43.31778, 11.33167",
+        "country": "IT",
+        "subjects": [
+            "Biological Sciences",
+            "Dentistry & Oral Sciences",
+            "Economics",
+            "Electrical & Electronic Engineering",
+            "Human Biological Sciences",
+            "Pharmacy & Pharmaceutical Sciences",
+            "Physics",
+            "Political Sciences"
+        ],
+        "website": "https://www.unisi.it/"
+    },
+    {
+        "id": 30053,
+        "type": "Università",
+        "title": "Università per Stranieri di Siena",
+        "description": "",
+        "location": "43.32583, 11.32639",
+        "country": "IT",
+        "subjects": [
+            "Communication",
+            "Education",
+            "Hospitality & Tourism Management",
+            "Political Sciences"
+        ],
+        "website": "https://www.unistrasi.it/"
+    },
+    {
+        "id": 30054,
+        "type": "Università",
+        "title": "Università degli Studi di Trento",
+        "description": "",
+        "location": "46.06639, 11.11944",
+        "country": "IT",
+        "subjects": [
+            "Artificial Intelligence",
+            "Atmospheric Science",
+            "Biological Sciences",
+            "Civil Engineering",
+            "Education",
+            "Physics",
+            "Psychology",
+            "Remote Sensing",
+            "Telecommunication Engineering",
+            "Water Resources"
+        ],
+        "website": "https://www.unitn.it/"
+    },
+    {
+        "id": 30055,
+        "type": "Università",
+        "title": "Università degli Studi di Perugia",
+        "description": "",
+        "location": "43.11583, 12.38722",
+        "country": "IT",
+        "subjects": [
+            "Agricultural Sciences",
+            "Civil Engineering",
+            "Clinical Medicine",
+            "Food Science & Technology",
+            "Instruments Science & Technology",
+            "Pharmacy & Pharmaceutical Sciences",
+            "Physics",
+            "Veterinary Sciences"
+        ],
+        "website": "https://www.unipg.it/"
+    },
+    {
+        "id": 30056,
+        "type": "Università",
+        "title": "Università per Stranieri di Perugia",
+        "description": "",
+        "location": "43.11528, 12.39000",
+        "country": "IT",
+        "subjects": [
+            "Communication",
+            "Education",
+            "Hospitality & Tourism Management",
+            "Political Sciences"
+        ],
+        "website": "https://www.unistrapg.it/"
+    },
+    {
+        "id": 30057,
+        "type": "Università",
+        "title": "Università degli Studi di Venezia “Ca’ Foscari”",
+        "description": "",
+        "location": "45.43444, 12.32667",
+        "country": "IT",
+        "subjects": [
+            "Artificial Intelligence",
+            "Business Administration",
+            "Chemistry",
+            "Computer Science & Engineering",
+            "Economics",
+            "Environmental Science & Engineering",
+            "Finance",
+            "Hospitality & Tourism Management",
+            "Management",
+            "Nanoscience & Nanotechnology",
+            "Political Sciences",
+            "Public Administration",
+            "Sociology",
+            "Statistics"
+        ],
+        "website": "https://unive.it/"
+    },
+    {
+        "id": 30058,
+        "type": "Università",
+        "title": "Università IUAV - Venezia",
+        "description": "",
+        "location": "45.43833, 12.32167",
+        "country": "IT",
+        "subjects": [
+            "Civil Engineering",
+            "Communication",
+            "Environmental Science & Engineering",
+            "Textile Science & Engineering",
+            "Transportation Science & Technology"
+        ],
+        "website": "https://www.iuav.it/it"
+    },
+    {
+        "id": 30059,
+        "type": "Università",
+        "title": "Università degli Studi di Padova",
+        "description": "",
+        "location": "45.40667, 11.87722",
+        "country": "IT",
+        "subjects": [
+            "Aerospace Engineering",
+            "Agricultural Sciences",
+            "Automation & Control",
+            "Biotechnology",
+            "Mathematics",
+            "Medical Technology",
+            "Pharmacy & Pharmaceutical Sciences",
+            "Physics",
+            "Veterinary Sciences",
+            "Water Resources"
+        ],
+        "website": "https://www.unipd.it/"
+    },
+    {
+        "id": 30060,
+        "type": "Università",
+        "title": "Università degli Studi di Verona",
+        "description": "",
+        "location": "45.43528, 11.00222",
+        "country": "IT",
+        "subjects": [
+            "Clinical Medicine",
+            "Education",
+            "Human Biological Sciences",
+            "Management",
+            "Medical Technology",
+            "Psychology",
+            "Public Health"
+        ],
+        "website": "https://www.univr.it/"
+    },
+    {
+        "id": 30061,
+        "type": "Università",
+        "title": "Università della Valle d'Aosta",
+        "description": "",
+        "location": "45.73667, 7.31333",
+        "country": "IT",
+        "subjects": [
+            "Business Administration",
+            "Communication",
+            "Economics",
+            "Education",
+            "Management",
+            "Political Sciences",
+            "Psychology"
+        ],
+        "website": "https://www.univda.it/"
+    },
+    {
+        "id": 30062,
+        "type": "Università",
+        "title": "Libera Università di Bolzano",
+        "description": "",
+        "location": "46.49833, 11.35000",
+        "country": "IT",
+        "subjects": [
+            "Agricultural Sciences",
+            "Automation & Control",
+            "Business Administration",
+            "Communication",
+            "Computer Science & Engineering",
+            "Economics",
+            "Education",
+            "Energy Science & Engineering",
+            "Environmental Science & Engineering",
+            "Food Science & Technology",
+            "Hospitality & Tourism Management",
+            "Management",
+            "Mechanical Engineering"
+        ],
+        "website": "https://www.unibz.it/"
+    },
+    {
+        "id": 30063,
+        "type": "ITS",
+        "title": "ITS Made in Italy - Bergamo",
+        "description": "",
+        "location": "45.69417, 9.66944",
+        "country": "IT",
+        "subjects": [
+            "Business Administration",
+            "Communication",
+            "Management",
+            "Textile Science & Engineering"
+        ],
+        "website": "http://www.fondazioneits.org"
+    },
+    {
+        "id": 30064,
+        "type": "ITS",
+        "title": "ITS Nuove tecnologie della vita - Bergamo",
+        "description": "",
+        "location": "45.69111, 9.66444",
+        "country": "IT",
+        "subjects": [
+            "Biological Sciences",
+            "Biomedical Engineering",
+            "Biotechnology",
+            "Chemical Engineering",
+            "Chemistry",
+            "Medical Technology",
+            "Pharmacy & Pharmaceutical Sciences"
+        ],
+        "website": "http://www.fondazionebiotecnologie.it"
+    },
+    {
+        "id": 30065,
+        "type": "ITS",
+        "title": "ITS Mobilità sostenibile - Bergamo",
+        "description": "",
+        "location": "45.68528, 9.69861",
+        "country": "IT",
+        "subjects": [
+            "Aerospace Engineering",
+            "Automation & Control",
+            "Mechanical Engineering",
+            "Transportation Science & Technology"
+        ],
+        "website": "http://www.itsmobilitasostenibile.it"
+    },
+    {
+        "id": 30066,
+        "type": "ITS",
+        "title": "ITS Machina Lonati - Brescia",
+        "description": "",
+        "location": "45.52556, 10.22333",
+        "country": "IT",
+        "subjects": [
+            "Business Administration",
+            "Communication",
+            "Management",
+            "Textile Science & Engineering"
+        ],
+        "website": "http://www.itsmachinalonati.it"
+    },
+    {
+        "id": 30067,
+        "type": "ITS",
+        "title": "ITS Minoprio - Como",
+        "description": "",
+        "location": "45.73667, 9.07667",
+        "country": "IT",
+        "subjects": [
+            "Agricultural Sciences",
+            "Ecology",
+            "Environmental Science & Engineering",
+            "Food Science & Technology"
+        ],
+        "website": "http://www.fondazioneminoprio.it"
+    },
+    {
+        "id": 30068,
+        "type": "ITS",
+        "title": "ITS Turismo e ospitalità IATH - Como",
+        "description": "",
+        "location": "45.83333, 9.07361",
+        "country": "IT",
+        "subjects": [
+            "Business Administration",
+            "Hospitality & Tourism Management",
+            "Management"
+        ],
+        "website": "http://www.iath.it"
+    },
+    {
+        "id": 30069,
+        "type": "ITS",
+        "title": "ITS Efficienza energetica - Cremona",
+        "description": "",
+        "location": "45.14194, 10.02833",
+        "country": "IT",
+        "subjects": [
+            "Automation & Control",
+            "Civil Engineering",
+            "Electrical & Electronic Engineering",
+            "Energy Science & Engineering",
+            "Environmental Science & Engineering"
+        ],
+        "website": "http://www.itsefficienzaenergetica.it"
+    },
+    {
+        "id": 30070,
+        "type": "ITS",
+        "title": "ITS Agroalimentare - Lodi",
+        "description": "",
+        "location": "45.30278, 9.50083",
+        "country": "IT",
+        "subjects": [
+            "Agricultural Sciences",
+            "Food Science & Technology"
+        ],
+        "website": "http://www.agrorisorse.it"
+    },
+    {
+        "id": 30071,
+        "type": "ITS",
+        "title": "ITS Energia, ambiente e edilizia sostenibile - Monza e Brianza",
+        "description": "",
+        "location": "45.65056, 9.31972",
+        "country": "IT",
+        "subjects": [
+            "Civil Engineering",
+            "Energy Science & Engineering",
+            "Environmental Science & Engineering"
+        ],
+        "website": "http://www.fondazionegreen.org"
+    },
+    {
+        "id": 30072,
+        "type": "ITS",
+        "title": "ITS Sistema casa Rosario Messina - Monza e Brianza",
+        "description": "",
+        "location": "45.67667, 9.15667",
+        "country": "IT",
+        "subjects": [
+            "Civil Engineering",
+            "Management",
+            "Materials Science & Engineering"
+        ],
+        "website": "http://www.poloformativo-legnoarredo.it"
+    },
+    {
+        "id": 30073,
+        "type": "ITS",
+        "title": "ITS Angelo Rizzoli ICT - Milano",
+        "description": "",
+        "location": "45.50917, 9.24528",
+        "country": "IT",
+        "subjects": [
+            "Artificial Intelligence",
+            "Communication",
+            "Computer Science & Engineering",
+            "Telecommunication Engineering"
+        ],
+        "website": "http://www.itsrizzoli.it"
+    },
+    {
+        "id": 30074,
+        "type": "ITS",
+        "title": "ITS Cantieri dell'arte - Milano",
+        "description": "",
+        "location": "45.45194, 9.16694",
+        "country": "IT",
+        "subjects": [
+            "Civil Engineering",
+            "Materials Science & Engineering"
+        ],
+        "website": "https://www.itscantieridellarte.it"
+    },
+    {
+        "id": 30075,
+        "type": "ITS",
+        "title": "ITS Meccanica e meccatronica - Milano",
+        "description": "",
+        "location": "45.53444, 9.23611",
+        "country": "IT",
+        "subjects": [
+            "Automation & Control",
+            "Electrical & Electronic Engineering",
+            "Mechanical Engineering",
+            "Robotic Science & Engineering"
+        ],
+        "website": "http://www.itslombardiameccatronica.it"
+    },
+    {
+        "id": 30076,
+        "type": "ITS",
+        "title": "ITS InnovaProfessioni - Milano",
+        "description": "",
+        "location": "45.47444, 9.20556",
+        "country": "IT",
+        "subjects": [
+            "Business Administration",
+            "Hospitality & Tourism Management",
+            "Management"
+        ],
+        "website": "http://www.innovaturismo.org"
+    },
+    {
+        "id": 30077,
+        "type": "ITS",
+        "title": "ITS Tech Talent Factory - Milano",
+        "description": "",
+        "location": "45.48944, 9.20361",
+        "country": "IT",
+        "subjects": [
+            "Artificial Intelligence",
+            "Computer Science & Engineering"
+        ],
+        "website": "http://www.itstechtalentfactory.it"
+    },
+    {
+        "id": 30078,
+        "type": "ITS",
+        "title": "ITS Pavia Città della formazione - Pavia",
+        "description": "",
+        "location": "45.20333, 9.16833",
+        "country": "IT",
+        "subjects": [
+            "Business Administration",
+            "Hospitality & Tourism Management",
+            "Management"
+        ],
+        "website": "http://www.paviacittadellaformazione.it"
+    },
+    {
+        "id": 30079,
+        "type": "ITS",
+        "title": "ITS Trasporti e logistica intermodale - Varese",
+        "description": "",
+        "location": "45.63528, 8.70778",
+        "country": "IT",
+        "subjects": [
+            "Aerospace Engineering",
+            "Management",
+            "Transportation Science & Technology"
+        ],
+        "website": "http://www.itslombardomobilita.it"
+    },
+    {
+        "id": 30080,
+        "type": "ITS",
+        "title": "ITS Informazione e comunicazione - Varese",
+        "description": "",
+        "location": "45.61194, 8.85556",
+        "country": "IT",
+        "subjects": [
+            "Artificial Intelligence",
+            "Communication",
+            "Computer Science & Engineering",
+            "Telecommunication Engineering"
+        ],
+        "website": "http://www.itsincom.it"
+    },
+    {
+        "id": 30081,
+        "type": "ITS",
+        "title": "ITS Agroalimentare sostenibile - Mantova",
+        "description": "",
+        "location": "45.14833, 10.78500",
+        "country": "IT",
+        "subjects": [
+            "Agricultural Sciences",
+            "Environmental Science & Engineering",
+            "Food Science & Technology"
+        ],
+        "website": "http://www.itsagroalimentaremn.it/"
+    },
+    {
+        "id": 30082,
+        "type": "ITS",
+        "title": "ITS Agroalimentare - Sondrio",
+        "description": "",
+        "location": "46.17111, 9.86944",
+        "country": "IT",
+        "subjects": [
+            "Agricultural Sciences",
+            "Food Science & Technology"
+        ],
+        "website": "http://www.cnpiazzisondrio.gov.it"
+    },
+    {
+        "id": 30083,
+        "type": "ITS",
+        "title": "ITS Academy of Management for Made in Italy (AMMI)",
+        "description": "",
+        "location": "45.53889, 10.22028",
+        "country": "IT",
+        "subjects": [
+            "Business Administration",
+            "Management"
+        ],
+        "website": "http://www.ammi.education.it/"
+    },
+    {
+        "id": 30084,
+        "type": "ITS",
+        "title": "ITS Academy Leading Generation",
+        "description": "",
+        "location": "45.46833, 9.18167",
+        "country": "IT",
+        "subjects": [
+            "Business Administration",
+            "Communication",
+            "Management"
+        ],
+        "website": "http://www.lga-its.eu/"
+    },
+    {
+        "id": 30085,
+        "type": "ITS",
+        "title": "ITS SYMPOSIUM",
+        "description": "",
+        "location": "45.62639, 10.02333",
+        "country": "IT",
+        "subjects": [
+            "Agricultural Sciences",
+            "Food Science & Technology",
+            "Hospitality & Tourism Management"
+        ],
+        "website": "http://www.accademiasymposium.it/"
+    },
+    {
+        "id": 30086,
+        "type": "ITS",
+        "title": "ITS I-CREA Academy",
+        "description": "",
+        "location": "45.46417, 9.19000",
+        "country": "IT",
+        "subjects": [
+            "Business Administration",
+            "Communication",
+            "Management"
+        ],
+        "website": "http://www.fondazioneicrea.it/"
+    },
+    {
+        "id": 30087,
+        "type": "ITS",
+        "title": "ITS Leonardo Academy",
+        "description": "",
+        "location": "45.69417, 9.66944",
+        "country": "IT",
+        "subjects": [
+            "Automation & Control",
+            "Computer Science & Engineering",
+            "Mechanical Engineering"
+        ],
+        "website": "https://itsleonardoacademy.it/"
+    },
+    {
+        "id": 30088,
+        "type": "ITS",
+        "title": "ITS ICT J.F. Kennedy - Pordenone",
+        "description": "",
+        "location": "45.95222, 12.66056",
+        "country": "IT",
+        "subjects": [
+            "Artificial Intelligence",
+            "Communication",
+            "Computer Science & Engineering",
+            "Telecommunication Engineering"
+        ],
+        "website": "http://www.tecnicosuperiorekennedy.it"
+    },
+    {
+        "id": 30089,
+        "type": "ITS",
+        "title": "ITS Alessandro Volta - Trieste",
+        "description": "",
+        "location": "45.65861, 13.82667",
+        "country": "IT",
+        "subjects": [
+            "Biomedical Engineering",
+            "Biotechnology",
+            "Computer Science & Engineering",
+            "Instruments Science & Technology",
+            "Medical Technology"
+        ],
+        "website": "http://www.itsvolta.it"
+    },
+    {
+        "id": 30090,
+        "type": "ITS",
+        "title": "ITS Accademia nautica dell'Adriatico - Trieste",
+        "description": "",
+        "location": "45.64750, 13.76333",
+        "country": "IT",
+        "subjects": [
+            "Marine/Ocean Engineering",
+            "Transportation Science & Technology"
+        ],
+        "website": "http://www.accademianautica.it"
+    },
+    {
+        "id": 30091,
+        "type": "ITS",
+        "title": "ITS Meccanica e aeronautica - Udine",
+        "description": "",
+        "location": "46.07111, 13.24667",
+        "country": "IT",
+        "subjects": [
+            "Aerospace Engineering",
+            "Automation & Control",
+            "Mechanical Engineering"
+        ],
+        "website": "http://www.itsmalignani.it"
+    },
+    {
+        "id": 30092,
+        "type": "ITS",
+        "title": "ITS RED Efficienza energetica e bioedilizia - Padova",
+        "description": "",
+        "location": "45.41444, 11.90833",
+        "country": "IT",
+        "subjects": [
+            "Civil Engineering",
+            "Energy Science & Engineering",
+            "Environmental Science & Engineering"
+        ],
+        "website": "http://www.itsred.it"
+    },
+    {
+        "id": 30093,
+        "type": "ITS",
+        "title": "ITS Moda e calzatura - Padova",
+        "description": "",
+        "location": "45.39833, 11.88833",
+        "country": "IT",
+        "subjects": [
+            "Business Administration",
+            "Management",
+            "Textile Science & Engineering"
+        ],
+        "website": "http://www.itscosmo.it"
+    },
+    {
+        "id": 30094,
+        "type": "ITS",
+        "title": "ITS Agroalimentare e vitivinicolo - Treviso",
+        "description": "",
+        "location": "45.88556, 12.29667",
+        "country": "IT",
+        "subjects": [
+            "Agricultural Sciences",
+            "Food Science & Technology"
+        ],
+        "website": "http://www.itsagroalimentareveneto.com"
+    },
+    {
+        "id": 30095,
+        "type": "ITS",
+        "title": "ITS Turismo Jesolo - Venezia",
+        "description": "",
+        "location": "45.51500, 12.64167",
+        "country": "IT",
+        "subjects": [
+            "Business Administration",
+            "Hospitality & Tourism Management",
+            "Management"
+        ],
+        "website": "http://www.itsturismo.it"
+    },
+    {
+        "id": 30096,
+        "type": "ITS",
+        "title": "ITS Marco Polo - Venezia",
+        "description": "",
+        "location": "45.44167, 12.31333",
+        "country": "IT",
+        "subjects": [
+            "Management",
+            "Marine/Ocean Engineering",
+            "Transportation Science & Technology"
+        ],
+        "website": "http://www.itsmarcopolo.it"
+    },
+    {
+        "id": 30097,
+        "type": "ITS",
+        "title": "ITS Meccatronico - Vicenza",
+        "description": "",
+        "location": "45.54167, 11.51667",
+        "country": "IT",
+        "subjects": [
+            "Automation & Control",
+            "Electrical & Electronic Engineering",
+            "Mechanical Engineering",
+            "Robotic Science & Engineering"
+        ],
+        "website": "http://www.itsmeccatronico.it"
+    },
+    {
+        "id": 30098,
+        "type": "ITS",
+        "title": "ITS Mobilità sostenibile e logistica - Verona",
+        "description": "",
+        "location": "45.42667, 10.97833",
+        "country": "IT",
+        "subjects": [
+            "Management",
+            "Transportation Science & Technology"
+        ],
+        "website": "http://www.itslogistica.it"
+    },
+    {
+        "id": 30099,
+        "type": "ITS",
+        "title": "ITS Sistema moda, tessile, abbigliamento - Biella",
+        "description": "",
+        "location": "45.56556, 8.05333",
+        "country": "IT",
+        "subjects": [
+            "Management",
+            "Materials Science & Engineering",
+            "Textile Science & Engineering"
+        ],
+        "website": "http://www.its-tessileabbigliamentomoda.it"
+    },
+    {
+        "id": 30100,
+        "type": "ITS",
+        "title": "ITS Agroalimentare - Cuneo",
+        "description": "",
+        "location": "44.66167, 7.65667",
+        "country": "IT",
+        "subjects": [
+            "Agricultural Sciences",
+            "Food Science & Technology"
+        ],
+        "website": "http://www.its-agroalimentarepiemonte.it"
+    },
+    {
+        "id": 30101,
+        "type": "ITS",
+        "title": "ITS ICT - Torino",
+        "description": "",
+        "location": "45.06722, 7.65639",
+        "country": "IT",
+        "subjects": [
+            "Artificial Intelligence",
+            "Computer Science & Engineering",
+            "Telecommunication Engineering"
+        ],
+        "website": "http://www.its-ictpiemonte.it"
+    },
+    {
+        "id": 30102,
+        "type": "ITS",
+        "title": "ITS Aerospazio e meccatronica - Torino",
+        "description": "",
+        "location": "45.07583, 7.57111",
+        "country": "IT",
+        "subjects": [
+            "Aerospace Engineering",
+            "Automation & Control",
+            "Mechanical Engineering",
+            "Robotic Science & Engineering"
+        ],
+        "website": "http://www.its-aerospaziopiemonte.it"
+    },
+    {
+        "id": 30103,
+        "type": "ITS",
+        "title": "ITS Biotecnologie e scienze della vita - Torino",
+        "description": "",
+        "location": "45.09361, 7.47222",
+        "country": "IT",
+        "subjects": [
+            "Biological Sciences",
+            "Biomedical Engineering",
+            "Biotechnology",
+            "Human Biological Sciences",
+            "Medical Technology"
+        ],
+        "website": "http://www.its-biotecnologiepiemonte.it"
+    },
+    {
+        "id": 30104,
+        "type": "ITS",
+        "title": "ITS Energia ecosostenibile - Torino",
+        "description": "",
+        "location": "45.05111, 7.66944",
+        "country": "IT",
+        "subjects": [
+            "Energy Science & Engineering",
+            "Environmental Science & Engineering"
+        ],
+        "website": "http://www.its-energiapiemonte.it"
+    },
+    {
+        "id": 30105,
+        "type": "ITS",
+        "title": "ITS Turismo e attività culturali - Torino",
+        "description": "",
+        "location": "45.07083, 7.68556",
+        "country": "IT",
+        "subjects": [
+            "Business Administration",
+            "Hospitality & Tourism Management",
+            "Management"
+        ],
+        "website": "http://www.its-turismopiemonte.it"
+    },
+    {
+        "id": 30106,
+        "type": "ITS",
+        "title": "ITS ICT - Genova",
+        "description": "",
+        "location": "44.40778, 8.93389",
+        "country": "IT",
+        "subjects": [
+            "Artificial Intelligence",
+            "Computer Science & Engineering",
+            "Telecommunication Engineering"
+        ],
+        "website": "https://www.accademiadigitaleliguria.it/"
+    },
+    {
+        "id": 30107,
+        "type": "ITS",
+        "title": "ITS Accademia italiana della marina mercantile - Genova",
+        "description": "",
+        "location": "44.41417, 8.92694",
+        "country": "IT",
+        "subjects": [
+            "Marine/Ocean Engineering",
+            "Transportation Science & Technology"
+        ],
+        "website": "http://www.accademiamarinamercantile.it/"
+    },
+    {
+        "id": 30108,
+        "type": "ITS",
+        "title": "ITS Meccanico/Navalmeccanico - La Spezia",
+        "description": "",
+        "location": "44.10250, 9.82444",
+        "country": "IT",
+        "subjects": [
+            "Marine/Ocean Engineering",
+            "Mechanical Engineering"
+        ],
+        "website": "http://www.itslaspezia.it/"
+    },
+    {
+        "id": 30109,
+        "type": "ITS",
+        "title": "ITS Turismo Liguria - Genova",
+        "description": "",
+        "location": "44.40556, 8.94639",
+        "country": "IT",
+        "subjects": [
+            "Business Administration",
+            "Hospitality & Tourism Management",
+            "Management"
+        ],
+        "website": "http://www.itsturismoliguria.it"
+    },
+    {
+        "id": 30110,
+        "type": "ITS",
+        "title": "ITS Efficienza energetica - Savona",
+        "description": "",
+        "location": "44.30806, 8.48139",
+        "country": "IT",
+        "subjects": [
+            "Energy Science & Engineering",
+            "Environmental Science & Engineering"
+        ],
+        "website": "http://www.its-savona.it/"
+    },
+    {
+        "id": 30111,
+        "type": "ITS",
+        "title": "ITS Accademia Ligure Agroalimentare - Imperia",
+        "description": "",
+        "location": "43.88917, 8.03972",
+        "country": "IT",
+        "subjects": [
+            "Agricultural Sciences",
+            "Food Science & Technology"
+        ],
+        "website": "http://www.itsagroalimentare.liguria.it"
+    },
+    {
+        "id": 30112,
+        "type": "ITS",
+        "title": "ITS Meccanica, motoristica e packaging - Bologna",
+        "description": "",
+        "location": "44.50583, 11.30056",
+        "country": "IT",
+        "subjects": [
+            "Automation & Control",
+            "Mechanical Engineering",
+            "Robotic Science & Engineering"
+        ],
+        "website": "http://www.itsmaker.it"
+    },
+    {
+        "id": 30113,
+        "type": "ITS",
+        "title": "ITS Industrie Creative - Forlì Cesena",
+        "description": "",
+        "location": "44.13917, 12.24306",
+        "country": "IT",
+        "subjects": [
+            "Communication",
+            "Computer Science & Engineering"
+        ],
+        "website": "http://www.fitstic.it/"
+    },
+    {
+        "id": 30114,
+        "type": "ITS",
+        "title": "ITS Territorio, energia, costruire - Ferrara",
+        "description": "",
+        "location": "44.83556, 11.61972",
+        "country": "IT",
+        "subjects": [
+            "Civil Engineering",
+            "Energy Science & Engineering",
+            "Environmental Science & Engineering"
+        ],
+        "website": "http://www.itstec.it"
+    },
+    {
+        "id": 30115,
+        "type": "ITS",
+        "title": "ITS Nuove tecnologie della vita - Modena",
+        "description": "",
+        "location": "44.88583, 11.06639",
+        "country": "IT",
+        "subjects": [
+            "Biomedical Engineering",
+            "Medical Technology"
+        ],
+        "website": "http://www.its-mirandola-biomedicale.it"
+    },
+    {
+        "id": 30116,
+        "type": "ITS",
+        "title": "ITS Mobilità sostenibile e logistica - Piacenza",
+        "description": "",
+        "location": "45.05222, 9.69306",
+        "country": "IT",
+        "subjects": [
+            "Management",
+            "Transportation Science & Technology"
+        ],
+        "website": "http://www.itspiacenza.it"
+    },
+    {
+        "id": 30117,
+        "type": "ITS",
+        "title": "ITS Tech & Food - Parma",
+        "description": "",
+        "location": "44.76528, 10.31556",
+        "country": "IT",
+        "subjects": [
+            "Agricultural Sciences",
+            "Food Science & Technology"
+        ],
+        "website": "http://www.itsparma.it"
+    },
+    {
+        "id": 30118,
+        "type": "ITS",
+        "title": "ITS Turismo e benessere - Rimini",
+        "description": "",
+        "location": "44.06083, 12.56639",
+        "country": "IT",
+        "subjects": [
+            "Business Administration",
+            "Hospitality & Tourism Management",
+            "Management"
+        ],
+        "website": "http://www.its-rimini-turismoebenessere.it/"
+    },
+    {
+        "id": 30119,
+        "type": "ITS",
+        "title": "ITS M.I.T.A. Made in Italy Tuscany Academy - Firenze",
+        "description": "",
+        "location": "43.76583, 11.19639",
+        "country": "IT",
+        "subjects": [
+            "Business Administration",
+            "Management",
+            "Textile Science & Engineering"
+        ],
+        "website": "http://www.mitacademy.it"
+    },
+    {
+        "id": 30120,
+        "type": "ITS",
+        "title": "ITS TAB Turismo arte e beni culturali",
+        "description": "",
+        "location": "43.77667, 11.25556",
+        "country": "IT",
+        "subjects": [
+            "Business Administration",
+            "Hospitality & Tourism Management",
+            "Management"
+        ],
+        "website": "https://www.fondazionetab.it/"
+    },
+    {
+        "id": 30121,
+        "type": "ITS",
+        "title": "ITS E.A.T. Eccellenza Agroalimentare Toscana - Grosseto",
+        "description": "",
+        "location": "42.76333, 11.11361",
+        "country": "IT",
+        "subjects": [
+            "Agricultural Sciences",
+            "Food Science & Technology"
+        ],
+        "website": "http://www.fondazione-eat.it"
+    },
+    {
+        "id": 30122,
+        "type": "ITS",
+        "title": "ITS Manutenzione industriale - Livorno",
+        "description": "",
+        "location": "43.78833, 11.23333",
+        "country": "IT",
+        "subjects": [
+            "Automation & Control",
+            "Mechanical Engineering"
+        ],
+        "website": "http://www.itsprime.it"
+    },
+    {
+        "id": 30123,
+        "type": "ITS",
+        "title": "ITS ISYL Italian Super Yacht Life - Lucca",
+        "description": "",
+        "location": "43.86667, 10.23333",
+        "country": "IT",
+        "subjects": [
+            "Marine/Ocean Engineering",
+            "Transportation Science & Technology"
+        ],
+        "website": "http://www.isyl.it"
+    },
+    {
+        "id": 30124,
+        "type": "ITS",
+        "title": "ITS Energia e ambiente - Siena",
+        "description": "",
+        "location": "43.41833, 11.12556",
+        "country": "IT",
+        "subjects": [
+            "Energy Science & Engineering",
+            "Environmental Science & Engineering"
+        ],
+        "website": "http://www.its-energiaeambiente.it"
+    },
+    {
+        "id": 30125,
+        "type": "ITS",
+        "title": "ITS Nuove tecnologie della vita - Siena",
+        "description": "",
+        "location": "43.33222, 11.31833",
+        "country": "IT",
+        "subjects": [
+            "Biomedical Engineering",
+            "Biotechnology",
+            "Medical Technology"
+        ],
+        "website": "http://www.itsvita.it"
+    },
+    {
+        "id": 30126,
+        "type": "ITS",
+        "title": "ITS Accademia Tecnologica Edilizia A.T.E.",
+        "description": "",
+        "location": "43.77667, 11.24667",
+        "country": "IT",
+        "subjects": [
+            "Civil Engineering"
+        ],
+        "website": "https://www.accademiaedilizia.it"
+    },
+    {
+        "id": 30127,
+        "type": "ITS",
+        "title": "ITS Prodigi ICT",
+        "description": "",
+        "location": "43.71556, 10.94667",
+        "country": "IT",
+        "subjects": [
+            "Computer Science & Engineering"
+        ],
+        "website": "https://www.itsprodigi.it/"
+    },
+    {
+        "id": 30128,
+        "type": "ITS",
+        "title": "ITS Efficienza energetica - Ancona",
+        "description": "",
+        "location": "43.33833, 12.90556",
+        "country": "IT",
+        "subjects": [
+            "Energy Science & Engineering",
+            "Environmental Science & Engineering"
+        ],
+        "website": "http://www.itsenergia.it"
+    },
+    {
+        "id": 30129,
+        "type": "ITS",
+        "title": "ITS Made in Italy - Fermo",
+        "description": "",
+        "location": "43.25556, 13.72667",
+        "country": "IT",
+        "subjects": [
+            "Materials Science & Engineering",
+            "Textile Science & Engineering"
+        ],
+        "website": "http://www.itsmodacalzature.it"
+    },
+    {
+        "id": 30130,
+        "type": "ITS",
+        "title": "ITS Made in Italy - Recanati",
+        "description": "",
+        "location": "43.40333, 13.54833",
+        "country": "IT",
+        "subjects": [
+            "Business Administration",
+            "Management"
+        ],
+        "website": "http://www.fondazioneitsrecanati.it"
+    },
+    {
+        "id": 30131,
+        "type": "ITS",
+        "title": "ITS Turismo e beni culturali - Pesaro Urbino",
+        "description": "",
+        "location": "43.84167, 13.01667",
+        "country": "IT",
+        "subjects": [
+            "Business Administration",
+            "Hospitality & Tourism Management",
+            "Management"
+        ],
+        "website": "http://www.itsturismomarche.it"
+    },
+    {
+        "id": 30132,
+        "type": "ITS",
+        "title": "ITS Umbria made in Italy - Perugia",
+        "description": "",
+        "location": "43.09667, 12.37333",
+        "country": "IT",
+        "subjects": [
+            "Business Administration",
+            "Management"
+        ],
+        "website": "http://www.itsumbria.it"
+    },
+    {
+        "id": 30133,
+        "type": "ITS",
+        "title": "ITS Efficienza energetica - L'Aquila",
+        "description": "",
+        "location": "42.36833, 13.35167",
+        "country": "IT",
+        "subjects": [
+            "Energy Science & Engineering",
+            "Environmental Science & Engineering"
+        ],
+        "website": "http://www.itsenergia.org/"
+    },
+    {
+        "id": 30134,
+        "type": "ITS",
+        "title": "ITS Meccanica - Chieti",
+        "description": "",
+        "location": "42.22667, 14.38833",
+        "country": "IT",
+        "subjects": [
+            "Automation & Control",
+            "Mechanical Engineering",
+            "Robotic Science & Engineering"
+        ],
+        "website": "http://www.innovazioneautomotive.eu/its-sistema-meccanica/"
+    },
+    {
+        "id": 30135,
+        "type": "ITS",
+        "title": "ITS Tessile, abbigliamento e calzaturiero - Pescara",
+        "description": "",
+        "location": "42.46417, 14.21333",
+        "country": "IT",
+        "subjects": [
+            "Materials Science & Engineering",
+            "Textile Science & Engineering"
+        ],
+        "website": "httpsitsmodape.com/"
+    },
+    {
+        "id": 30136,
+        "type": "ITS",
+        "title": "ITS Agroalimentare e moda - Teramo",
+        "description": "",
+        "location": "42.65833, 13.70333",
+        "country": "IT",
+        "subjects": [
+            "Agricultural Sciences",
+            "Food Science & Technology",
+            "Textile Science & Engineering"
+        ],
+        "website": "http://www.itsagroalimentarete.it"
+    },
+    {
+        "id": 30137,
+        "type": "ITS",
+        "title": "ITS MOST Mobilità sostenibile - Chieti",
+        "description": "",
+        "location": "42.34833, 14.40167",
+        "country": "IT",
+        "subjects": [
+            "Transportation Science & Technology"
+        ],
+        "website": "http://www.itsmost.it/"
+    },
+    {
+        "id": 30138,
+        "type": "ITS",
+        "title": "ITS Abruzzo Turismo e Cultura",
+        "description": "",
+        "location": "42.46833, 14.20556",
+        "country": "IT",
+        "subjects": [
+            "Business Administration",
+            "Hospitality & Tourism Management",
+            "Management"
+        ],
+        "website": "https://www.itsturismoecultura.it/"
+    },
+    {
+        "id": 30139,
+        "type": "ITS",
+        "title": "ITS G. Caboto - Latina",
+        "description": "",
+        "location": "41.21333, 13.57167",
+        "country": "IT",
+        "subjects": [
+            "Marine/Ocean Engineering",
+            "Transportation Science & Technology"
+        ],
+        "website": "http://www.fondazionecaboto.it"
+    },
+    {
+        "id": 30140,
+        "type": "ITS",
+        "title": "ITS Bio Campus - Latina",
+        "description": "",
+        "location": "41.45833, 12.88833",
+        "country": "IT",
+        "subjects": [
+            "Agricultural Sciences",
+            "Food Science & Technology"
+        ],
+        "website": "http://www.fondazionebiocampus.it"
+    },
+    {
+        "id": 30141,
+        "type": "ITS",
+        "title": "ITS Roberto Rossellini ICT - Roma",
+        "description": "",
+        "location": "41.86833, 12.47833",
+        "country": "IT",
+        "subjects": [
+            "Communication",
+            "Computer Science & Engineering"
+        ],
+        "website": "http://www.itsrossellini.it"
+    },
+    {
+        "id": 30142,
+        "type": "ITS",
+        "title": "ITS Nuove tecnologie della vita - Roma",
+        "description": "",
+        "location": "41.78833, 12.35556",
+        "country": "IT",
+        "subjects": [
+            "Biomedical Engineering",
+            "Medical Technology"
+        ],
+        "website": "http://www.fondazioneneits-ntv.it"
+    },
+    {
+        "id": 30143,
+        "type": "ITS",
+        "title": "ITS Turismo e beni culturali - Roma",
+        "description": "",
+        "location": "41.90833, 12.50333",
+        "country": "IT",
+        "subjects": [
+            "Business Administration",
+            "Hospitality & Tourism Management",
+            "Management"
+        ],
+        "website": "http://www.itsturismoroma.it"
+    },
+    {
+        "id": 30144,
+        "type": "ITS",
+        "title": "ITS Agroalimentare - Viterbo",
+        "description": "",
+        "location": "42.42333, 12.10556",
+        "country": "IT",
+        "subjects": [
+            "Agricultural Sciences",
+            "Food Science & Technology"
+        ],
+        "website": "http://www.itsagro.it"
+    },
+    {
+        "id": 30145,
+        "type": "ITS",
+        "title": "ITS Servizi alle imprese - Viterbo",
+        "description": "",
+        "location": "42.41833, 12.10833",
+        "country": "IT",
+        "subjects": [
+            "Business Administration",
+            "Management"
+        ],
+        "website": "http://www.itssi.it/"
+    },
+    {
+        "id": 30146,
+        "type": "ITS",
+        "title": "ITS Meccatronico del Lazio - Frosinone",
+        "description": "",
+        "location": "41.63833, 13.34167",
+        "country": "IT",
+        "subjects": [
+            "Automation & Control",
+            "Mechanical Engineering",
+            "Robotic Science & Engineering"
+        ],
+        "website": "https://www.itsmeccatronicolazio.it/"
+    },
+    {
+        "id": 30147,
+        "type": "ITS",
+        "title": "ITS Academy Lazio Digital - Roma",
+        "description": "",
+        "location": "41.93333, 12.53833",
+        "country": "IT",
+        "subjects": [
+            "Artificial Intelligence",
+            "Computer Science & Engineering"
+        ],
+        "website": "https://www.laziodigital.it"
+    },
+    {
+        "id": 30148,
+        "type": "ITS",
+        "title": "ITS Maria Gaetana Agnesi Tech & Innovation Academy",
+        "description": "",
+        "location": "41.92667, 12.51833",
+        "country": "IT",
+        "subjects": [
+            "Computer Science & Engineering"
+        ],
+        "website": "https://www.itsagnesi.it"
+    },
+    {
+        "id": 30149,
+        "type": "ITS",
+        "title": "ITS ICT Academy - Roma",
+        "description": "",
+        "location": "41.90556, 12.51556",
+        "country": "IT",
+        "subjects": [
+            "Computer Science & Engineering",
+            "Telecommunication Engineering"
+        ],
+        "website": "https://www.its-ictacademy.com"
+    },
+    {
+        "id": 30150,
+        "type": "ITS",
+        "title": "ITS Academy Sistema moda",
+        "description": "",
+        "location": "41.89833, 12.49556",
+        "country": "IT",
+        "subjects": [
+            "Materials Science & Engineering",
+            "Textile Science & Engineering"
+        ],
+        "website": "https://www.itsacademymoda.it/"
+    },
+    {
+        "id": 30151,
+        "type": "ITS",
+        "title": "ITS Academy Logistica 4.0",
+        "description": "",
+        "location": "41.80583, 12.24528",
+        "country": "IT",
+        "subjects": [
+            "Management",
+            "Transportation Science & Technology"
+        ],
+        "website": "https://www.itsacademylogistica.it/"
+    },
+    {
+        "id": 30152,
+        "type": "ITS",
+        "title": "ITS Eco-Stem Generation",
+        "description": "",
+        "location": "41.89472, 12.48222",
+        "country": "IT",
+        "subjects": [
+            "Environmental Science & Engineering"
+        ],
+        "website": "https://www.itsecostemgeneration.it/"
+    },
+    {
+        "id": 30153,
+        "type": "ITS",
+        "title": "ITS Academy Agroalimentare - Rieti",
+        "description": "",
+        "location": "42.40444, 12.86167",
+        "country": "IT",
+        "subjects": [
+            "Agricultural Sciences",
+            "Food Science & Technology"
+        ],
+        "website": "https://www.itsacademyagroalimentarerieti.com/"
+    },
+    {
+        "id": 30154,
+        "type": "ITS",
+        "title": "ITS Energia del Lazio (ITSEL)",
+        "description": "",
+        "location": "41.86194, 12.47833",
+        "country": "IT",
+        "subjects": [
+            "Energy Science & Engineering",
+            "Environmental Science & Engineering"
+        ],
+        "website": "https://www.itsel.it/"
+    },
+    {
+        "id": 30155,
+        "type": "ITS",
+        "title": "ITS D.E.Mo.S. - Campobasso",
+        "description": "",
+        "location": "41.56083, 14.66250",
+        "country": "IT",
+        "subjects": [
+            "Civil Engineering",
+            "Environmental Science & Engineering"
+        ],
+        "website": "http://www.fondazionedemos.it"
+    },
+    {
+        "id": 30156,
+        "type": "ITS",
+        "title": "ITS Antonio Cuccovillo - Bari",
+        "description": "",
+        "location": "41.10667, 16.88333",
+        "country": "IT",
+        "subjects": [
+            "Automation & Control",
+            "Electrical & Electronic Engineering",
+            "Mechanical Engineering",
+            "Robotic Science & Engineering"
+        ],
+        "website": "http://www.itsmeccatronicapuglia.it"
+    },
+    {
+        "id": 30157,
+        "type": "ITS",
+        "title": "ITS Agroalimentare - Bari",
+        "description": "",
+        "location": "40.78528, 17.23556",
+        "country": "IT",
+        "subjects": [
+            "Agricultural Sciences",
+            "Food Science & Technology"
+        ],
+        "website": "http://www.itsagroalimentarepuglia.it"
+    },
+    {
+        "id": 30158,
+        "type": "ITS",
+        "title": "ITS Aerospazio Puglia - Brindisi",
+        "description": "",
+        "location": "40.63833, 17.94333",
+        "country": "IT",
+        "subjects": [
+            "Aerospace Engineering"
+        ],
+        "website": "http://www.itsaerospaziopuglia.it"
+    },
+    {
+        "id": 30159,
+        "type": "ITS",
+        "title": "ITS Apulia Digital Maker - Foggia",
+        "description": "",
+        "location": "41.46167, 15.54583",
+        "country": "IT",
+        "subjects": [
+            "Artificial Intelligence",
+            "Communication",
+            "Computer Science & Engineering"
+        ],
+        "website": "http://www.apuliadigitalmaker.it/"
+    },
+    {
+        "id": 30160,
+        "type": "ITS",
+        "title": "ITS Ospitalità e turismo - Lecce",
+        "description": "",
+        "location": "40.35167, 18.17500",
+        "country": "IT",
+        "subjects": [
+            "Business Administration",
+            "Hospitality & Tourism Management",
+            "Management"
+        ],
+        "website": "http://www.itsturismopuglia.gov.it"
+    },
+    {
+        "id": 30161,
+        "type": "ITS",
+        "title": "ITS Infomobilità e logistica - Taranto",
+        "description": "",
+        "location": "40.46444, 17.24694",
+        "country": "IT",
+        "subjects": [
+            "Management",
+            "Transportation Science & Technology"
+        ],
+        "website": "http://www.itslogisticapuglia.it"
+    },
+    {
+        "id": 30162,
+        "type": "ITS",
+        "title": "ITS Trasporti ferroviari - Caserta",
+        "description": "",
+        "location": "41.05583, 14.34167",
+        "country": "IT",
+        "subjects": [
+            "Transportation Science & Technology"
+        ],
+        "website": "http://www.itsms.it"
+    },
+    {
+        "id": 30163,
+        "type": "ITS",
+        "title": "ITS Beni culturali e turismo - Napoli",
+        "description": "",
+        "location": "40.85167, 14.26833",
+        "country": "IT",
+        "subjects": [
+            "Business Administration",
+            "Hospitality & Tourism Management",
+            "Management"
+        ],
+        "website": "http://www.fondazioneitsbact.it"
+    },
+    {
+        "id": 30164,
+        "type": "ITS",
+        "title": "ITS Trasporti marittimi - Napoli",
+        "description": "",
+        "location": "40.84083, 14.25333",
+        "country": "IT",
+        "subjects": [
+            "Marine/Ocean Engineering",
+            "Transportation Science & Technology"
+        ],
+        "website": "http://www.itsmare.it"
+    },
+    {
+        "id": 30165,
+        "type": "ITS",
+        "title": "ITS Moda Campania - Napoli",
+        "description": "",
+        "location": "40.85833, 14.27500",
+        "country": "IT",
+        "subjects": [
+            "Materials Science & Engineering",
+            "Textile Science & Engineering"
+        ],
+        "website": "https://www.itscampaniamoda.it/"
+    },
+    {
+        "id": 30166,
+        "type": "ITS",
+        "title": "ITS MA.ME",
+        "description": "",
+        "location": "40.91667, 14.36667",
+        "country": "IT",
+        "subjects": [
+            "Automation & Control",
+            "Mechanical Engineering"
+        ],
+        "website": "http://www.itsmame.it"
+    },
+    {
+        "id": 30167,
+        "type": "ITS",
+        "title": "ITS Energy-lab",
+        "description": "",
+        "location": "41.13333, 14.78333",
+        "country": "IT",
+        "subjects": [
+            "Energy Science & Engineering",
+            "Environmental Science & Engineering"
+        ],
+        "website": "https://www.itsenergylab.it/"
+    },
+    {
+        "id": 30168,
+        "type": "ITS",
+        "title": "ITS ERMETE Efficienza energetica",
+        "description": "",
+        "location": "40.68222, 14.76833",
+        "country": "IT",
+        "subjects": [
+            "Energy Science & Engineering",
+            "Environmental Science & Engineering"
+        ],
+        "website": "https://www.itsacademyermete.it/"
+    },
+    {
+        "id": 30169,
+        "type": "ITS",
+        "title": "ITS Antonio Bruno Meccanica e meccatronica",
+        "description": "",
+        "location": "41.06667, 15.05833",
+        "country": "IT",
+        "subjects": [
+            "Automation & Control",
+            "Mechanical Engineering",
+            "Robotic Science & Engineering"
+        ],
+        "website": "http://www.its-grottaminarda.it/"
+    },
+    {
+        "id": 30170,
+        "type": "ITS",
+        "title": "ITS Campania Moda - Napoli",
+        "description": "",
+        "location": "40.85833, 14.27500",
+        "country": "IT",
+        "subjects": [
+            "Materials Science & Engineering",
+            "Textile Science & Engineering"
+        ],
+        "website": "http://www.itscampaniamoda.it"
+    },
+    {
+        "id": 30171,
+        "type": "ITS",
+        "title": "ITS Casa Campania",
+        "description": "",
+        "location": "40.84833, 14.25833",
+        "country": "IT",
+        "subjects": [
+            "Civil Engineering",
+            "Materials Science & Engineering"
+        ],
+        "website": "https://www.itscasacampania.it/"
+    },
+    {
+        "id": 30172,
+        "type": "ITS",
+        "title": "ITS TE.LA. Territorio del Lavoro",
+        "description": "",
+        "location": "40.61667, 14.98333",
+        "country": "IT",
+        "subjects": [
+            "Business Administration",
+            "Management"
+        ],
+        "website": "https://poloterra.it/its-te-la/"
+    },
+    {
+        "id": 30173,
+        "type": "ITS",
+        "title": "ITS Academy Newtech SI",
+        "description": "",
+        "location": "40.85556, 14.27167",
+        "country": "IT",
+        "subjects": [
+            "Computer Science & Engineering"
+        ],
+        "website": "https://www.itsacademysi.it/"
+    },
+    {
+        "id": 30174,
+        "type": "ITS",
+        "title": "ITS SCI.TEC.VITA",
+        "description": "",
+        "location": "40.85167, 14.26833",
+        "country": "IT",
+        "subjects": [
+            "Biomedical Engineering",
+            "Biotechnology",
+            "Medical Technology"
+        ],
+        "website": "https://www.scitecvita.it/"
+    },
+    {
+        "id": 30175,
+        "type": "ITS",
+        "title": "ITS Campania Hitech & Communication",
+        "description": "",
+        "location": "40.85833, 14.27833",
+        "country": "IT",
+        "subjects": [
+            "Communication",
+            "Computer Science & Engineering",
+            "Telecommunication Engineering"
+        ],
+        "website": "https://www.campaniaict.it/"
+    },
+    {
+        "id": 30176,
+        "type": "ITS",
+        "title": "ICT Campus ITS Academy",
+        "description": "",
+        "location": "40.86167, 14.28167",
+        "country": "IT",
+        "subjects": [
+            "Computer Science & Engineering"
+        ],
+        "website": "https://its-ictcampus.com/"
+    },
+    {
+        "id": 30177,
+        "type": "ITS",
+        "title": "ITS Ma.De. Academy",
+        "description": "",
+        "location": "40.85333, 14.26500",
+        "country": "IT",
+        "subjects": [
+            "Business Administration",
+            "Management"
+        ],
+        "website": "https://itsmadeacademy.it/"
+    },
+    {
+        "id": 30178,
+        "type": "ITS",
+        "title": "ITS Efficienza Energetica - Potenza",
+        "description": "",
+        "location": "40.63833, 15.80500",
+        "country": "IT",
+        "subjects": [
+            "Energy Science & Engineering",
+            "Environmental Science & Engineering"
+        ],
+        "website": "https://www.itsbasilicata.info/"
+    },
+    {
+        "id": 30179,
+        "type": "ITS",
+        "title": "ITS A. Monaco Efficienza energetica - Cosenza",
+        "description": "",
+        "location": "39.30833, 16.25167",
+        "country": "IT",
+        "subjects": [
+            "Energy Science & Engineering",
+            "Environmental Science & Engineering"
+        ],
+        "website": "http://www.itscosenza.it"
+    },
+    {
+        "id": 30180,
+        "type": "ITS",
+        "title": "ITS Tirreno - Cosenza",
+        "description": "",
+        "location": "39.46167, 16.01667",
+        "country": "IT",
+        "subjects": [
+            "Marine/Ocean Engineering",
+            "Transportation Science & Technology"
+        ],
+        "website": "http://www.itstirreno.it"
+    },
+    {
+        "id": 30181,
+        "type": "ITS",
+        "title": "ITS Agroalimentare ed enogastronomico - Crotone",
+        "description": "",
+        "location": "39.08083, 17.12667",
+        "country": "IT",
+        "subjects": [
+            "Agricultural Sciences",
+            "Food Science & Technology"
+        ],
+        "website": "http://www.itspinta.it"
+    },
+    {
+        "id": 30182,
+        "type": "ITS",
+        "title": "ITS Pegasus - Reggio Calabria",
+        "description": "",
+        "location": "38.26833, 16.29833",
+        "country": "IT",
+        "subjects": [
+            "Computer Science & Engineering"
+        ],
+        "website": "http://www.itspegasus.it"
+    },
+    {
+        "id": 30183,
+        "type": "ITS",
+        "title": "ITS Efficienza energetica - Reggio Calabria",
+        "description": "",
+        "location": "38.11167, 15.64667",
+        "country": "IT",
+        "subjects": [
+            "Energy Science & Engineering",
+            "Environmental Science & Engineering"
+        ],
+        "website": "http://www.itsenergeticarc.it"
+    },
+    {
+        "id": 30184,
+        "type": "ITS",
+        "title": "ITS MASK - Gioia Tauro",
+        "description": "",
+        "location": "38.42667, 15.89833",
+        "country": "IT",
+        "subjects": [
+            "Transportation Science & Technology"
+        ],
+        "website": ""
+    },
+    {
+        "id": 30185,
+        "type": "ITS",
+        "title": "ITS Elaia Calabria",
+        "description": "",
+        "location": "38.88833, 16.60167",
+        "country": "IT",
+        "subjects": [
+            "Business Administration",
+            "Hospitality & Tourism Management",
+            "Management"
+        ],
+        "website": "https://itselaiacalabria.org"
+    },
+    {
+        "id": 30186,
+        "type": "ITS",
+        "title": "Cadmo ITS ICT",
+        "description": "",
+        "location": "38.90833, 16.58833",
+        "country": "IT",
+        "subjects": [
+            "Computer Science & Engineering"
+        ],
+        "website": "https://www.itscadmo.it"
+    },
+    {
+        "id": 30187,
+        "type": "ITS",
+        "title": "ITS Iridea",
+        "description": "",
+        "location": "38.91167, 16.59167",
+        "country": "IT",
+        "subjects": [
+            "Business Administration",
+            "Management"
+        ],
+        "website": "http://www.itsiridea.it"
+    },
+    {
+        "id": 30188,
+        "type": "ITS",
+        "title": "ITS Steve Jobs ICT - Catania",
+        "description": "",
+        "location": "37.23833, 14.51333",
+        "country": "IT",
+        "subjects": [
+            "Computer Science & Engineering"
+        ],
+        "website": "https://stevejobs.academy"
+    },
+    {
+        "id": 30189,
+        "type": "ITS",
+        "title": "ITS Mobilità sostenibile - Catania",
+        "description": "",
+        "location": "37.50833, 15.08333",
+        "country": "IT",
+        "subjects": [
+            "Transportation Science & Technology"
+        ],
+        "website": "http://www.itscatania.it"
+    },
+    {
+        "id": 30190,
+        "type": "ITS",
+        "title": "ITS Efficienza energetica - Enna",
+        "description": "",
+        "location": "37.56667, 14.27833",
+        "country": "IT",
+        "subjects": [
+            "Energy Science & Engineering",
+            "Environmental Science & Engineering"
+        ],
+        "website": "http://www.itsenergiaenna.it"
+    },
+    {
+        "id": 30191,
+        "type": "ITS",
+        "title": "ITS Albatros - Messina",
+        "description": "",
+        "location": "38.19333, 15.55333",
+        "country": "IT",
+        "subjects": [
+            "Business Administration",
+            "Hospitality & Tourism Management",
+            "Management"
+        ],
+        "website": "http://www.itsalbatros.me.it"
+    },
+    {
+        "id": 30192,
+        "type": "ITS",
+        "title": "ITS Turismo e beni culturali - Siracusa",
+        "description": "",
+        "location": "37.07500, 15.28667",
+        "country": "IT",
+        "subjects": [
+            "Business Administration",
+            "Hospitality & Tourism Management",
+            "Management"
+        ],
+        "website": "http://www.its-fondazionearchimede.it"
+    },
+    {
+        "id": 30193,
+        "type": "ITS",
+        "title": "ITS Sicani Agricoltura e alimentazione - Agrigento",
+        "description": "",
+        "location": "37.51167, 13.51333",
+        "country": "IT",
+        "subjects": [
+            "Agricultural Sciences",
+            "Food Science & Technology"
+        ],
+        "website": "https://www.itssicani.it/its-sicani"
+    },
+    {
+        "id": 30194,
+        "type": "ITS",
+        "title": "ITS Alessandro Volta - Palermo",
+        "description": "",
+        "location": "38.12833, 13.34833",
+        "country": "IT",
+        "subjects": [
+            "Biomedical Engineering",
+            "Medical Technology"
+        ],
+        "website": "https://www.itsvoltapalermo.it/"
+    },
+    {
+        "id": 30195,
+        "type": "ITS",
+        "title": "ITS Emporium del Golfo",
+        "description": "",
+        "location": "38.01833, 12.96167",
+        "country": "IT",
+        "subjects": [
+            "Business Administration",
+            "Hospitality & Tourism Management",
+            "Management"
+        ],
+        "website": "https://www.itsemporiumdelgolfo.it"
+    },
+    {
+        "id": 30196,
+        "type": "ITS",
+        "title": "ITS INFOMOBPMO - Palermo",
+        "description": "",
+        "location": "38.11833, 13.35833",
+        "country": "IT",
+        "subjects": [
+            "Transportation Science & Technology"
+        ],
+        "website": "https://itsinfomobilita.it/"
+    },
+    {
+        "id": 30197,
+        "type": "ITS",
+        "title": "ITS Aerospazio Sicilia - Ragusa",
+        "description": "",
+        "location": "36.92667, 14.72500",
+        "country": "IT",
+        "subjects": [
+            "Aerospace Engineering"
+        ],
+        "website": "https://www.itsaerospaziosicilia.it/"
+    },
+    {
+        "id": 30198,
+        "type": "ITS",
+        "title": "ITS Madonie",
+        "description": "",
+        "location": "37.81167, 14.09167",
+        "country": "IT",
+        "subjects": [
+            "Agricultural Sciences",
+            "Food Science & Technology"
+        ],
+        "website": "http://www.itsmadonie.it"
+    },
+    {
+        "id": 30199,
+        "type": "ITS",
+        "title": "ITS MO.SO.S. - Cagliari",
+        "description": "",
+        "location": "39.21500, 9.11333",
+        "country": "IT",
+        "subjects": [
+            "Transportation Science & Technology"
+        ],
+        "website": "http://www.fondazionemosos.it/"
+    },
+    {
+        "id": 30200,
+        "type": "ITS",
+        "title": "ITS Efficienza energetica - Nuoro",
+        "description": "",
+        "location": "40.26500, 8.77500",
+        "country": "IT",
+        "subjects": [
+            "Energy Science & Engineering",
+            "Environmental Science & Engineering"
+        ],
+        "website": "http://www.fondazioneitsmacomer.it"
+    },
+    {
+        "id": 30201,
+        "type": "ITS",
+        "title": "ITS Agro-alimentare - Sassari",
+        "description": "",
+        "location": "40.72500, 8.55833",
+        "country": "IT",
+        "subjects": [
+            "Agricultural Sciences",
+            "Food Science & Technology"
+        ],
+        "website": "http://www.tagss.it/"
+    },
+    {
+        "id": 30202,
+        "type": "ITS",
+        "title": "ITS Turismo e Cultura Sardegna - Sassari",
+        "description": "",
+        "location": "40.92167, 9.50167",
+        "country": "IT",
+        "subjects": [
+            "Business Administration",
+            "Hospitality & Tourism Management",
+            "Management"
+        ],
+        "website": "https://www.itstacsardegna.it/"
+    },
+    {
+        "id": 30203,
+        "type": "ITS",
+        "title": "ITS Novitas 4.0",
+        "description": "",
+        "location": "39.22333, 9.12167",
+        "country": "IT",
+        "subjects": [
+            "Computer Science & Engineering"
+        ],
+        "website": "https://www.itsnovitas.it"
+    }
+]
