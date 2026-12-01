@@ -1,7 +1,7 @@
 [
     {
         "id": 10000,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École centrale de Marseille",
         "location": "43.34582, 5.43477",
         "country": "FR",
@@ -21,7 +21,7 @@
     },
     {
         "id": 10001,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École polytechnique universitaire de Marseille",
         "location": "43.24357, 5.44199",
         "country": "FR",
@@ -44,7 +44,7 @@
     },
     {
         "id": 10002,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École de l'air et de l'espace",
         "location": "43.52440, 5.01670",
         "country": "FR",
@@ -59,7 +59,7 @@
     },
     {
         "id": 10003,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "Institut supérieur du bâtiment et des travaux publics",
         "location": "43.30397, 5.41164",
         "country": "FR",
@@ -70,7 +70,7 @@
     },
     {
         "id": 10004,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "Université de technologie de Compiègne",
         "location": "49.40058, 2.79815",
         "country": "FR",
@@ -87,7 +87,7 @@
     },
     {
         "id": 10005,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École supérieure de chimie organique et minérale",
         "location": "49.41400, 2.82700",
         "country": "FR",
@@ -99,7 +99,7 @@
     },
     {
         "id": 10006,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "Institut polytechnique UniLaSalle",
         "location": "49.45800, 2.07200",
         "country": "FR",
@@ -113,7 +113,7 @@
     },
     {
         "id": 10007,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École supérieure d'ingénieurs en électronique et électrotechnique d'Amiens",
         "location": "49.88500, 2.29600",
         "country": "FR",
@@ -125,7 +125,7 @@
     },
     {
         "id": 10008,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École d'ingénieurs des sciences aérospatiales",
         "location": "49.03800, 2.07300",
         "country": "FR",
@@ -137,7 +137,7 @@
     },
     {
         "id": 10009,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École nationale supérieure de mécanique et des microtechniques",
         "location": "47.24890, 6.07460",
         "country": "FR",
@@ -148,7 +148,7 @@
     },
     {
         "id": 10010,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "Université de technologie de Belfort-Montbéliard",
         "location": "47.64150, 6.84020",
         "country": "FR",
@@ -166,7 +166,7 @@
     },
     {
         "id": 10011,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "Institut supérieur d'ingénieurs de Franche-Comté",
         "location": "47.24840, 6.02760",
         "country": "FR",
@@ -177,7 +177,7 @@
     },
     {
         "id": 10012,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École Nationale Supérieure de Matériaux, d'Agroalimentaire et de Chimie",
         "location": "44.80800, -0.60800",
         "country": "FR",
@@ -195,7 +195,7 @@
     },
     {
         "id": 10013,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École nationale supérieure d'électronique, informatique, télécommunications, mathématiques et mécanique de Bordeaux",
         "location": "44.80800, -0.60800",
         "country": "FR",
@@ -212,7 +212,7 @@
     },
     {
         "id": 10014,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École nationale supérieure de technologie des biomolécules de Bordeaux",
         "location": "44.80800, -0.60800",
         "country": "FR",
@@ -223,7 +223,7 @@
     },
     {
         "id": 10015,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École nationale supérieure de cognitique",
         "location": "44.80800, -0.60800",
         "country": "FR",
@@ -235,7 +235,7 @@
     },
     {
         "id": 10016,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École nationale supérieure en environnement, géoressources et ingénierie du développement durable",
         "location": "44.80800, -0.60800",
         "country": "FR",
@@ -247,7 +247,7 @@
     },
     {
         "id": 10017,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École nationale supérieure pour la performance industrielle et la maintenance aéronautique",
         "location": "44.80800, -0.60800",
         "country": "FR",
@@ -259,7 +259,7 @@
     },
     {
         "id": 10018,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École nationale supérieure en génie des technologies industrielles",
         "location": "43.31300, -0.36600",
         "country": "FR",
@@ -272,7 +272,7 @@
     },
     {
         "id": 10019,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "Institut supérieur aquitain du bâtiment et des travaux publics",
         "location": "43.48300, -1.55800",
         "country": "FR",
@@ -283,7 +283,7 @@
     },
     {
         "id": 10020,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École nationale supérieure des sciences agronomiques de Bordeaux Aquitaine",
         "location": "44.78650, -0.59600",
         "country": "FR",
@@ -296,7 +296,7 @@
     },
     {
         "id": 10021,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École supérieure des technologies industrielles avancées",
         "location": "43.47500, -1.51600",
         "country": "FR",
@@ -310,7 +310,7 @@
     },
     {
         "id": 10022,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École d'ingénieurs SIGMA Clermont",
         "location": "45.75970, 3.11140",
         "country": "FR",
@@ -324,7 +324,7 @@
     },
     {
         "id": 10023,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École polytechnique universitaire de l’institut national polytechnique Clermont Auvergne",
         "location": "45.76000, 3.11300",
         "country": "FR",
@@ -343,7 +343,7 @@
     },
     {
         "id": 10024,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "Institut supérieur d’informatique, de modélisation et de leurs applications",
         "location": "45.75970, 3.11140",
         "country": "FR",
@@ -355,7 +355,7 @@
     },
     {
         "id": 10025,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École d'ingénieurs Paoli Tech",
         "location": "42.40720, 9.15540",
         "country": "FR",
@@ -366,7 +366,7 @@
     },
     {
         "id": 10026,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École supérieure d'ingénieurs de recherche en matériaux",
         "location": "47.29170, 5.06170",
         "country": "FR",
@@ -382,7 +382,7 @@
     },
     {
         "id": 10027,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "Institut supérieur de l'automobile et des transports de Nevers",
         "location": "46.99080, 3.15940",
         "country": "FR",
@@ -396,7 +396,7 @@
     },
     {
         "id": 10028,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "Institut national supérieur des sciences agronomiques, de l'alimentation et de l'environnement",
         "location": "47.32200, 5.04150",
         "country": "FR",
@@ -409,7 +409,7 @@
     },
     {
         "id": 10029,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "Institut polytechnique de Grenoble",
         "location": "45.19150, 5.76750",
         "country": "FR",
@@ -422,7 +422,7 @@
     },
     {
         "id": 10030,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École nationale supérieure de l'énergie, l'eau et l'environnement",
         "location": "45.19150, 5.76750",
         "country": "FR",
@@ -435,7 +435,7 @@
     },
     {
         "id": 10031,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École nationale supérieure de génie industriel",
         "location": "45.19150, 5.76750",
         "country": "FR",
@@ -447,7 +447,7 @@
     },
     {
         "id": 10032,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École nationale supérieure d'informatique et de mathématiques appliquées",
         "location": "45.19150, 5.76750",
         "country": "FR",
@@ -459,7 +459,7 @@
     },
     {
         "id": 10033,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École nationale supérieure de physique, électronique, matériaux",
         "location": "45.19150, 5.76750",
         "country": "FR",
@@ -474,7 +474,7 @@
     },
     {
         "id": 10034,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École nationale supérieure en systèmes avancés et réseaux",
         "location": "45.04170, 4.89720",
         "country": "FR",
@@ -488,7 +488,7 @@
     },
     {
         "id": 10035,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École internationale du papier, de la communication imprimée et des biomatériaux",
         "location": "45.19150, 5.76750",
         "country": "FR",
@@ -499,7 +499,7 @@
     },
     {
         "id": 10036,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École polytechnique universitaire de Savoie",
         "location": "45.64800, 5.86400",
         "country": "FR",
@@ -515,7 +515,7 @@
     },
     {
         "id": 10037,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École polytechnique universitaire de l'Institut Polytechnique de Grenoble",
         "location": "45.19150, 5.76750",
         "country": "FR",
@@ -534,7 +534,7 @@
     },
     {
         "id": 10038,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "Université des Antilles",
         "location": "16.23070, -61.53320",
         "country": "FR",
@@ -546,7 +546,7 @@
     },
     {
         "id": 10039,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École centrale de Lille",
         "location": "50.60990, 3.13750",
         "country": "FR",
@@ -563,7 +563,7 @@
     },
     {
         "id": 10040,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École centrale de Lille (ITEEM)",
         "location": "50.60990, 3.13750",
         "country": "FR",
@@ -576,7 +576,7 @@
     },
     {
         "id": 10041,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École centrale de Lille (IG2I)",
         "location": "50.43330, 2.83330",
         "country": "FR",
@@ -590,7 +590,7 @@
     },
     {
         "id": 10042,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École nationale supérieure de chimie de Lille",
         "location": "50.60990, 3.13750",
         "country": "FR",
@@ -602,7 +602,7 @@
     },
     {
         "id": 10043,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École nationale supérieure des arts et industries textiles",
         "location": "50.69220, 3.17440",
         "country": "FR",
@@ -613,7 +613,7 @@
     },
     {
         "id": 10044,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "Institut national des sciences appliquées Hauts-de-France",
         "location": "50.35280, 3.51860",
         "country": "FR",
@@ -631,7 +631,7 @@
     },
     {
         "id": 10045,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École polytechnique universitaire de Lille",
         "location": "50.60990, 3.13750",
         "country": "FR",
@@ -648,7 +648,7 @@
     },
     {
         "id": 10046,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École nationale supérieure Mines-Télécom Lille Douai",
         "location": "50.37080, 3.07920",
         "country": "FR",
@@ -670,7 +670,7 @@
     },
     {
         "id": 10047,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École d'ingénieurs du Littoral-Côte-d'Opale",
         "location": "50.95130, 1.85870",
         "country": "FR",
@@ -686,7 +686,7 @@
     },
     {
         "id": 10048,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "JUNIA / École des hautes études d'ingénieur",
         "location": "50.63330, 3.06670",
         "country": "FR",
@@ -706,7 +706,7 @@
     },
     {
         "id": 10049,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "JUNIA / Institut supérieur de l'électronique et du numérique",
         "location": "50.63330, 3.06670",
         "country": "FR",
@@ -720,7 +720,7 @@
     },
     {
         "id": 10050,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "JUNIA (ex Yncréa Hauts-de-France) (ex groupe HEI-ISA-ISEN) / Institut supérieur d'agriculture de Lille Yncréa Hauts-de-France",
         "location": "50.63330, 3.06670",
         "country": "FR",
@@ -732,7 +732,7 @@
     },
     {
         "id": 10051,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École d'ingénieurs ENSIL-ENSCI",
         "location": "45.85000, 1.25000",
         "country": "FR",
@@ -748,7 +748,7 @@
     },
     {
         "id": 10052,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "Institut d'ingénierie informatique de Limoges",
         "location": "45.85000, 1.25000",
         "country": "FR",
@@ -760,7 +760,7 @@
     },
     {
         "id": 10053,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École centrale de Lyon",
         "location": "45.78690, 4.77580",
         "country": "FR",
@@ -771,7 +771,7 @@
     },
     {
         "id": 10054,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École nationale d'ingénieurs de Saint-Étienne",
         "location": "45.43970, 4.38720",
         "country": "FR",
@@ -784,7 +784,7 @@
     },
     {
         "id": 10055,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "Institut national des sciences appliquées de Lyon",
         "location": "45.78420, 4.87890",
         "country": "FR",
@@ -806,7 +806,7 @@
     },
     {
         "id": 10056,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "Télécom Saint-Étienne",
         "location": "45.43970, 4.38720",
         "country": "FR",
@@ -822,7 +822,7 @@
     },
     {
         "id": 10057,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École polytechnique universitaire de l'université Lyon-I",
         "location": "45.78330, 4.86670",
         "country": "FR",
@@ -839,7 +839,7 @@
     },
     {
         "id": 10058,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École nationale des travaux publics de l'État",
         "location": "45.78330, 4.91670",
         "country": "FR",
@@ -854,7 +854,7 @@
     },
     {
         "id": 10059,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École nationale supérieure des mines de Saint-Étienne",
         "location": "45.43970, 4.38720",
         "country": "FR",
@@ -871,7 +871,7 @@
     },
     {
         "id": 10060,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "Institut national d'enseignement supérieur et de recherche en alimentation, santé animale, sciences agronomiques et de l'environnement",
         "location": "45.75000, 4.85000",
         "country": "FR",
@@ -886,7 +886,7 @@
     },
     {
         "id": 10061,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École supérieure de chimie, physique, électronique de Lyon",
         "location": "45.78420, 4.86610",
         "country": "FR",
@@ -902,7 +902,7 @@
     },
     {
         "id": 10062,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "ECAM Lasalle",
         "location": "45.77250, 4.81420",
         "country": "FR",
@@ -917,7 +917,7 @@
     },
     {
         "id": 10063,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "ECAM LaSalle",
         "location": "48.58390, 7.74550",
         "country": "FR",
@@ -933,7 +933,7 @@
     },
     {
         "id": 10064,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "Institut textile et chimique de Lyon",
         "location": "45.68850, 4.95760",
         "country": "FR",
@@ -944,7 +944,7 @@
     },
     {
         "id": 10065,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "Institut supérieur d'agriculture Rhône-Alpes",
         "location": "45.77390, 4.81220",
         "country": "FR",
@@ -956,7 +956,7 @@
     },
     {
         "id": 10066,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École nationale supérieure de chimie de Montpellier",
         "location": "43.63140, 3.85970",
         "country": "FR",
@@ -968,7 +968,7 @@
     },
     {
         "id": 10067,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École polytechnique universitaire de Montpellier",
         "location": "43.63140, 3.85970",
         "country": "FR",
@@ -988,7 +988,7 @@
     },
     {
         "id": 10068,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "Université de Perpignan",
         "location": "42.70470, 2.89310",
         "country": "FR",
@@ -999,7 +999,7 @@
     },
     {
         "id": 10069,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "Institut national d'études supérieures agronomiques de Montpellier",
         "location": "43.61080, 3.87670",
         "country": "FR",
@@ -1011,7 +1011,7 @@
     },
     {
         "id": 10070,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École nationale supérieure des mines d'Alès",
         "location": "44.12780, 4.08110",
         "country": "FR",
@@ -1025,7 +1025,7 @@
     },
     {
         "id": 10071,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École nationale d'ingénieurs de Metz",
         "location": "49.11970, 6.21580",
         "country": "FR",
@@ -1038,7 +1038,7 @@
     },
     {
         "id": 10072,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École nationale supérieure d'agronomie et des industries alimentaires",
         "location": "48.66670, 6.15000",
         "country": "FR",
@@ -1050,7 +1050,7 @@
     },
     {
         "id": 10073,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École nationale supérieure d'électricité et de mécanique de Nancy",
         "location": "48.66670, 6.15000",
         "country": "FR",
@@ -1062,7 +1062,7 @@
     },
     {
         "id": 10074,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École européenne d'ingénieurs en génie des matériaux",
         "location": "48.66670, 6.15000",
         "country": "FR",
@@ -1073,7 +1073,7 @@
     },
     {
         "id": 10075,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École nationale supérieure des mines de Nancy",
         "location": "48.68420, 6.16030",
         "country": "FR",
@@ -1086,7 +1086,7 @@
     },
     {
         "id": 10076,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École nationale supérieure de géologie",
         "location": "48.66670, 6.15000",
         "country": "FR",
@@ -1097,7 +1097,7 @@
     },
     {
         "id": 10077,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École nationale supérieure en génie des systèmes et de l'innovation",
         "location": "48.69360, 6.18250",
         "country": "FR",
@@ -1109,7 +1109,7 @@
     },
     {
         "id": 10078,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École nationale supérieure des industries chimiques",
         "location": "48.69360, 6.18250",
         "country": "FR",
@@ -1121,7 +1121,7 @@
     },
     {
         "id": 10079,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École nationale supérieure des technologies et industries du bois",
         "location": "48.17920, 6.45280",
         "country": "FR",
@@ -1132,7 +1132,7 @@
     },
     {
         "id": 10080,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "Télécom Nancy",
         "location": "48.66670, 6.15000",
         "country": "FR",
@@ -1144,7 +1144,7 @@
     },
     {
         "id": 10081,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École polytechnique de l'université de Lorraine",
         "location": "48.66670, 6.15000",
         "country": "FR",
@@ -1160,7 +1160,7 @@
     },
     {
         "id": 10082,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École supérieure d'ingénieurs des travaux de la construction de Metz",
         "location": "49.11970, 6.21580",
         "country": "FR",
@@ -1171,7 +1171,7 @@
     },
     {
         "id": 10083,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École supérieure du soudage et de ses applications",
         "location": "49.11970, 6.21580",
         "country": "FR",
@@ -1182,7 +1182,7 @@
     },
     {
         "id": 10084,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École centrale de Nantes",
         "location": "47.24830, -1.55310",
         "country": "FR",
@@ -1194,7 +1194,7 @@
     },
     {
         "id": 10085,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École polytechnique universitaire de l'université de Nantes",
         "location": "47.24310, -1.55390",
         "country": "FR",
@@ -1213,7 +1213,7 @@
     },
     {
         "id": 10086,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École nationale supérieure d'ingénieurs du Mans",
         "location": "48.01960, 0.14560",
         "country": "FR",
@@ -1227,7 +1227,7 @@
     },
     {
         "id": 10087,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École polytechnique universitaire de l'université d'Angers",
         "location": "47.47840, -0.60570",
         "country": "FR",
@@ -1244,7 +1244,7 @@
     },
     {
         "id": 10088,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École nationale vétérinaire, agroalimentaire et de l'alimentation de Nantes-Atlantique",
         "location": "47.26000, -1.68500",
         "country": "FR",
@@ -1257,7 +1257,7 @@
     },
     {
         "id": 10089,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École supérieure angevine d'informatique et de productique",
         "location": "47.47840, -0.60570",
         "country": "FR",
@@ -1271,7 +1271,7 @@
     },
     {
         "id": 10090,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École supérieure d'électronique de l'Ouest",
         "location": "47.49360, -0.55140",
         "country": "FR",
@@ -1285,7 +1285,7 @@
     },
     {
         "id": 10091,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École supérieure d'agriculture",
         "location": "47.46830, -0.55640",
         "country": "FR",
@@ -1297,7 +1297,7 @@
     },
     {
         "id": 10092,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École supérieure du bois",
         "location": "47.25830, -1.51670",
         "country": "FR",
@@ -1308,7 +1308,7 @@
     },
     {
         "id": 10093,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "Institut supérieur des matériaux du Mans",
         "location": "48.01960, 0.14560",
         "country": "FR",
@@ -1319,7 +1319,7 @@
     },
     {
         "id": 10094,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "ISTOM - École supérieure d'agro-développement international",
         "location": "47.47840, -0.60570",
         "country": "FR",
@@ -1331,7 +1331,7 @@
     },
     {
         "id": 10095,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École polytechnique universitaire de l'université Côte d'Azur",
         "location": "43.61500, 7.07190",
         "country": "FR",
@@ -1348,7 +1348,7 @@
     },
     {
         "id": 10096,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École d’ingénieurs de l’université de Toulon",
         "location": "43.14110, 6.01250",
         "country": "FR",
@@ -1359,7 +1359,7 @@
     },
     {
         "id": 10097,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "Institut supérieur de l'électronique et du numérique de Toulon",
         "location": "43.12420, 5.92810",
         "country": "FR",
@@ -1373,7 +1373,7 @@
     },
     {
         "id": 10098,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "EURECOM",
         "location": "43.61500, 7.07190",
         "country": "FR",
@@ -1385,7 +1385,7 @@
     },
     {
         "id": 10099,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École nationale supérieure d'ingénieurs de Caen",
         "location": "49.21390, -0.37080",
         "country": "FR",
@@ -1405,7 +1405,7 @@
     },
     {
         "id": 10100,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "Université de Caen Normandie École d'ingénieurs de l'université de Caen (ESIX Normandie)",
         "location": "49.21390, -0.37080",
         "country": "FR",
@@ -1421,7 +1421,7 @@
     },
     {
         "id": 10101,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "Builders École d'ingénieurs",
         "location": "49.18290, -0.37060",
         "country": "FR",
@@ -1432,7 +1432,7 @@
     },
     {
         "id": 10102,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "Institut national des sciences appliquées de Rouen",
         "location": "49.38530, 1.07610",
         "country": "FR",
@@ -1452,7 +1452,7 @@
     },
     {
         "id": 10103,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École supérieure d'ingénieurs en innovation technologique",
         "location": "49.44310, 1.09930",
         "country": "FR",
@@ -1466,7 +1466,7 @@
     },
     {
         "id": 10104,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "Institut supérieur d'études logistiques",
         "location": "49.49440, 0.12360",
         "country": "FR",
@@ -1479,7 +1479,7 @@
     },
     {
         "id": 10105,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École nationale supérieure maritime",
         "location": "49.49440, 0.12360",
         "country": "FR",
@@ -1491,7 +1491,7 @@
     },
     {
         "id": 10106,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "Esitpa, école d'ingénieurs en agriculture",
         "location": "49.38530, 1.07610",
         "country": "FR",
@@ -1503,7 +1503,7 @@
     },
     {
         "id": 10107,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École supérieure d'ingénieurs en génie électrique",
         "location": "49.44310, 1.09930",
         "country": "FR",
@@ -1515,7 +1515,7 @@
     },
     {
         "id": 10108,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "Institut national des sciences appliquées Centre Val de Loire",
         "location": "47.68330, 1.33330",
         "country": "FR",
@@ -1532,7 +1532,7 @@
     },
     {
         "id": 10109,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École polytechnique de l'université d'Orléans",
         "location": "47.84220, 1.93920",
         "country": "FR",
@@ -1548,7 +1548,7 @@
     },
     {
         "id": 10110,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École polytechnique universitaire de l'université de Tours",
         "location": "47.35560, 0.69030",
         "country": "FR",
@@ -1564,7 +1564,7 @@
     },
     {
         "id": 10111,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École nationale supérieure de mécanique et d'aérotechnique de Poitiers",
         "location": "46.65830, 0.36670",
         "country": "FR",
@@ -1577,7 +1577,7 @@
     },
     {
         "id": 10112,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École nationale supérieure d'ingénieurs de Poitiers",
         "location": "46.58030, 0.38580",
         "country": "FR",
@@ -1591,7 +1591,7 @@
     },
     {
         "id": 10113,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École d'ingénieurs généralistes - La Rochelle",
         "location": "46.16030, -1.15110",
         "country": "FR",
@@ -1603,7 +1603,7 @@
     },
     {
         "id": 10114,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École nationale supérieure d'ingénieurs de Reims",
         "location": "49.25830, 4.03110",
         "country": "FR",
@@ -1617,7 +1617,7 @@
     },
     {
         "id": 10115,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École d'ingénieurs en sciences industrielles et numérique",
         "location": "49.25830, 4.03110",
         "country": "FR",
@@ -1633,7 +1633,7 @@
     },
     {
         "id": 10116,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "Université de technologie de Troyes",
         "location": "48.26940, 4.07170",
         "country": "FR",
@@ -1652,7 +1652,7 @@
     },
     {
         "id": 10117,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École nationale d'ingénieurs de Brest",
         "location": "48.39080, -4.48640",
         "country": "FR",
@@ -1667,7 +1667,7 @@
     },
     {
         "id": 10118,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École nationale supérieure de chimie de Rennes",
         "location": "48.11720, -1.67780",
         "country": "FR",
@@ -1679,7 +1679,7 @@
     },
     {
         "id": 10119,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "Institut national des sciences appliquées de Rennes",
         "location": "48.11720, -1.67780",
         "country": "FR",
@@ -1698,7 +1698,7 @@
     },
     {
         "id": 10120,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École supérieure d'ingénieurs en agroalimentaire de Bretagne atlantique",
         "location": "48.39080, -4.48640",
         "country": "FR",
@@ -1711,7 +1711,7 @@
     },
     {
         "id": 10121,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École nationale supérieure de sciences appliquées et de technologie de Lannion",
         "location": "48.73330, -3.45000",
         "country": "FR",
@@ -1727,7 +1727,7 @@
     },
     {
         "id": 10122,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École supérieure d'ingénieurs de Rennes",
         "location": "48.11720, -1.67780",
         "country": "FR",
@@ -1740,7 +1740,7 @@
     },
     {
         "id": 10123,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École nationale supérieure d'ingénieurs de Bretagne Sud",
         "location": "47.74860, -3.37000",
         "country": "FR",
@@ -1754,7 +1754,7 @@
     },
     {
         "id": 10124,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "Institut national supérieur des sciences agronomiques, agroalimentaires, horticoles et du paysage",
         "location": "47.47840, -0.60570",
         "country": "FR",
@@ -1766,7 +1766,7 @@
     },
     {
         "id": 10125,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École navale",
         "location": "48.28330, -4.50000",
         "country": "FR",
@@ -1781,7 +1781,7 @@
     },
     {
         "id": 10126,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École nationale supérieure de techniques avancées Bretagne",
         "location": "48.39080, -4.48640",
         "country": "FR",
@@ -1794,7 +1794,7 @@
     },
     {
         "id": 10127,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École spéciale militaire de Saint-Cyr",
         "location": "47.92500, 2.13330",
         "country": "FR",
@@ -1808,7 +1808,7 @@
     },
     {
         "id": 10128,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École nationale supérieure Mines-Télécom Atlantique Bretagne Pays de la Loire",
         "location": "48.39080, -4.48640",
         "country": "FR",
@@ -1822,7 +1822,7 @@
     },
     {
         "id": 10129,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École nationale de la statistique et de l'analyse de l'information",
         "location": "48.11720, -1.67780",
         "country": "FR",
@@ -1834,7 +1834,7 @@
     },
     {
         "id": 10130,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "ECAM Rennes - Louis de Broglie",
         "location": "48.11720, -1.67780",
         "country": "FR",
@@ -1846,7 +1846,7 @@
     },
     {
         "id": 10131,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "Institut supérieur de l'électronique et du numérique de Brest",
         "location": "48.39080, -4.48640",
         "country": "FR",
@@ -1860,7 +1860,7 @@
     },
     {
         "id": 10132,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École supérieure d'ingénieurs Réunion océan Indien",
         "location": "-20.87890, 55.47640",
         "country": "FR",
@@ -1875,7 +1875,7 @@
     },
     {
         "id": 10133,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "Institut national des sciences appliquées de Strasbourg",
         "location": "48.58390, 7.74550",
         "country": "FR",
@@ -1892,7 +1892,7 @@
     },
     {
         "id": 10134,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École nationale supérieure de chimie de Mulhouse",
         "location": "47.75000, 7.33330",
         "country": "FR",
@@ -1904,7 +1904,7 @@
     },
     {
         "id": 10135,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École nationale supérieure d'ingénieurs Sud Alsace",
         "location": "47.75000, 7.33330",
         "country": "FR",
@@ -1921,7 +1921,7 @@
     },
     {
         "id": 10136,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "Université de Strasbourg",
         "location": "48.58390, 7.74550",
         "country": "FR",
@@ -1941,7 +1941,7 @@
     },
     {
         "id": 10137,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École et observatoire des sciences de la Terre",
         "location": "48.58390, 7.74550",
         "country": "FR",
@@ -1952,7 +1952,7 @@
     },
     {
         "id": 10138,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École européenne de chimie, polymères et matériaux de Strasbourg",
         "location": "48.61500, 7.71250",
         "country": "FR",
@@ -1965,7 +1965,7 @@
     },
     {
         "id": 10139,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "Télécom physique Strasbourg",
         "location": "48.61500, 7.71250",
         "country": "FR",
@@ -1982,7 +1982,7 @@
     },
     {
         "id": 10140,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École supérieure de biotechnologie de Strasbourg",
         "location": "48.61500, 7.71250",
         "country": "FR",
@@ -1993,7 +1993,7 @@
     },
     {
         "id": 10141,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École nationale du génie de l'eau et de l'environnement de Strasbourg",
         "location": "48.58390, 7.74550",
         "country": "FR",
@@ -2004,7 +2004,7 @@
     },
     {
         "id": 10142,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École nationale d'ingénieurs de Tarbes",
         "location": "43.23280, 0.07810",
         "country": "FR",
@@ -2015,7 +2015,7 @@
     },
     {
         "id": 10143,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École nationale supérieure agronomique de Toulouse",
         "location": "43.52830, 1.52640",
         "country": "FR",
@@ -2027,7 +2027,7 @@
     },
     {
         "id": 10144,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École nationale supérieure des ingénieurs en arts chimiques et technologiques",
         "location": "43.58330, 1.45000",
         "country": "FR",
@@ -2044,7 +2044,7 @@
     },
     {
         "id": 10145,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École nationale supérieure d'électrotechnique, d'électronique, d'informatique, d'hydraulique et des télécommunications",
         "location": "43.59970, 1.45830",
         "country": "FR",
@@ -2061,7 +2061,7 @@
     },
     {
         "id": 10146,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "Institut national des sciences appliquées de Toulouse",
         "location": "43.57140, 1.46560",
         "country": "FR",
@@ -2082,7 +2082,7 @@
     },
     {
         "id": 10147,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "Institut national universitaire Jean-François Champollion (École d'ingénieurs ISIS)",
         "location": "43.92970, 2.14810",
         "country": "FR",
@@ -2095,7 +2095,7 @@
     },
     {
         "id": 10148,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "Université Toulouse III (UPSSITECH)",
         "location": "43.56030, 1.46810",
         "country": "FR",
@@ -2112,7 +2112,7 @@
     },
     {
         "id": 10149,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "Institut supérieur de l'aéronautique et de l'espace",
         "location": "43.56470, 1.48110",
         "country": "FR",
@@ -2126,7 +2126,7 @@
     },
     {
         "id": 10150,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École nationale de l'aviation civile",
         "location": "43.56080, 1.48000",
         "country": "FR",
@@ -2138,7 +2138,7 @@
     },
     {
         "id": 10151,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École nationale de la météorologie",
         "location": "43.56080, 1.48000",
         "country": "FR",
@@ -2149,7 +2149,7 @@
     },
     {
         "id": 10152,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École nationale supérieure des mines d'Albi-Carmaux",
         "location": "43.92970, 2.14810",
         "country": "FR",
@@ -2164,7 +2164,7 @@
     },
     {
         "id": 10153,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École d'ingénieurs de Purpan",
         "location": "43.61670, 1.38330",
         "country": "FR",
@@ -2176,7 +2176,7 @@
     },
     {
         "id": 10154,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "Conservatoire national des arts et métiers",
         "location": "48.86560, 2.35530",
         "country": "FR",
@@ -2204,7 +2204,7 @@
     },
     {
         "id": 10155,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "CNAM, École supérieure des géomètres et topographes",
         "location": "48.86560, 2.35530",
         "country": "FR",
@@ -2215,7 +2215,7 @@
     },
     {
         "id": 10156,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École nationale supérieure d'arts et métiers",
         "location": "48.83530, 2.35560",
         "country": "FR",
@@ -2233,7 +2233,7 @@
     },
     {
         "id": 10157,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École nationale supérieure de chimie de Paris",
         "location": "48.84610, 2.34560",
         "country": "FR",
@@ -2245,7 +2245,7 @@
     },
     {
         "id": 10158,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École polytechnique universitaire de Sorbonne Université",
         "location": "48.84720, 2.35610",
         "country": "FR",
@@ -2264,7 +2264,7 @@
     },
     {
         "id": 10159,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École d'ingénieurs Denis-Diderot",
         "location": "48.82830, 2.38440",
         "country": "FR",
@@ -2280,7 +2280,7 @@
     },
     {
         "id": 10160,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "Institut national des sciences et industries du vivant et de l'environnement - Université Paris-Saclay",
         "location": "48.71280, 2.16750",
         "country": "FR",
@@ -2292,7 +2292,7 @@
     },
     {
         "id": 10161,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École nationale supérieure des mines de Paris",
         "location": "48.84500, 2.33940",
         "country": "FR",
@@ -2303,7 +2303,7 @@
     },
     {
         "id": 10162,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École des ingénieurs de la ville de Paris",
         "location": "48.82860, 2.36220",
         "country": "FR",
@@ -2314,7 +2314,7 @@
     },
     {
         "id": 10163,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École supérieure de physique et de chimie industrielles de la ville de Paris",
         "location": "48.84470, 2.34860",
         "country": "FR",
@@ -2331,7 +2331,7 @@
     },
     {
         "id": 10164,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École centrale d'électronique",
         "location": "48.85000, 2.28330",
         "country": "FR",
@@ -2343,7 +2343,7 @@
     },
     {
         "id": 10165,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École supérieure d'informatique, électronique, automatique",
         "location": "48.82500, 2.26670",
         "country": "FR",
@@ -2357,7 +2357,7 @@
     },
     {
         "id": 10166,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "Institut supérieur d'électronique de Paris",
         "location": "48.85170, 2.32750",
         "country": "FR",
@@ -2371,7 +2371,7 @@
     },
     {
         "id": 10167,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "Institut catholique d'arts et métiers",
         "location": "48.85000, 2.28330",
         "country": "FR",
@@ -2384,7 +2384,7 @@
     },
     {
         "id": 10168,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "Institut supérieur de mécanique de Paris",
         "location": "48.91390, 2.32420",
         "country": "FR",
@@ -2396,7 +2396,7 @@
     },
     {
         "id": 10169,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École publique d'ingénieurs de la santé et du numérique",
         "location": "48.79000, 2.45000",
         "country": "FR",
@@ -2411,7 +2411,7 @@
     },
     {
         "id": 10170,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "Institut Galilée - Université Sorbonne Paris Nord",
         "location": "48.95670, 2.34280",
         "country": "FR",
@@ -2428,7 +2428,7 @@
     },
     {
         "id": 10171,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École supérieure d'ingénieurs de Paris-Est (ESIPE) de l'université Gustave Eiffel",
         "location": "48.84150, 2.58540",
         "country": "FR",
@@ -2446,7 +2446,7 @@
     },
     {
         "id": 10172,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École nationale des ponts et chaussées",
         "location": "48.84150, 2.58540",
         "country": "FR",
@@ -2462,7 +2462,7 @@
     },
     {
         "id": 10173,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École nationale des sciences géographiques",
         "location": "48.84470, 2.41750",
         "country": "FR",
@@ -2473,7 +2473,7 @@
     },
     {
         "id": 10175,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École supérieure d'ingénieurs en informatique et génie des télécommunications",
         "location": "48.78920, 2.36310",
         "country": "FR",
@@ -2485,7 +2485,7 @@
     },
     {
         "id": 10176,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École supérieure d'ingénieurs des travaux de la construction de Paris",
         "location": "48.81080, 2.32750",
         "country": "FR",
@@ -2496,7 +2496,7 @@
     },
     {
         "id": 10177,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "ESIEE Paris",
         "location": "48.84030, 2.57440",
         "country": "FR",
@@ -2508,7 +2508,7 @@
     },
     {
         "id": 10178,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École spéciale de mécanique et d'électricité",
         "location": "48.81330, 2.39000",
         "country": "FR",
@@ -2521,7 +2521,7 @@
     },
     {
         "id": 10179,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École pour l'informatique et les techniques avancées",
         "location": "48.81560, 2.35890",
         "country": "FR",
@@ -2533,7 +2533,7 @@
     },
     {
         "id": 10180,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "Institut polytechnique des sciences avancées",
         "location": "48.81330, 2.39000",
         "country": "FR",
@@ -2545,7 +2545,7 @@
     },
     {
         "id": 10181,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École spéciale des travaux publics, du bâtiment et de l'industrie",
         "location": "48.79000, 2.33330",
         "country": "FR",
@@ -2560,7 +2560,7 @@
     },
     {
         "id": 10182,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "Institut supérieur des biotechnologies de Paris",
         "location": "48.78920, 2.36310",
         "country": "FR",
@@ -2571,7 +2571,7 @@
     },
     {
         "id": 10183,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "Centre des hautes-études de la construction",
         "location": "48.81080, 2.32750",
         "country": "FR",
@@ -2582,7 +2582,7 @@
     },
     {
         "id": 10184,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "CentraleSupélec",
         "location": "48.70900, 2.16440",
         "country": "FR",
@@ -2603,7 +2603,7 @@
     },
     {
         "id": 10185,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École nationale supérieure de l'électronique et de ses applications",
         "location": "49.03810, 2.07330",
         "country": "FR",
@@ -2617,7 +2617,7 @@
     },
     {
         "id": 10186,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École nationale supérieure d'informatique pour l'industrie et l'entreprise",
         "location": "48.62810, 2.43310",
         "country": "FR",
@@ -2629,7 +2629,7 @@
     },
     {
         "id": 10187,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "Institut national des sciences et techniques nucléaires",
         "location": "48.72330, 2.14670",
         "country": "FR",
@@ -2640,7 +2640,7 @@
     },
     {
         "id": 10188,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "Institut des sciences et techniques des Yvelines",
         "location": "48.80140, 2.13030",
         "country": "FR",
@@ -2656,7 +2656,7 @@
     },
     {
         "id": 10189,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "Université Paris-Nanterre, UFR SITEC",
         "location": "48.90440, 2.21440",
         "country": "FR",
@@ -2667,7 +2667,7 @@
     },
     {
         "id": 10190,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École polytechnique universitaire de l'université Paris-Saclay",
         "location": "48.70000, 2.17000",
         "country": "FR",
@@ -2684,7 +2684,7 @@
     },
     {
         "id": 10191,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École polytechnique",
         "location": "48.71750, 2.21250",
         "country": "FR",
@@ -2707,7 +2707,7 @@
     },
     {
         "id": 10192,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École nationale supérieure du pétrole et des moteurs",
         "location": "48.87500, 2.17500",
         "country": "FR",
@@ -2718,7 +2718,7 @@
     },
     {
         "id": 10193,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "Télécom SudParis",
         "location": "48.62810, 2.43310",
         "country": "FR",
@@ -2732,7 +2732,7 @@
     },
     {
         "id": 10194,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École de biologie industrielle",
         "location": "49.03810, 2.07330",
         "country": "FR",
@@ -2743,7 +2743,7 @@
     },
     {
         "id": 10195,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "CY CERGY Paris Université CY TECH",
         "location": "49.03810, 2.07330",
         "country": "FR",
@@ -2759,7 +2759,7 @@
     },
     {
         "id": 10196,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "EPF",
         "location": "48.77500, 2.29170",
         "country": "FR",
@@ -2771,7 +2771,7 @@
     },
     {
         "id": 10197,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "ECAM-EPMI",
         "location": "49.03810, 2.07330",
         "country": "FR",
@@ -2782,7 +2782,7 @@
     },
     {
         "id": 10198,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École supérieure des techniques aéronautiques et de construction automobile",
         "location": "48.78330, 2.05000",
         "country": "FR",
@@ -2796,7 +2796,7 @@
     },
     {
         "id": 10199,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "Institut d'optique Graduate School - Université Paris-Saclay",
         "location": "48.71750, 2.21250",
         "country": "FR",
@@ -2808,7 +2808,7 @@
     },
     {
         "id": 10200,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École supérieure d'ingénieurs Léonard-de-Vinci",
         "location": "48.89170, 2.23890",
         "country": "FR",
@@ -2822,7 +2822,7 @@
     },
     {
         "id": 10201,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École supérieure de fonderie et de forge",
         "location": "48.82330, 2.21330",
         "country": "FR",
@@ -2833,7 +2833,7 @@
     },
     {
         "id": 10202,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École nationale de la statistique et de l'administration économique",
         "location": "48.71750, 2.21250",
         "country": "FR",
@@ -2845,7 +2845,7 @@
     },
     {
         "id": 10203,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "École nationale supérieure de techniques avancées",
         "location": "48.71750, 2.21250",
         "country": "FR",
@@ -2864,7 +2864,7 @@
     },
     {
         "id": 10204,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "Télécom Paris",
         "location": "48.71750, 2.21250",
         "country": "FR",
@@ -2878,7 +2878,7 @@
     },
     {
         "id": 10205,
-        "type": "École d'ingénieur",
+        "type": "École d'ingénieurs",
         "title": "CESI",
         "location": "48.90440, 2.21440",
         "country": "FR",
