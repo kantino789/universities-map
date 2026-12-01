@@ -9,3 +9,4 @@ final bool loadGermanData = true;
 final bool loadItalianData = true;
 final bool loadSpanishData = true;
 final bool loadPortugueseData = true;
+final bool loadUKData = true;

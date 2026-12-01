@@ -31,6 +31,16 @@ class _FilterPackageSelectionState extends State<FilterPackageSelection> {
         ),
       ),
     ];
+    if (loadUKData) {
+      packages.add(
+        DropdownMenuItem(
+          value: 6,
+          child: Builder(
+            builder: (context) => Text(AppLocalizations.of(context)!.packageUK),
+          ),
+        ),
+      );
+    }
     if (loadFrenchData) {
       packages.add(
         DropdownMenuItem(

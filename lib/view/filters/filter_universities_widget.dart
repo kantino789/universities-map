@@ -27,7 +27,8 @@ class FilterUniversitiesWidget extends StatelessWidget {
               loadGermanData ||
               loadItalianData ||
               loadSpanishData ||
-              loadPortugueseData) ...[
+              loadPortugueseData ||
+              loadUKData) ...[
             FilterPackageSelection(),
             FilterPackageCategoriesSelection(),
           ],

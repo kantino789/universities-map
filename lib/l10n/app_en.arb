@@ -47,6 +47,10 @@
   "@packagePortugal": {
     "description": "Portuguese university dataset option in the package selector"
   },
+  "packageUK": "United Kingdom",
+  "@packageUK": {
+    "description": "British university dataset option in the package selector"
+  },
   "resetFilters": "Reset Filters",
   "close": "Close",
   "mapLoadError": "Could not load map:\n{error}",

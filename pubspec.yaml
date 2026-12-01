@@ -99,6 +99,7 @@ flutter:
     - assets/italian_universities.json
     - assets/spanish_universities.json
     - assets/portuguese_universities.json
+    - assets/uk_universities.json
 
   # An image asset can refer to one or more resolution-specific "variants", see
   # https://flutter.dev/to/resolution-aware-images

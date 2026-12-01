@@ -18,6 +18,7 @@ class Editor extends StringPropertyChangeNotifier {
   final Map<String, Poi> _italianPoisById = {};
   final Map<String, Poi> _spanishPoisById = {};
   final Map<String, Poi> _portuguesePoisById = {};
+  final Map<String, Poi> _ukPoisById = {};
   Iterable<Poi> get displayedPois => _filteredPois();
 
   UniversitiesPackage _selectedPackage = UniversitiesPackage.general;
@@ -75,6 +76,9 @@ class Editor extends StringPropertyChangeNotifier {
       if (loadPortugueseData) {
         await _loadDataPackage(UniversitiesPackage.portuguese);
       }
+      if (loadUKData) {
+        await _loadDataPackage(UniversitiesPackage.uk);
+      }
       await Future.wait([_populateFavorites(), _populateNotes()]);
       return true;
     } catch (e) {
@@ -109,6 +113,10 @@ class Editor extends StringPropertyChangeNotifier {
       case UniversitiesPackage.portuguese:
         assetPath = 'assets/portuguese_universities.json';
         targetMap = _portuguesePoisById;
+        break;
+      case UniversitiesPackage.uk:
+        assetPath = 'assets/uk_universities.json';
+        targetMap = _ukPoisById;
         break;
     }
     final String response = await rootBundle.loadString(assetPath);
@@ -253,6 +261,9 @@ class Editor extends StringPropertyChangeNotifier {
         break;
       case UniversitiesPackage.portuguese:
         targetMap = _portuguesePoisById;
+        break;
+      case UniversitiesPackage.uk:
+        targetMap = _ukPoisById;
         break;
     }
     var matchingPois = targetMap.values;
