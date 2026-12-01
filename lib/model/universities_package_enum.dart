@@ -9,7 +9,7 @@ enum UniversitiesPackage {
 
 final Map<UniversitiesPackage, Iterable<String>> _packageToCategories = {
   UniversitiesPackage.general: ["All"],
-  UniversitiesPackage.french: ["All", "university", "iut", "engineer"],
+  UniversitiesPackage.french: ["All", "Université", "IUT", "École d'ingénieur"],
   UniversitiesPackage.german: [
     "All",
     "Fachhochschule",
