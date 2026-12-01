@@ -120,7 +120,6 @@ void main() {
             id: 'test',
             title: 'A university with a long title',
             type: 'university',
-            description: '',
             location: const LatLng(0, 0),
             country: 'FR',
             subjects: hasSubjects

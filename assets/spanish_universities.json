@@ -3,7 +3,6 @@
         "id": 40000,
         "type": "Universidad",
         "title": "Universidad de Almería",
-        "description": "",
         "location": "36.83361, -2.40472",
         "country": "ES",
         "subjects": [
@@ -35,7 +34,6 @@
         "id": 40001,
         "type": "Universidad",
         "title": "Universidad de Cádiz",
-        "description": "",
         "location": "36.53056, -6.29750",
         "country": "ES",
         "subjects": [
@@ -73,7 +71,6 @@
         "id": 40002,
         "type": "Universidad",
         "title": "Universidad de Córdoba",
-        "description": "",
         "location": "37.88833, -4.77944",
         "country": "ES",
         "subjects": [
@@ -107,7 +104,6 @@
         "id": 40003,
         "type": "Universidad",
         "title": "Universidad Loyola Andalucía",
-        "description": "",
         "location": "37.33083, -5.92694",
         "country": "ES",
         "subjects": [
@@ -132,7 +128,6 @@
         "id": 40004,
         "type": "Universidad",
         "title": "Universidad de Granada",
-        "description": "",
         "location": "37.18167, -3.59889",
         "country": "ES",
         "subjects": [
@@ -153,7 +148,6 @@
         "id": 40005,
         "type": "Universidad",
         "title": "Universidad de Huelva",
-        "description": "",
         "location": "37.26556, -6.94278",
         "country": "ES",
         "subjects": [
@@ -184,7 +178,6 @@
         "id": 40006,
         "type": "Universidad",
         "title": "Universidad de Jaén",
-        "description": "",
         "location": "37.78639, -3.78444",
         "country": "ES",
         "subjects": [
@@ -216,7 +209,6 @@
         "id": 40007,
         "type": "Universidad",
         "title": "Universidad de Málaga",
-        "description": "",
         "location": "36.71472, -4.47944",
         "country": "ES",
         "subjects": [
@@ -232,7 +224,6 @@
         "id": 40008,
         "type": "Universidad",
         "title": "Universidad Internacional de Andalucía",
-        "description": "",
         "location": "37.41167, -5.98611",
         "country": "ES",
         "subjects": [
@@ -256,7 +247,6 @@
         "id": 40009,
         "type": "Universidad",
         "title": "Universidad Pablo de Olavide",
-        "description": "",
         "location": "37.35639, -5.93500",
         "country": "ES",
         "subjects": [
@@ -282,7 +272,6 @@
         "id": 40010,
         "type": "Universidad",
         "title": "Universidad de Sevilla",
-        "description": "",
         "location": "37.38278, -5.99028",
         "country": "ES",
         "subjects": [
@@ -306,7 +295,6 @@
         "id": 40011,
         "type": "Universidad",
         "title": "Universidad San Jorge",
-        "description": "",
         "location": "41.87528, -0.71833",
         "country": "ES",
         "subjects": [
@@ -327,7 +315,6 @@
         "id": 40012,
         "type": "Universidad",
         "title": "Universidad de Zaragoza",
-        "description": "",
         "location": "41.64444, -0.88722",
         "country": "ES",
         "subjects": [
@@ -349,7 +336,6 @@
         "id": 40013,
         "type": "Universidad",
         "title": "Universidad de Oviedo",
-        "description": "",
         "location": "43.36194, -5.84833",
         "country": "ES",
         "subjects": [
@@ -366,7 +352,6 @@
         "id": 40014,
         "type": "Universidad",
         "title": "Universidad de Las Palmas de Gran Canaria",
-        "description": "",
         "location": "28.10667, -15.41667",
         "country": "ES",
         "subjects": [
@@ -395,7 +380,6 @@
         "id": 40015,
         "type": "Universidad",
         "title": "Universidad de La Laguna",
-        "description": "",
         "location": "28.48167, -16.31667",
         "country": "ES",
         "subjects": [
@@ -409,7 +393,6 @@
         "id": 40016,
         "type": "Universidad",
         "title": "Universidad de Cantabria",
-        "description": "",
         "location": "43.47139, -3.80417",
         "country": "ES",
         "subjects": [
@@ -441,7 +424,6 @@
         "id": 40017,
         "type": "Universidad",
         "title": "Universidad Católica de Ávila",
-        "description": "",
         "location": "40.65583, -4.69833",
         "country": "ES",
         "subjects": [
@@ -463,7 +445,6 @@
         "id": 40018,
         "type": "Universidad",
         "title": "Universidad de Burgos",
-        "description": "",
         "location": "42.35139, -3.68139",
         "country": "ES",
         "subjects": [
@@ -493,7 +474,6 @@
         "id": 40019,
         "type": "Universidad",
         "title": "Universidad de León",
-        "description": "",
         "location": "42.61806, -5.56028",
         "country": "ES",
         "subjects": [
@@ -526,7 +506,6 @@
         "id": 40020,
         "type": "Universidad",
         "title": "Universidad Pontificia de Salamanca",
-        "description": "",
         "location": "40.96167, -5.66639",
         "country": "ES",
         "subjects": [
@@ -545,7 +524,6 @@
         "id": 40021,
         "type": "Universidad",
         "title": "Universidad de Salamanca",
-        "description": "",
         "location": "40.96139, -5.66750",
         "country": "ES",
         "subjects": [
@@ -563,7 +541,6 @@
         "id": 40022,
         "type": "Universidad",
         "title": "IE University",
-        "description": "",
         "location": "40.95222, -4.11944",
         "country": "ES",
         "subjects": [
@@ -586,7 +563,6 @@
         "id": 40023,
         "type": "Universidad",
         "title": "Universidad Europea Miguel de Cervantes",
-        "description": "",
         "location": "41.63056, -4.71667",
         "country": "ES",
         "subjects": [
@@ -607,7 +583,6 @@
         "id": 40024,
         "type": "Universidad",
         "title": "Universidad de Valladolid",
-        "description": "",
         "location": "41.65222, -4.72361",
         "country": "ES",
         "subjects": [
@@ -623,7 +598,6 @@
         "id": 40025,
         "type": "Universidad",
         "title": "Universidad de Castilla-La Mancha",
-        "description": "",
         "location": "38.99056, -3.92056",
         "country": "ES",
         "subjects": [
@@ -639,7 +613,6 @@
         "id": 40026,
         "type": "Universidad",
         "title": "Universitat Abat Oliba CEU",
-        "description": "",
         "location": "41.40944, 2.13194",
         "country": "ES",
         "subjects": [
@@ -658,7 +631,6 @@
         "id": 40027,
         "type": "Universidad",
         "title": "Universitat Autònoma de Barcelona",
-        "description": "",
         "location": "41.50083, 2.10333",
         "country": "ES",
         "subjects": [
@@ -681,7 +653,6 @@
         "id": 40028,
         "type": "Universidad",
         "title": "Universitat de Barcelona",
-        "description": "",
         "location": "41.38667, 2.16361",
         "country": "ES",
         "subjects": [
@@ -705,7 +676,6 @@
         "id": 40029,
         "type": "Universidad",
         "title": "Universitat Internacional de Catalunya",
-        "description": "",
         "location": "41.40556, 2.12333",
         "country": "ES",
         "subjects": [
@@ -726,7 +696,6 @@
         "id": 40030,
         "type": "Universidad",
         "title": "Universitat Oberta de Catalunya",
-        "description": "",
         "location": "41.40639, 2.19444",
         "country": "ES",
         "subjects": [
@@ -753,7 +722,6 @@
         "id": 40031,
         "type": "Universidad",
         "title": "Universitat Politècnica de Catalunya",
-        "description": "",
         "location": "41.38833, 2.11333",
         "country": "ES",
         "subjects": [
@@ -776,7 +744,6 @@
         "id": 40032,
         "type": "Universidad",
         "title": "Universitat Pompeu Fabra",
-        "description": "",
         "location": "41.38028, 2.17944",
         "country": "ES",
         "subjects": [
@@ -798,7 +765,6 @@
         "id": 40033,
         "type": "Universidad",
         "title": "Universitat Ramon Llull",
-        "description": "",
         "location": "41.40833, 2.13139",
         "country": "ES",
         "subjects": [
@@ -828,7 +794,6 @@
         "id": 40034,
         "type": "Universidad",
         "title": "Universitat de Vic",
-        "description": "",
         "location": "41.93333, 2.24833",
         "country": "ES",
         "subjects": [
@@ -853,7 +818,6 @@
         "id": 40035,
         "type": "Universidad",
         "title": "Universitat de Girona",
-        "description": "",
         "location": "41.98583, 2.82833",
         "country": "ES",
         "subjects": [
@@ -868,7 +832,6 @@
         "id": 40036,
         "type": "Universidad",
         "title": "Universitat de Lleida",
-        "description": "",
         "location": "41.61528, 0.62167",
         "country": "ES",
         "subjects": [
@@ -899,7 +862,6 @@
         "id": 40037,
         "type": "Universidad",
         "title": "Universitat Rovira i Virgili",
-        "description": "",
         "location": "41.11667, 1.25556",
         "country": "ES",
         "subjects": [
@@ -913,7 +875,6 @@
         "id": 40038,
         "type": "Universidad",
         "title": "Universidad de Alcalá",
-        "description": "",
         "location": "40.48278, -3.36333",
         "country": "ES",
         "subjects": [
@@ -928,7 +889,6 @@
         "id": 40039,
         "type": "Universidad",
         "title": "Universidad Alfonso X El Sabio",
-        "description": "",
         "location": "40.44361, -3.99167",
         "country": "ES",
         "subjects": [
@@ -957,7 +917,6 @@
         "id": 40040,
         "type": "Universidad",
         "title": "Universidad Antonio de Nebrija",
-        "description": "",
         "location": "40.57333, -3.92667",
         "country": "ES",
         "subjects": [
@@ -979,7 +938,6 @@
         "id": 40041,
         "type": "Universidad",
         "title": "Universidad Autónoma de Madrid",
-        "description": "",
         "location": "40.54583, -3.69556",
         "country": "ES",
         "subjects": [
@@ -1002,7 +960,6 @@
         "id": 40042,
         "type": "Universidad",
         "title": "Universidad Camilo José Cela",
-        "description": "",
         "location": "40.44583, -3.95333",
         "country": "ES",
         "subjects": [
@@ -1023,7 +980,6 @@
         "id": 40043,
         "type": "Universidad",
         "title": "Universidad Carlos III de Madrid",
-        "description": "",
         "location": "40.31667, -3.72667",
         "country": "ES",
         "subjects": [
@@ -1057,7 +1013,6 @@
         "id": 40044,
         "type": "Universidad",
         "title": "Universidad CEU San Pablo",
-        "description": "",
         "location": "40.44167, -3.71333",
         "country": "ES",
         "subjects": [
@@ -1084,7 +1039,6 @@
         "id": 40045,
         "type": "Universidad",
         "title": "Universidad Complutense de Madrid",
-        "description": "",
         "location": "40.44833, -3.72667",
         "country": "ES",
         "subjects": [
@@ -1105,7 +1059,6 @@
         "id": 40046,
         "type": "Universidad",
         "title": "Universidad a Distancia de Madrid",
-        "description": "",
         "location": "40.64833, -4.01167",
         "country": "ES",
         "subjects": [
@@ -1127,7 +1080,6 @@
         "id": 40047,
         "type": "Universidad",
         "title": "Universidad Europea de Madrid",
-        "description": "",
         "location": "40.37333, -3.91833",
         "country": "ES",
         "subjects": [
@@ -1159,7 +1111,6 @@
         "id": 40048,
         "type": "Universidad",
         "title": "Universidad Francisco de Vitoria",
-        "description": "",
         "location": "40.44167, -3.83556",
         "country": "ES",
         "subjects": [
@@ -1182,7 +1133,6 @@
         "id": 40049,
         "type": "Universidad",
         "title": "Universidad Politécnica de Madrid",
-        "description": "",
         "location": "40.44667, -3.72556",
         "country": "ES",
         "subjects": [
@@ -1204,7 +1154,6 @@
         "id": 40050,
         "type": "Universidad",
         "title": "Universidad Pontificia Comillas",
-        "description": "",
         "location": "40.42944, -3.71167",
         "country": "ES",
         "subjects": [
@@ -1231,7 +1180,6 @@
         "id": 40051,
         "type": "Universidad",
         "title": "Universidad Rey Juan Carlos",
-        "description": "",
         "location": "40.33583, -3.87333",
         "country": "ES",
         "subjects": [
@@ -1245,7 +1193,6 @@
         "id": 40052,
         "type": "Universidad",
         "title": "Universidad de Navarra",
-        "description": "",
         "location": "42.80167, -1.66056",
         "country": "ES",
         "subjects": [
@@ -1265,7 +1212,6 @@
         "id": 40053,
         "type": "Universidad",
         "title": "Universidad Pública de Navarra",
-        "description": "",
         "location": "42.79944, -1.63556",
         "country": "ES",
         "subjects": [
@@ -1293,7 +1239,6 @@
         "id": 40054,
         "type": "Universidad",
         "title": "Universidad de Alicante",
-        "description": "",
         "location": "38.38444, -0.51333",
         "country": "ES",
         "subjects": [
@@ -1311,7 +1256,6 @@
         "id": 40055,
         "type": "Universidad",
         "title": "Universidad Miguel Hernández de Elche",
-        "description": "",
         "location": "38.27556, -0.68833",
         "country": "ES",
         "subjects": [
@@ -1340,7 +1284,6 @@
         "id": 40056,
         "type": "Universidad",
         "title": "Universitat Jaume I",
-        "description": "",
         "location": "39.99444, -0.06833",
         "country": "ES",
         "subjects": [
@@ -1352,7 +1295,6 @@
         "id": 40057,
         "type": "Universidad",
         "title": "Universidad Católica de Valencia San Vicente Mártir",
-        "description": "",
         "location": "39.47667, -0.38167",
         "country": "ES",
         "subjects": [
@@ -1375,7 +1317,6 @@
         "id": 40058,
         "type": "Universidad",
         "title": "Universidad CEU Cardenal Herrera",
-        "description": "",
         "location": "39.54667, -0.38833",
         "country": "ES",
         "subjects": [
@@ -1397,7 +1338,6 @@
         "id": 40059,
         "type": "Universidad",
         "title": "Universitat Politècnica de València",
-        "description": "",
         "location": "39.48167, -0.34333",
         "country": "ES",
         "subjects": [
@@ -1418,7 +1358,6 @@
         "id": 40060,
         "type": "Universidad",
         "title": "Universitat de València",
-        "description": "",
         "location": "39.47833, -0.36333",
         "country": "ES",
         "subjects": [
@@ -1446,7 +1385,6 @@
         "id": 40061,
         "type": "Universidad",
         "title": "Universidad Internacional de Valencia",
-        "description": "",
         "location": "39.47167, -0.37667",
         "country": "ES",
         "subjects": [
@@ -1466,7 +1404,6 @@
         "id": 40062,
         "type": "Universidad",
         "title": "Universidad internacional Menéndez Pelayo",
-        "description": "",
         "location": "43.46833, -3.76667",
         "country": "ES",
         "subjects": [
@@ -1489,7 +1426,6 @@
         "id": 40063,
         "type": "Universidad",
         "title": "Universidad Nacional de Educación a Distancia",
-        "description": "",
         "location": "40.44833, -3.73333",
         "country": "ES",
         "subjects": [
@@ -1518,7 +1454,6 @@
         "id": 40064,
         "type": "Universidad",
         "title": "Universidad de Extremadura",
-        "description": "",
         "location": "38.88333, -7.00833",
         "country": "ES",
         "subjects": [
@@ -1535,7 +1470,6 @@
         "id": 40065,
         "type": "Universidad",
         "title": "Universidade da Coruña",
-        "description": "",
         "location": "43.33333, -8.41167",
         "country": "ES",
         "subjects": [
@@ -1564,7 +1498,6 @@
         "id": 40066,
         "type": "Universidad",
         "title": "Universidade de Santiago de Compostela",
-        "description": "",
         "location": "42.87833, -8.54556",
         "country": "ES",
         "subjects": [
@@ -1583,7 +1516,6 @@
         "id": 40067,
         "type": "Universidad",
         "title": "Universidade de Vigo",
-        "description": "",
         "location": "42.16833, -8.68833",
         "country": "ES",
         "subjects": [
@@ -1603,7 +1535,6 @@
         "id": 40068,
         "type": "Universidad",
         "title": "Universitat de les Illes Balears",
-        "description": "",
         "location": "39.63833, 2.64667",
         "country": "ES",
         "subjects": [
@@ -1633,7 +1564,6 @@
         "id": 40069,
         "type": "Universidad",
         "title": "Universidad Internacional de La Rioja",
-        "description": "",
         "location": "42.46333, -2.42667",
         "country": "ES",
         "subjects": [
@@ -1655,7 +1585,6 @@
         "id": 40070,
         "type": "Universidad",
         "title": "Universidad de La Rioja",
-        "description": "",
         "location": "42.46556, -2.42833",
         "country": "ES",
         "subjects": [
@@ -1680,7 +1609,6 @@
         "id": 40071,
         "type": "Universidad",
         "title": "Universidad de Deusto",
-        "description": "",
         "location": "43.27167, -2.93833",
         "country": "ES",
         "subjects": [
@@ -1711,7 +1639,6 @@
         "id": 40072,
         "type": "Universidad",
         "title": "Euskal Herriko Unibertsitatea",
-        "description": "",
         "location": "43.33167, -2.96833",
         "country": "ES",
         "subjects": [
@@ -1732,7 +1659,6 @@
         "id": 40073,
         "type": "Universidad",
         "title": "Mondragon Unibertsitatea",
-        "description": "",
         "location": "43.06333, -2.50556",
         "country": "ES",
         "subjects": [
@@ -1755,7 +1681,6 @@
         "id": 40074,
         "type": "Universidad",
         "title": "Universidad Católica San Antonio de Murcia",
-        "description": "",
         "location": "37.99167, -1.18556",
         "country": "ES",
         "subjects": [
@@ -1782,7 +1707,6 @@
         "id": 40075,
         "type": "Universidad",
         "title": "Universidad de Murcia",
-        "description": "",
         "location": "37.98556, -1.12833",
         "country": "ES",
         "subjects": [
@@ -1802,7 +1726,6 @@
         "id": 40076,
         "type": "Universidad",
         "title": "Universidad Politécnica de Cartagena",
-        "description": "",
         "location": "37.60167, -0.97833",
         "country": "ES",
         "subjects": [

@@ -3,7 +3,6 @@
         "id": 10000,
         "type": "École d'ingénieur",
         "title": "École centrale de Marseille",
-        "description": "",
         "location": "43.34582, 5.43477",
         "country": "FR",
         "subjects": [],
@@ -13,7 +12,6 @@
         "id": 10001,
         "type": "École d'ingénieur",
         "title": "École polytechnique universitaire de Marseille",
-        "description": "",
         "location": "43.24357, 5.44199",
         "country": "FR",
         "subjects": [
@@ -37,7 +35,6 @@
         "id": 10002,
         "type": "École d'ingénieur",
         "title": "École de l'air et de l'espace",
-        "description": "",
         "location": "43.52440, 5.01670",
         "country": "FR",
         "subjects": [],
@@ -47,7 +44,6 @@
         "id": 10003,
         "type": "École d'ingénieur",
         "title": "Institut supérieur du bâtiment et des travaux publics",
-        "description": "",
         "location": "43.30397, 5.41164",
         "country": "FR",
         "subjects": [
@@ -59,7 +55,6 @@
         "id": 10004,
         "type": "École d'ingénieur",
         "title": "Université de technologie de Compiègne",
-        "description": "",
         "location": "49.40058, 2.79815",
         "country": "FR",
         "subjects": [
@@ -77,7 +72,6 @@
         "id": 10005,
         "type": "École d'ingénieur",
         "title": "École supérieure de chimie organique et minérale",
-        "description": "",
         "location": "49.41400, 2.82700",
         "country": "FR",
         "subjects": [
@@ -90,7 +84,6 @@
         "id": 10006,
         "type": "École d'ingénieur",
         "title": "Institut polytechnique UniLaSalle",
-        "description": "",
         "location": "49.45800, 2.07200",
         "country": "FR",
         "subjects": [
@@ -105,7 +98,6 @@
         "id": 10007,
         "type": "École d'ingénieur",
         "title": "École supérieure d'ingénieurs en électronique et électrotechnique d'Amiens",
-        "description": "",
         "location": "49.88500, 2.29600",
         "country": "FR",
         "subjects": [
@@ -118,7 +110,6 @@
         "id": 10008,
         "type": "École d'ingénieur",
         "title": "École d'ingénieurs des sciences aérospatiales",
-        "description": "",
         "location": "49.03800, 2.07300",
         "country": "FR",
         "subjects": [
@@ -131,7 +122,6 @@
         "id": 10009,
         "type": "École d'ingénieur",
         "title": "École nationale supérieure de mécanique et des microtechniques",
-        "description": "",
         "location": "47.24890, 6.07460",
         "country": "FR",
         "subjects": [
@@ -143,7 +133,6 @@
         "id": 10010,
         "type": "École d'ingénieur",
         "title": "Université de technologie de Belfort-Montbéliard",
-        "description": "",
         "location": "47.64150, 6.84020",
         "country": "FR",
         "subjects": [
@@ -162,7 +151,6 @@
         "id": 10011,
         "type": "École d'ingénieur",
         "title": "Institut supérieur d'ingénieurs de Franche-Comté",
-        "description": "",
         "location": "47.24840, 6.02760",
         "country": "FR",
         "subjects": [
@@ -174,7 +162,6 @@
         "id": 10012,
         "type": "École d'ingénieur",
         "title": "École Nationale Supérieure de Matériaux, d'Agroalimentaire et de Chimie",
-        "description": "",
         "location": "44.80800, -0.60800",
         "country": "FR",
         "subjects": [
@@ -193,7 +180,6 @@
         "id": 10013,
         "type": "École d'ingénieur",
         "title": "École nationale supérieure d'électronique, informatique, télécommunications, mathématiques et mécanique de Bordeaux",
-        "description": "",
         "location": "44.80800, -0.60800",
         "country": "FR",
         "subjects": [
@@ -211,7 +197,6 @@
         "id": 10014,
         "type": "École d'ingénieur",
         "title": "École nationale supérieure de technologie des biomolécules de Bordeaux",
-        "description": "",
         "location": "44.80800, -0.60800",
         "country": "FR",
         "subjects": [
@@ -223,7 +208,6 @@
         "id": 10015,
         "type": "École d'ingénieur",
         "title": "École nationale supérieure de cognitique",
-        "description": "",
         "location": "44.80800, -0.60800",
         "country": "FR",
         "subjects": [
@@ -236,7 +220,6 @@
         "id": 10016,
         "type": "École d'ingénieur",
         "title": "École nationale supérieure en environnement, géoressources et ingénierie du développement durable",
-        "description": "",
         "location": "44.80800, -0.60800",
         "country": "FR",
         "subjects": [
@@ -249,7 +232,6 @@
         "id": 10017,
         "type": "École d'ingénieur",
         "title": "École nationale supérieure pour la performance industrielle et la maintenance aéronautique",
-        "description": "",
         "location": "44.80800, -0.60800",
         "country": "FR",
         "subjects": [
@@ -262,7 +244,6 @@
         "id": 10018,
         "type": "École d'ingénieur",
         "title": "École nationale supérieure en génie des technologies industrielles",
-        "description": "",
         "location": "43.31300, -0.36600",
         "country": "FR",
         "subjects": [
@@ -276,7 +257,6 @@
         "id": 10019,
         "type": "École d'ingénieur",
         "title": "Institut supérieur aquitain du bâtiment et des travaux publics",
-        "description": "",
         "location": "43.48300, -1.55800",
         "country": "FR",
         "subjects": [
@@ -288,7 +268,6 @@
         "id": 10020,
         "type": "École d'ingénieur",
         "title": "École nationale supérieure des sciences agronomiques de Bordeaux Aquitaine",
-        "description": "",
         "location": "44.78650, -0.59600",
         "country": "FR",
         "subjects": [
@@ -302,7 +281,6 @@
         "id": 10021,
         "type": "École d'ingénieur",
         "title": "École supérieure des technologies industrielles avancées",
-        "description": "",
         "location": "43.47500, -1.51600",
         "country": "FR",
         "subjects": [],
@@ -312,7 +290,6 @@
         "id": 10022,
         "type": "École d'ingénieur",
         "title": "École d'ingénieurs SIGMA Clermont",
-        "description": "",
         "location": "45.75970, 3.11140",
         "country": "FR",
         "subjects": [
@@ -327,7 +304,6 @@
         "id": 10023,
         "type": "École d'ingénieur",
         "title": "École polytechnique universitaire de l’institut national polytechnique Clermont Auvergne",
-        "description": "",
         "location": "45.76000, 3.11300",
         "country": "FR",
         "subjects": [
@@ -347,7 +323,6 @@
         "id": 10024,
         "type": "École d'ingénieur",
         "title": "Institut supérieur d’informatique, de modélisation et de leurs applications",
-        "description": "",
         "location": "45.75970, 3.11140",
         "country": "FR",
         "subjects": [
@@ -360,7 +335,6 @@
         "id": 10025,
         "type": "École d'ingénieur",
         "title": "École d'ingénieurs Paoli Tech",
-        "description": "",
         "location": "42.40720, 9.15540",
         "country": "FR",
         "subjects": [
@@ -372,7 +346,6 @@
         "id": 10026,
         "type": "École d'ingénieur",
         "title": "École supérieure d'ingénieurs de recherche en matériaux",
-        "description": "",
         "location": "47.29170, 5.06170",
         "country": "FR",
         "subjects": [
@@ -389,7 +362,6 @@
         "id": 10027,
         "type": "École d'ingénieur",
         "title": "Institut supérieur de l'automobile et des transports de Nevers",
-        "description": "",
         "location": "46.99080, 3.15940",
         "country": "FR",
         "subjects": [
@@ -404,7 +376,6 @@
         "id": 10028,
         "type": "École d'ingénieur",
         "title": "Institut national supérieur des sciences agronomiques, de l'alimentation et de l'environnement",
-        "description": "",
         "location": "47.32200, 5.04150",
         "country": "FR",
         "subjects": [
@@ -418,7 +389,6 @@
         "id": 10029,
         "type": "École d'ingénieur",
         "title": "Institut polytechnique de Grenoble",
-        "description": "",
         "location": "45.19150, 5.76750",
         "country": "FR",
         "subjects": [
@@ -432,7 +402,6 @@
         "id": 10030,
         "type": "École d'ingénieur",
         "title": "École nationale supérieure de l'énergie, l'eau et l'environnement",
-        "description": "",
         "location": "45.19150, 5.76750",
         "country": "FR",
         "subjects": [
@@ -446,7 +415,6 @@
         "id": 10031,
         "type": "École d'ingénieur",
         "title": "École nationale supérieure de génie industriel",
-        "description": "",
         "location": "45.19150, 5.76750",
         "country": "FR",
         "subjects": [
@@ -459,7 +427,6 @@
         "id": 10032,
         "type": "École d'ingénieur",
         "title": "École nationale supérieure d'informatique et de mathématiques appliquées",
-        "description": "",
         "location": "45.19150, 5.76750",
         "country": "FR",
         "subjects": [
@@ -472,7 +439,6 @@
         "id": 10033,
         "type": "École d'ingénieur",
         "title": "École nationale supérieure de physique, électronique, matériaux",
-        "description": "",
         "location": "45.19150, 5.76750",
         "country": "FR",
         "subjects": [
@@ -488,7 +454,6 @@
         "id": 10034,
         "type": "École d'ingénieur",
         "title": "École nationale supérieure en systèmes avancés et réseaux",
-        "description": "",
         "location": "45.04170, 4.89720",
         "country": "FR",
         "subjects": [
@@ -503,7 +468,6 @@
         "id": 10035,
         "type": "École d'ingénieur",
         "title": "École internationale du papier, de la communication imprimée et des biomatériaux",
-        "description": "",
         "location": "45.19150, 5.76750",
         "country": "FR",
         "subjects": [
@@ -515,7 +479,6 @@
         "id": 10036,
         "type": "École d'ingénieur",
         "title": "École polytechnique universitaire de Savoie",
-        "description": "",
         "location": "45.64800, 5.86400",
         "country": "FR",
         "subjects": [
@@ -532,7 +495,6 @@
         "id": 10037,
         "type": "École d'ingénieur",
         "title": "École polytechnique universitaire de l'Institut Polytechnique de Grenoble",
-        "description": "",
         "location": "45.19150, 5.76750",
         "country": "FR",
         "subjects": [
@@ -552,7 +514,6 @@
         "id": 10038,
         "type": "École d'ingénieur",
         "title": "Université des Antilles",
-        "description": "",
         "location": "16.23070, -61.53320",
         "country": "FR",
         "subjects": [
@@ -565,7 +526,6 @@
         "id": 10039,
         "type": "École d'ingénieur",
         "title": "École centrale de Lille",
-        "description": "",
         "location": "50.60990, 3.13750",
         "country": "FR",
         "subjects": [],
@@ -575,7 +535,6 @@
         "id": 10040,
         "type": "École d'ingénieur",
         "title": "École centrale de Lille (ITEEM)",
-        "description": "",
         "location": "50.60990, 3.13750",
         "country": "FR",
         "subjects": [
@@ -589,7 +548,6 @@
         "id": 10041,
         "type": "École d'ingénieur",
         "title": "École centrale de Lille (IG2I)",
-        "description": "",
         "location": "50.43330, 2.83330",
         "country": "FR",
         "subjects": [
@@ -604,7 +562,6 @@
         "id": 10042,
         "type": "École d'ingénieur",
         "title": "École nationale supérieure de chimie de Lille",
-        "description": "",
         "location": "50.60990, 3.13750",
         "country": "FR",
         "subjects": [
@@ -617,7 +574,6 @@
         "id": 10043,
         "type": "École d'ingénieur",
         "title": "École nationale supérieure des arts et industries textiles",
-        "description": "",
         "location": "50.69220, 3.17440",
         "country": "FR",
         "subjects": [
@@ -629,7 +585,6 @@
         "id": 10044,
         "type": "École d'ingénieur",
         "title": "Institut national des sciences appliquées Hauts-de-France",
-        "description": "",
         "location": "50.35280, 3.51860",
         "country": "FR",
         "subjects": [
@@ -648,7 +603,6 @@
         "id": 10045,
         "type": "École d'ingénieur",
         "title": "École polytechnique universitaire de Lille",
-        "description": "",
         "location": "50.60990, 3.13750",
         "country": "FR",
         "subjects": [
@@ -666,7 +620,6 @@
         "id": 10046,
         "type": "École d'ingénieur",
         "title": "École nationale supérieure Mines-Télécom Lille Douai",
-        "description": "",
         "location": "50.37080, 3.07920",
         "country": "FR",
         "subjects": [
@@ -689,7 +642,6 @@
         "id": 10047,
         "type": "École d'ingénieur",
         "title": "École d'ingénieurs du Littoral-Côte-d'Opale",
-        "description": "",
         "location": "50.95130, 1.85870",
         "country": "FR",
         "subjects": [
@@ -706,7 +658,6 @@
         "id": 10048,
         "type": "École d'ingénieur",
         "title": "JUNIA (ex Yncréa Hauts-de-France) (ex groupe HEI-ISA-ISEN) / École des hautes études d'ingénieur",
-        "description": "",
         "location": "50.63330, 3.06670",
         "country": "FR",
         "subjects": [],
@@ -716,7 +667,6 @@
         "id": 10049,
         "type": "École d'ingénieur",
         "title": "JUNIA (ex Yncréa Hauts-de-France) (ex groupe HEI-ISA-ISEN) / Institut supérieur de l'électronique et du numérique",
-        "description": "",
         "location": "50.63330, 3.06670",
         "country": "FR",
         "subjects": [
@@ -731,7 +681,6 @@
         "id": 10050,
         "type": "École d'ingénieur",
         "title": "JUNIA (ex Yncréa Hauts-de-France) (ex groupe HEI-ISA-ISEN) / Institut supérieur d'agriculture de Lille Yncréa Hauts-de-France",
-        "description": "",
         "location": "50.63330, 3.06670",
         "country": "FR",
         "subjects": [
@@ -744,7 +693,6 @@
         "id": 10051,
         "type": "École d'ingénieur",
         "title": "École d'ingénieurs ENSIL-ENSCI",
-        "description": "",
         "location": "45.85000, 1.25000",
         "country": "FR",
         "subjects": [
@@ -761,7 +709,6 @@
         "id": 10052,
         "type": "École d'ingénieur",
         "title": "Institut d'ingénierie informatique de Limoges",
-        "description": "",
         "location": "45.85000, 1.25000",
         "country": "FR",
         "subjects": [
@@ -774,7 +721,6 @@
         "id": 10053,
         "type": "École d'ingénieur",
         "title": "École centrale de Lyon",
-        "description": "",
         "location": "45.78690, 4.77580",
         "country": "FR",
         "subjects": [
@@ -786,7 +732,6 @@
         "id": 10054,
         "type": "École d'ingénieur",
         "title": "École nationale d'ingénieurs de Saint-Étienne",
-        "description": "",
         "location": "45.43970, 4.38720",
         "country": "FR",
         "subjects": [
@@ -800,7 +745,6 @@
         "id": 10055,
         "type": "École d'ingénieur",
         "title": "Institut national des sciences appliquées de Lyon",
-        "description": "",
         "location": "45.78420, 4.87890",
         "country": "FR",
         "subjects": [
@@ -823,7 +767,6 @@
         "id": 10056,
         "type": "École d'ingénieur",
         "title": "Télécom Saint-Étienne",
-        "description": "",
         "location": "45.43970, 4.38720",
         "country": "FR",
         "subjects": [
@@ -840,7 +783,6 @@
         "id": 10057,
         "type": "École d'ingénieur",
         "title": "École polytechnique universitaire de l'université Lyon-I",
-        "description": "",
         "location": "45.78330, 4.86670",
         "country": "FR",
         "subjects": [
@@ -858,7 +800,6 @@
         "id": 10058,
         "type": "École d'ingénieur",
         "title": "École nationale des travaux publics de l'État",
-        "description": "",
         "location": "45.78330, 4.91670",
         "country": "FR",
         "subjects": [
@@ -874,7 +815,6 @@
         "id": 10059,
         "type": "École d'ingénieur",
         "title": "École nationale supérieure des mines de Saint-Étienne",
-        "description": "",
         "location": "45.43970, 4.38720",
         "country": "FR",
         "subjects": [
@@ -892,7 +832,6 @@
         "id": 10060,
         "type": "École d'ingénieur",
         "title": "Institut national d'enseignement supérieur et de recherche en alimentation, santé animale, sciences agronomiques et de l'environnement",
-        "description": "",
         "location": "45.75000, 4.85000",
         "country": "FR",
         "subjects": [
@@ -908,7 +847,6 @@
         "id": 10061,
         "type": "École d'ingénieur",
         "title": "École supérieure de chimie, physique, électronique de Lyon",
-        "description": "",
         "location": "45.78420, 4.86610",
         "country": "FR",
         "subjects": [
@@ -925,7 +863,6 @@
         "id": 10062,
         "type": "École d'ingénieur",
         "title": "ECAM Lasalle",
-        "description": "",
         "location": "45.77250, 4.81420",
         "country": "FR",
         "subjects": [
@@ -941,7 +878,6 @@
         "id": 10063,
         "type": "École d'ingénieur",
         "title": "ECAM LaSalle",
-        "description": "",
         "location": "48.58390, 7.74550",
         "country": "FR",
         "subjects": [],
@@ -951,7 +887,6 @@
         "id": 10064,
         "type": "École d'ingénieur",
         "title": "Institut textile et chimique de Lyon",
-        "description": "",
         "location": "45.68850, 4.95760",
         "country": "FR",
         "subjects": [
@@ -963,7 +898,6 @@
         "id": 10065,
         "type": "École d'ingénieur",
         "title": "Institut supérieur d'agriculture Rhône-Alpes",
-        "description": "",
         "location": "45.77390, 4.81220",
         "country": "FR",
         "subjects": [
@@ -976,7 +910,6 @@
         "id": 10066,
         "type": "École d'ingénieur",
         "title": "École nationale supérieure de chimie de Montpellier",
-        "description": "",
         "location": "43.63140, 3.85970",
         "country": "FR",
         "subjects": [
@@ -989,7 +922,6 @@
         "id": 10067,
         "type": "École d'ingénieur",
         "title": "École polytechnique universitaire de Montpellier",
-        "description": "",
         "location": "43.63140, 3.85970",
         "country": "FR",
         "subjects": [
@@ -1010,7 +942,6 @@
         "id": 10068,
         "type": "École d'ingénieur",
         "title": "Université de Perpignan",
-        "description": "",
         "location": "42.70470, 2.89310",
         "country": "FR",
         "subjects": [
@@ -1022,7 +953,6 @@
         "id": 10069,
         "type": "École d'ingénieur",
         "title": "Institut national d'études supérieures agronomiques de Montpellier",
-        "description": "",
         "location": "43.61080, 3.87670",
         "country": "FR",
         "subjects": [
@@ -1035,7 +965,6 @@
         "id": 10070,
         "type": "École d'ingénieur",
         "title": "École nationale supérieure des mines d'Alès",
-        "description": "",
         "location": "44.12780, 4.08110",
         "country": "FR",
         "subjects": [
@@ -1050,7 +979,6 @@
         "id": 10071,
         "type": "École d'ingénieur",
         "title": "École nationale d'ingénieurs de Metz",
-        "description": "",
         "location": "49.11970, 6.21580",
         "country": "FR",
         "subjects": [
@@ -1064,7 +992,6 @@
         "id": 10072,
         "type": "École d'ingénieur",
         "title": "École nationale supérieure d'agronomie et des industries alimentaires",
-        "description": "",
         "location": "48.66670, 6.15000",
         "country": "FR",
         "subjects": [
@@ -1077,7 +1004,6 @@
         "id": 10073,
         "type": "École d'ingénieur",
         "title": "École nationale supérieure d'électricité et de mécanique de Nancy",
-        "description": "",
         "location": "48.66670, 6.15000",
         "country": "FR",
         "subjects": [
@@ -1090,7 +1016,6 @@
         "id": 10074,
         "type": "École d'ingénieur",
         "title": "École européenne d'ingénieurs en génie des matériaux",
-        "description": "",
         "location": "48.66670, 6.15000",
         "country": "FR",
         "subjects": [
@@ -1102,7 +1027,6 @@
         "id": 10075,
         "type": "École d'ingénieur",
         "title": "École nationale supérieure des mines de Nancy",
-        "description": "",
         "location": "48.68420, 6.16030",
         "country": "FR",
         "subjects": [
@@ -1116,7 +1040,6 @@
         "id": 10076,
         "type": "École d'ingénieur",
         "title": "École nationale supérieure de géologie",
-        "description": "",
         "location": "48.66670, 6.15000",
         "country": "FR",
         "subjects": [
@@ -1128,7 +1051,6 @@
         "id": 10077,
         "type": "École d'ingénieur",
         "title": "École nationale supérieure en génie des systèmes et de l'innovation",
-        "description": "",
         "location": "48.69360, 6.18250",
         "country": "FR",
         "subjects": [
@@ -1141,7 +1063,6 @@
         "id": 10078,
         "type": "École d'ingénieur",
         "title": "École nationale supérieure des industries chimiques",
-        "description": "",
         "location": "48.69360, 6.18250",
         "country": "FR",
         "subjects": [
@@ -1154,7 +1075,6 @@
         "id": 10079,
         "type": "École d'ingénieur",
         "title": "École nationale supérieure des technologies et industries du bois",
-        "description": "",
         "location": "48.17920, 6.45280",
         "country": "FR",
         "subjects": [
@@ -1166,7 +1086,6 @@
         "id": 10080,
         "type": "École d'ingénieur",
         "title": "Télécom Nancy",
-        "description": "",
         "location": "48.66670, 6.15000",
         "country": "FR",
         "subjects": [
@@ -1179,7 +1098,6 @@
         "id": 10081,
         "type": "École d'ingénieur",
         "title": "École polytechnique de l'université de Lorraine",
-        "description": "",
         "location": "48.66670, 6.15000",
         "country": "FR",
         "subjects": [
@@ -1196,7 +1114,6 @@
         "id": 10082,
         "type": "École d'ingénieur",
         "title": "École supérieure d'ingénieurs des travaux de la construction de Metz",
-        "description": "",
         "location": "49.11970, 6.21580",
         "country": "FR",
         "subjects": [
@@ -1208,7 +1125,6 @@
         "id": 10083,
         "type": "École d'ingénieur",
         "title": "École supérieure du soudage et de ses applications",
-        "description": "",
         "location": "49.11970, 6.21580",
         "country": "FR",
         "subjects": [
@@ -1220,7 +1136,6 @@
         "id": 10084,
         "type": "École d'ingénieur",
         "title": "École centrale de Nantes",
-        "description": "",
         "location": "47.24830, -1.55310",
         "country": "FR",
         "subjects": [
@@ -1233,7 +1148,6 @@
         "id": 10085,
         "type": "École d'ingénieur",
         "title": "École polytechnique universitaire de l'université de Nantes",
-        "description": "",
         "location": "47.24310, -1.55390",
         "country": "FR",
         "subjects": [
@@ -1253,7 +1167,6 @@
         "id": 10086,
         "type": "École d'ingénieur",
         "title": "École nationale supérieure d'ingénieurs du Mans",
-        "description": "",
         "location": "48.01960, 0.14560",
         "country": "FR",
         "subjects": [
@@ -1268,7 +1181,6 @@
         "id": 10087,
         "type": "École d'ingénieur",
         "title": "École polytechnique universitaire de l'université d'Angers",
-        "description": "",
         "location": "47.47840, -0.60570",
         "country": "FR",
         "subjects": [
@@ -1286,7 +1198,6 @@
         "id": 10088,
         "type": "École d'ingénieur",
         "title": "École nationale vétérinaire, agroalimentaire et de l'alimentation de Nantes-Atlantique",
-        "description": "",
         "location": "47.26000, -1.68500",
         "country": "FR",
         "subjects": [
@@ -1300,7 +1211,6 @@
         "id": 10089,
         "type": "École d'ingénieur",
         "title": "École supérieure angevine d'informatique et de productique",
-        "description": "",
         "location": "47.47840, -0.60570",
         "country": "FR",
         "subjects": [
@@ -1315,7 +1225,6 @@
         "id": 10090,
         "type": "École d'ingénieur",
         "title": "École supérieure d'électronique de l'Ouest",
-        "description": "",
         "location": "47.49360, -0.55140",
         "country": "FR",
         "subjects": [
@@ -1330,7 +1239,6 @@
         "id": 10091,
         "type": "École d'ingénieur",
         "title": "École supérieure d'agriculture",
-        "description": "",
         "location": "47.46830, -0.55640",
         "country": "FR",
         "subjects": [
@@ -1343,7 +1251,6 @@
         "id": 10092,
         "type": "École d'ingénieur",
         "title": "École supérieure du bois",
-        "description": "",
         "location": "47.25830, -1.51670",
         "country": "FR",
         "subjects": [
@@ -1355,7 +1262,6 @@
         "id": 10093,
         "type": "École d'ingénieur",
         "title": "Institut supérieur des matériaux du Mans",
-        "description": "",
         "location": "48.01960, 0.14560",
         "country": "FR",
         "subjects": [
@@ -1367,7 +1273,6 @@
         "id": 10094,
         "type": "École d'ingénieur",
         "title": "ISTOM - École supérieure d'agro-développement international",
-        "description": "",
         "location": "47.47840, -0.60570",
         "country": "FR",
         "subjects": [
@@ -1380,7 +1285,6 @@
         "id": 10095,
         "type": "École d'ingénieur",
         "title": "École polytechnique universitaire de l'université Côte d'Azur",
-        "description": "",
         "location": "43.61500, 7.07190",
         "country": "FR",
         "subjects": [
@@ -1398,7 +1302,6 @@
         "id": 10096,
         "type": "École d'ingénieur",
         "title": "École d’ingénieurs de l’université de Toulon",
-        "description": "",
         "location": "43.14110, 6.01250",
         "country": "FR",
         "subjects": [
@@ -1410,7 +1313,6 @@
         "id": 10097,
         "type": "École d'ingénieur",
         "title": "Institut supérieur de l'électronique et du numérique de Toulon",
-        "description": "",
         "location": "43.12420, 5.92810",
         "country": "FR",
         "subjects": [
@@ -1425,7 +1327,6 @@
         "id": 10098,
         "type": "École d'ingénieur",
         "title": "EURECOM",
-        "description": "",
         "location": "43.61500, 7.07190",
         "country": "FR",
         "subjects": [
@@ -1438,7 +1339,6 @@
         "id": 10099,
         "type": "École d'ingénieur",
         "title": "École nationale supérieure d'ingénieurs de Caen",
-        "description": "",
         "location": "49.21390, -0.37080",
         "country": "FR",
         "subjects": [
@@ -1459,7 +1359,6 @@
         "id": 10100,
         "type": "École d'ingénieur",
         "title": "Université de Caen Normandie École d'ingénieurs de l'université de Caen (ESIX Normandie)",
-        "description": "",
         "location": "49.21390, -0.37080",
         "country": "FR",
         "subjects": [
@@ -1476,7 +1375,6 @@
         "id": 10101,
         "type": "École d'ingénieur",
         "title": "Builders École d'ingénieurs",
-        "description": "",
         "location": "49.18290, -0.37060",
         "country": "FR",
         "subjects": [
@@ -1488,7 +1386,6 @@
         "id": 10102,
         "type": "École d'ingénieur",
         "title": "Institut national des sciences appliquées de Rouen",
-        "description": "",
         "location": "49.38530, 1.07610",
         "country": "FR",
         "subjects": [
@@ -1509,7 +1406,6 @@
         "id": 10103,
         "type": "École d'ingénieur",
         "title": "École supérieure d'ingénieurs en innovation technologique",
-        "description": "",
         "location": "49.44310, 1.09930",
         "country": "FR",
         "subjects": [
@@ -1524,7 +1420,6 @@
         "id": 10104,
         "type": "École d'ingénieur",
         "title": "Institut supérieur d'études logistiques",
-        "description": "",
         "location": "49.49440, 0.12360",
         "country": "FR",
         "subjects": [
@@ -1538,7 +1433,6 @@
         "id": 10105,
         "type": "École d'ingénieur",
         "title": "École nationale supérieure maritime",
-        "description": "",
         "location": "49.49440, 0.12360",
         "country": "FR",
         "subjects": [
@@ -1551,7 +1445,6 @@
         "id": 10106,
         "type": "École d'ingénieur",
         "title": "Esitpa, école d'ingénieurs en agriculture",
-        "description": "",
         "location": "49.38530, 1.07610",
         "country": "FR",
         "subjects": [
@@ -1564,7 +1457,6 @@
         "id": 10107,
         "type": "École d'ingénieur",
         "title": "École supérieure d'ingénieurs en génie électrique",
-        "description": "",
         "location": "49.44310, 1.09930",
         "country": "FR",
         "subjects": [
@@ -1577,7 +1469,6 @@
         "id": 10108,
         "type": "École d'ingénieur",
         "title": "Institut national des sciences appliquées Centre Val de Loire",
-        "description": "",
         "location": "47.68330, 1.33330",
         "country": "FR",
         "subjects": [
@@ -1595,7 +1486,6 @@
         "id": 10109,
         "type": "École d'ingénieur",
         "title": "École polytechnique de l'université d'Orléans",
-        "description": "",
         "location": "47.84220, 1.93920",
         "country": "FR",
         "subjects": [
@@ -1612,7 +1502,6 @@
         "id": 10110,
         "type": "École d'ingénieur",
         "title": "École polytechnique universitaire de l'université de Tours",
-        "description": "",
         "location": "47.35560, 0.69030",
         "country": "FR",
         "subjects": [
@@ -1629,7 +1518,6 @@
         "id": 10111,
         "type": "École d'ingénieur",
         "title": "École nationale supérieure de mécanique et d'aérotechnique de Poitiers",
-        "description": "",
         "location": "46.65830, 0.36670",
         "country": "FR",
         "subjects": [
@@ -1643,7 +1531,6 @@
         "id": 10112,
         "type": "École d'ingénieur",
         "title": "École nationale supérieure d'ingénieurs de Poitiers",
-        "description": "",
         "location": "46.58030, 0.38580",
         "country": "FR",
         "subjects": [
@@ -1658,7 +1545,6 @@
         "id": 10113,
         "type": "École d'ingénieur",
         "title": "École d'ingénieurs généralistes - La Rochelle",
-        "description": "",
         "location": "46.16030, -1.15110",
         "country": "FR",
         "subjects": [
@@ -1671,7 +1557,6 @@
         "id": 10114,
         "type": "École d'ingénieur",
         "title": "École nationale supérieure d'ingénieurs de Reims",
-        "description": "",
         "location": "49.25830, 4.03110",
         "country": "FR",
         "subjects": [
@@ -1686,7 +1571,6 @@
         "id": 10115,
         "type": "École d'ingénieur",
         "title": "École d'ingénieurs en sciences industrielles et numérique",
-        "description": "",
         "location": "49.25830, 4.03110",
         "country": "FR",
         "subjects": [
@@ -1703,7 +1587,6 @@
         "id": 10116,
         "type": "École d'ingénieur",
         "title": "Université de technologie de Troyes",
-        "description": "",
         "location": "48.26940, 4.07170",
         "country": "FR",
         "subjects": [
@@ -1723,7 +1606,6 @@
         "id": 10117,
         "type": "École d'ingénieur",
         "title": "École nationale d'ingénieurs de Brest",
-        "description": "",
         "location": "48.39080, -4.48640",
         "country": "FR",
         "subjects": [],
@@ -1733,7 +1615,6 @@
         "id": 10118,
         "type": "École d'ingénieur",
         "title": "École nationale supérieure de chimie de Rennes",
-        "description": "",
         "location": "48.11720, -1.67780",
         "country": "FR",
         "subjects": [
@@ -1746,7 +1627,6 @@
         "id": 10119,
         "type": "École d'ingénieur",
         "title": "Institut national des sciences appliquées de Rennes",
-        "description": "",
         "location": "48.11720, -1.67780",
         "country": "FR",
         "subjects": [
@@ -1766,7 +1646,6 @@
         "id": 10120,
         "type": "École d'ingénieur",
         "title": "École supérieure d'ingénieurs en agroalimentaire de Bretagne atlantique",
-        "description": "",
         "location": "48.39080, -4.48640",
         "country": "FR",
         "subjects": [
@@ -1780,7 +1659,6 @@
         "id": 10121,
         "type": "École d'ingénieur",
         "title": "École nationale supérieure de sciences appliquées et de technologie de Lannion",
-        "description": "",
         "location": "48.73330, -3.45000",
         "country": "FR",
         "subjects": [
@@ -1797,7 +1675,6 @@
         "id": 10122,
         "type": "École d'ingénieur",
         "title": "École supérieure d'ingénieurs de Rennes",
-        "description": "",
         "location": "48.11720, -1.67780",
         "country": "FR",
         "subjects": [
@@ -1811,7 +1688,6 @@
         "id": 10123,
         "type": "École d'ingénieur",
         "title": "École nationale supérieure d'ingénieurs de Bretagne Sud",
-        "description": "",
         "location": "47.74860, -3.37000",
         "country": "FR",
         "subjects": [
@@ -1826,7 +1702,6 @@
         "id": 10124,
         "type": "École d'ingénieur",
         "title": "Institut national supérieur des sciences agronomiques, agroalimentaires, horticoles et du paysage",
-        "description": "",
         "location": "47.47840, -0.60570",
         "country": "FR",
         "subjects": [
@@ -1839,7 +1714,6 @@
         "id": 10125,
         "type": "École d'ingénieur",
         "title": "École navale",
-        "description": "",
         "location": "48.28330, -4.50000",
         "country": "FR",
         "subjects": [],
@@ -1849,7 +1723,6 @@
         "id": 10126,
         "type": "École d'ingénieur",
         "title": "École nationale supérieure de techniques avancées Bretagne",
-        "description": "",
         "location": "48.39080, -4.48640",
         "country": "FR",
         "subjects": [
@@ -1863,7 +1736,6 @@
         "id": 10127,
         "type": "École d'ingénieur",
         "title": "École spéciale militaire de Saint-Cyr",
-        "description": "",
         "location": "47.92500, 2.13330",
         "country": "FR",
         "subjects": [],
@@ -1873,7 +1745,6 @@
         "id": 10128,
         "type": "École d'ingénieur",
         "title": "École nationale supérieure Mines-Télécom Atlantique Bretagne Pays de la Loire",
-        "description": "",
         "location": "48.39080, -4.48640",
         "country": "FR",
         "subjects": [
@@ -1888,7 +1759,6 @@
         "id": 10129,
         "type": "École d'ingénieur",
         "title": "École nationale de la statistique et de l'analyse de l'information",
-        "description": "",
         "location": "48.11720, -1.67780",
         "country": "FR",
         "subjects": [
@@ -1901,7 +1771,6 @@
         "id": 10130,
         "type": "École d'ingénieur",
         "title": "ECAM Rennes - Louis de Broglie",
-        "description": "",
         "location": "48.11720, -1.67780",
         "country": "FR",
         "subjects": [
@@ -1914,7 +1783,6 @@
         "id": 10131,
         "type": "École d'ingénieur",
         "title": "Institut supérieur de l'électronique et du numérique de Brest",
-        "description": "",
         "location": "48.39080, -4.48640",
         "country": "FR",
         "subjects": [
@@ -1929,7 +1797,6 @@
         "id": 10132,
         "type": "École d'ingénieur",
         "title": "École supérieure d'ingénieurs Réunion océan Indien",
-        "description": "",
         "location": "-20.87890, 55.47640",
         "country": "FR",
         "subjects": [
@@ -1945,7 +1812,6 @@
         "id": 10133,
         "type": "École d'ingénieur",
         "title": "Institut national des sciences appliquées de Strasbourg",
-        "description": "",
         "location": "48.58390, 7.74550",
         "country": "FR",
         "subjects": [
@@ -1963,7 +1829,6 @@
         "id": 10134,
         "type": "École d'ingénieur",
         "title": "École nationale supérieure de chimie de Mulhouse",
-        "description": "",
         "location": "47.75000, 7.33330",
         "country": "FR",
         "subjects": [
@@ -1976,7 +1841,6 @@
         "id": 10135,
         "type": "École d'ingénieur",
         "title": "École nationale supérieure d'ingénieurs Sud Alsace",
-        "description": "",
         "location": "47.75000, 7.33330",
         "country": "FR",
         "subjects": [
@@ -1994,7 +1858,6 @@
         "id": 10136,
         "type": "École d'ingénieur",
         "title": "Université de Strasbourg",
-        "description": "",
         "location": "48.58390, 7.74550",
         "country": "FR",
         "subjects": [
@@ -2015,7 +1878,6 @@
         "id": 10137,
         "type": "École d'ingénieur",
         "title": "École et observatoire des sciences de la Terre",
-        "description": "",
         "location": "48.58390, 7.74550",
         "country": "FR",
         "subjects": [
@@ -2027,7 +1889,6 @@
         "id": 10138,
         "type": "École d'ingénieur",
         "title": "École européenne de chimie, polymères et matériaux de Strasbourg",
-        "description": "",
         "location": "48.61500, 7.71250",
         "country": "FR",
         "subjects": [
@@ -2041,7 +1902,6 @@
         "id": 10139,
         "type": "École d'ingénieur",
         "title": "Télécom physique Strasbourg",
-        "description": "",
         "location": "48.61500, 7.71250",
         "country": "FR",
         "subjects": [
@@ -2059,7 +1919,6 @@
         "id": 10140,
         "type": "École d'ingénieur",
         "title": "École supérieure de biotechnologie de Strasbourg",
-        "description": "",
         "location": "48.61500, 7.71250",
         "country": "FR",
         "subjects": [
@@ -2071,7 +1930,6 @@
         "id": 10141,
         "type": "École d'ingénieur",
         "title": "École nationale du génie de l'eau et de l'environnement de Strasbourg",
-        "description": "",
         "location": "48.58390, 7.74550",
         "country": "FR",
         "subjects": [
@@ -2083,7 +1941,6 @@
         "id": 10142,
         "type": "École d'ingénieur",
         "title": "École nationale d'ingénieurs de Tarbes",
-        "description": "",
         "location": "43.23280, 0.07810",
         "country": "FR",
         "subjects": [
@@ -2095,7 +1952,6 @@
         "id": 10143,
         "type": "École d'ingénieur",
         "title": "École nationale supérieure agronomique de Toulouse",
-        "description": "",
         "location": "43.52830, 1.52640",
         "country": "FR",
         "subjects": [
@@ -2108,7 +1964,6 @@
         "id": 10144,
         "type": "École d'ingénieur",
         "title": "École nationale supérieure des ingénieurs en arts chimiques et technologiques",
-        "description": "",
         "location": "43.58330, 1.45000",
         "country": "FR",
         "subjects": [
@@ -2126,7 +1981,6 @@
         "id": 10145,
         "type": "École d'ingénieur",
         "title": "École nationale supérieure d'électrotechnique, d'électronique, d'informatique, d'hydraulique et des télécommunications",
-        "description": "",
         "location": "43.59970, 1.45830",
         "country": "FR",
         "subjects": [
@@ -2144,7 +1998,6 @@
         "id": 10146,
         "type": "École d'ingénieur",
         "title": "Institut national des sciences appliquées de Toulouse",
-        "description": "",
         "location": "43.57140, 1.46560",
         "country": "FR",
         "subjects": [
@@ -2166,7 +2019,6 @@
         "id": 10147,
         "type": "École d'ingénieur",
         "title": "Institut national universitaire Jean-François Champollion (École d'ingénieurs ISIS)",
-        "description": "",
         "location": "43.92970, 2.14810",
         "country": "FR",
         "subjects": [
@@ -2180,7 +2032,6 @@
         "id": 10148,
         "type": "École d'ingénieur",
         "title": "Université Toulouse III (UPSSITECH)",
-        "description": "",
         "location": "43.56030, 1.46810",
         "country": "FR",
         "subjects": [
@@ -2198,7 +2049,6 @@
         "id": 10149,
         "type": "École d'ingénieur",
         "title": "Institut supérieur de l'aéronautique et de l'espace",
-        "description": "",
         "location": "43.56470, 1.48110",
         "country": "FR",
         "subjects": [
@@ -2213,7 +2063,6 @@
         "id": 10150,
         "type": "École d'ingénieur",
         "title": "École nationale de l'aviation civile",
-        "description": "",
         "location": "43.56080, 1.48000",
         "country": "FR",
         "subjects": [
@@ -2226,7 +2075,6 @@
         "id": 10151,
         "type": "École d'ingénieur",
         "title": "École nationale de la météorologie",
-        "description": "",
         "location": "43.56080, 1.48000",
         "country": "FR",
         "subjects": [
@@ -2238,7 +2086,6 @@
         "id": 10152,
         "type": "École d'ingénieur",
         "title": "École nationale supérieure des mines d'Albi-Carmaux",
-        "description": "",
         "location": "43.92970, 2.14810",
         "country": "FR",
         "subjects": [],
@@ -2248,7 +2095,6 @@
         "id": 10153,
         "type": "École d'ingénieur",
         "title": "École d'ingénieurs de Purpan",
-        "description": "",
         "location": "43.61670, 1.38330",
         "country": "FR",
         "subjects": [
@@ -2261,7 +2107,6 @@
         "id": 10154,
         "type": "École d'ingénieur",
         "title": "Conservatoire national des arts et métiers",
-        "description": "",
         "location": "48.86560, 2.35530",
         "country": "FR",
         "subjects": [
@@ -2290,7 +2135,6 @@
         "id": 10155,
         "type": "École d'ingénieur",
         "title": "CNAM, École supérieure des géomètres et topographes",
-        "description": "",
         "location": "48.86560, 2.35530",
         "country": "FR",
         "subjects": [
@@ -2302,7 +2146,6 @@
         "id": 10156,
         "type": "École d'ingénieur",
         "title": "École nationale supérieure d'arts et métiers",
-        "description": "",
         "location": "48.83530, 2.35560",
         "country": "FR",
         "subjects": [
@@ -2321,7 +2164,6 @@
         "id": 10157,
         "type": "École d'ingénieur",
         "title": "École nationale supérieure de chimie de Paris",
-        "description": "",
         "location": "48.84610, 2.34560",
         "country": "FR",
         "subjects": [
@@ -2334,7 +2176,6 @@
         "id": 10158,
         "type": "École d'ingénieur",
         "title": "École polytechnique universitaire de Sorbonne Université",
-        "description": "",
         "location": "48.84720, 2.35610",
         "country": "FR",
         "subjects": [
@@ -2354,7 +2195,6 @@
         "id": 10159,
         "type": "École d'ingénieur",
         "title": "École d'ingénieurs Denis-Diderot",
-        "description": "",
         "location": "48.82830, 2.38440",
         "country": "FR",
         "subjects": [
@@ -2371,7 +2211,6 @@
         "id": 10160,
         "type": "École d'ingénieur",
         "title": "Institut national des sciences et industries du vivant et de l'environnement - Université Paris-Saclay",
-        "description": "",
         "location": "48.71280, 2.16750",
         "country": "FR",
         "subjects": [
@@ -2384,7 +2223,6 @@
         "id": 10161,
         "type": "École d'ingénieur",
         "title": "École nationale supérieure des mines de Paris",
-        "description": "",
         "location": "48.84500, 2.33940",
         "country": "FR",
         "subjects": [
@@ -2396,7 +2234,6 @@
         "id": 10162,
         "type": "École d'ingénieur",
         "title": "École des ingénieurs de la ville de Paris",
-        "description": "",
         "location": "48.82860, 2.36220",
         "country": "FR",
         "subjects": [
@@ -2408,7 +2245,6 @@
         "id": 10163,
         "type": "École d'ingénieur",
         "title": "École supérieure de physique et de chimie industrielles de la ville de Paris",
-        "description": "",
         "location": "48.84470, 2.34860",
         "country": "FR",
         "subjects": [],
@@ -2418,7 +2254,6 @@
         "id": 10164,
         "type": "École d'ingénieur",
         "title": "École centrale d'électronique",
-        "description": "",
         "location": "48.85000, 2.28330",
         "country": "FR",
         "subjects": [
@@ -2431,7 +2266,6 @@
         "id": 10165,
         "type": "École d'ingénieur",
         "title": "École supérieure d'informatique, électronique, automatique",
-        "description": "",
         "location": "48.82500, 2.26670",
         "country": "FR",
         "subjects": [
@@ -2446,7 +2280,6 @@
         "id": 10166,
         "type": "École d'ingénieur",
         "title": "Institut supérieur d'électronique de Paris",
-        "description": "",
         "location": "48.85170, 2.32750",
         "country": "FR",
         "subjects": [
@@ -2461,7 +2294,6 @@
         "id": 10167,
         "type": "École d'ingénieur",
         "title": "Institut catholique d'arts et métiers",
-        "description": "",
         "location": "48.85000, 2.28330",
         "country": "FR",
         "subjects": [
@@ -2475,7 +2307,6 @@
         "id": 10168,
         "type": "École d'ingénieur",
         "title": "Institut supérieur de mécanique de Paris",
-        "description": "",
         "location": "48.91390, 2.32420",
         "country": "FR",
         "subjects": [
@@ -2488,7 +2319,6 @@
         "id": 10169,
         "type": "École d'ingénieur",
         "title": "École publique d'ingénieurs de la santé et du numérique",
-        "description": "",
         "location": "48.79000, 2.45000",
         "country": "FR",
         "subjects": [
@@ -2504,7 +2334,6 @@
         "id": 10170,
         "type": "École d'ingénieur",
         "title": "Institut Galilée - Université Sorbonne Paris Nord",
-        "description": "",
         "location": "48.95670, 2.34280",
         "country": "FR",
         "subjects": [
@@ -2522,7 +2351,6 @@
         "id": 10171,
         "type": "École d'ingénieur",
         "title": "École supérieure d'ingénieurs de Paris-Est (ESIPE) de l'université Gustave Eiffel",
-        "description": "",
         "location": "48.84150, 2.58540",
         "country": "FR",
         "subjects": [
@@ -2541,7 +2369,6 @@
         "id": 10172,
         "type": "École d'ingénieur",
         "title": "École nationale des ponts et chaussées",
-        "description": "",
         "location": "48.84150, 2.58540",
         "country": "FR",
         "subjects": [],
@@ -2551,7 +2378,6 @@
         "id": 10173,
         "type": "École d'ingénieur",
         "title": "École nationale des sciences géographiques",
-        "description": "",
         "location": "48.84470, 2.41750",
         "country": "FR",
         "subjects": [
@@ -2563,7 +2389,6 @@
         "id": 10175,
         "type": "École d'ingénieur",
         "title": "École supérieure d'ingénieurs en informatique et génie des télécommunications",
-        "description": "",
         "location": "48.78920, 2.36310",
         "country": "FR",
         "subjects": [
@@ -2576,7 +2401,6 @@
         "id": 10176,
         "type": "École d'ingénieur",
         "title": "École supérieure d'ingénieurs des travaux de la construction de Paris",
-        "description": "",
         "location": "48.81080, 2.32750",
         "country": "FR",
         "subjects": [
@@ -2588,7 +2412,6 @@
         "id": 10177,
         "type": "École d'ingénieur",
         "title": "ESIEE Paris",
-        "description": "",
         "location": "48.84030, 2.57440",
         "country": "FR",
         "subjects": [
@@ -2601,7 +2424,6 @@
         "id": 10178,
         "type": "École d'ingénieur",
         "title": "École spéciale de mécanique et d'électricité",
-        "description": "",
         "location": "48.81330, 2.39000",
         "country": "FR",
         "subjects": [
@@ -2615,7 +2437,6 @@
         "id": 10179,
         "type": "École d'ingénieur",
         "title": "École pour l'informatique et les techniques avancées",
-        "description": "",
         "location": "48.81560, 2.35890",
         "country": "FR",
         "subjects": [
@@ -2628,7 +2449,6 @@
         "id": 10180,
         "type": "École d'ingénieur",
         "title": "Institut polytechnique des sciences avancées",
-        "description": "",
         "location": "48.81330, 2.39000",
         "country": "FR",
         "subjects": [
@@ -2641,7 +2461,6 @@
         "id": 10181,
         "type": "École d'ingénieur",
         "title": "École spéciale des travaux publics, du bâtiment et de l'industrie",
-        "description": "",
         "location": "48.79000, 2.33330",
         "country": "FR",
         "subjects": [
@@ -2657,7 +2476,6 @@
         "id": 10182,
         "type": "École d'ingénieur",
         "title": "Institut supérieur des biotechnologies de Paris",
-        "description": "",
         "location": "48.78920, 2.36310",
         "country": "FR",
         "subjects": [
@@ -2669,7 +2487,6 @@
         "id": 10183,
         "type": "École d'ingénieur",
         "title": "Centre des hautes-études de la construction",
-        "description": "",
         "location": "48.81080, 2.32750",
         "country": "FR",
         "subjects": [
@@ -2681,7 +2498,6 @@
         "id": 10184,
         "type": "École d'ingénieur",
         "title": "CentraleSupélec",
-        "description": "",
         "location": "48.70900, 2.16440",
         "country": "FR",
         "subjects": [],
@@ -2691,7 +2507,6 @@
         "id": 10185,
         "type": "École d'ingénieur",
         "title": "École nationale supérieure de l'électronique et de ses applications",
-        "description": "",
         "location": "49.03810, 2.07330",
         "country": "FR",
         "subjects": [
@@ -2706,7 +2521,6 @@
         "id": 10186,
         "type": "École d'ingénieur",
         "title": "École nationale supérieure d'informatique pour l'industrie et l'entreprise",
-        "description": "",
         "location": "48.62810, 2.43310",
         "country": "FR",
         "subjects": [
@@ -2719,7 +2533,6 @@
         "id": 10187,
         "type": "École d'ingénieur",
         "title": "Institut national des sciences et techniques nucléaires",
-        "description": "",
         "location": "48.72330, 2.14670",
         "country": "FR",
         "subjects": [
@@ -2731,7 +2544,6 @@
         "id": 10188,
         "type": "École d'ingénieur",
         "title": "Institut des sciences et techniques des Yvelines",
-        "description": "",
         "location": "48.80140, 2.13030",
         "country": "FR",
         "subjects": [
@@ -2748,7 +2560,6 @@
         "id": 10189,
         "type": "École d'ingénieur",
         "title": "Université Paris-Nanterre, UFR SITEC",
-        "description": "",
         "location": "48.90440, 2.21440",
         "country": "FR",
         "subjects": [
@@ -2760,7 +2571,6 @@
         "id": 10190,
         "type": "École d'ingénieur",
         "title": "École polytechnique universitaire de l'université Paris-Saclay",
-        "description": "",
         "location": "48.70000, 2.17000",
         "country": "FR",
         "subjects": [
@@ -2778,7 +2588,6 @@
         "id": 10191,
         "type": "École d'ingénieur",
         "title": "École polytechnique",
-        "description": "",
         "location": "48.71750, 2.21250",
         "country": "FR",
         "subjects": [],
@@ -2788,7 +2597,6 @@
         "id": 10192,
         "type": "École d'ingénieur",
         "title": "École nationale supérieure du pétrole et des moteurs",
-        "description": "",
         "location": "48.87500, 2.17500",
         "country": "FR",
         "subjects": [
@@ -2800,7 +2608,6 @@
         "id": 10193,
         "type": "École d'ingénieur",
         "title": "Télécom SudParis",
-        "description": "",
         "location": "48.62810, 2.43310",
         "country": "FR",
         "subjects": [
@@ -2815,7 +2622,6 @@
         "id": 10194,
         "type": "École d'ingénieur",
         "title": "École de biologie industrielle",
-        "description": "",
         "location": "49.03810, 2.07330",
         "country": "FR",
         "subjects": [
@@ -2827,7 +2633,6 @@
         "id": 10195,
         "type": "École d'ingénieur",
         "title": "CY CERGY Paris Université CY TECH",
-        "description": "",
         "location": "49.03810, 2.07330",
         "country": "FR",
         "subjects": [
@@ -2844,7 +2649,6 @@
         "id": 10196,
         "type": "École d'ingénieur",
         "title": "EPF",
-        "description": "",
         "location": "48.77500, 2.29170",
         "country": "FR",
         "subjects": [
@@ -2857,7 +2661,6 @@
         "id": 10197,
         "type": "École d'ingénieur",
         "title": "ECAM-EPMI",
-        "description": "",
         "location": "49.03810, 2.07330",
         "country": "FR",
         "subjects": [
@@ -2869,7 +2672,6 @@
         "id": 10198,
         "type": "École d'ingénieur",
         "title": "École supérieure des techniques aéronautiques et de construction automobile",
-        "description": "",
         "location": "48.78330, 2.05000",
         "country": "FR",
         "subjects": [
@@ -2884,7 +2686,6 @@
         "id": 10199,
         "type": "École d'ingénieur",
         "title": "Institut d'optique Graduate School - Université Paris-Saclay",
-        "description": "",
         "location": "48.71750, 2.21250",
         "country": "FR",
         "subjects": [
@@ -2897,7 +2698,6 @@
         "id": 10200,
         "type": "École d'ingénieur",
         "title": "École supérieure d'ingénieurs Léonard-de-Vinci",
-        "description": "",
         "location": "48.89170, 2.23890",
         "country": "FR",
         "subjects": [],
@@ -2907,7 +2707,6 @@
         "id": 10201,
         "type": "École d'ingénieur",
         "title": "École supérieure de fonderie et de forge",
-        "description": "",
         "location": "48.82330, 2.21330",
         "country": "FR",
         "subjects": [
@@ -2919,7 +2718,6 @@
         "id": 10202,
         "type": "École d'ingénieur",
         "title": "École nationale de la statistique et de l'administration économique",
-        "description": "",
         "location": "48.71750, 2.21250",
         "country": "FR",
         "subjects": [
@@ -2932,7 +2730,6 @@
         "id": 10203,
         "type": "École d'ingénieur",
         "title": "École nationale supérieure de techniques avancées",
-        "description": "",
         "location": "48.71750, 2.21250",
         "country": "FR",
         "subjects": [],
@@ -2942,7 +2739,6 @@
         "id": 10204,
         "type": "École d'ingénieur",
         "title": "Télécom Paris",
-        "description": "",
         "location": "48.71750, 2.21250",
         "country": "FR",
         "subjects": [],
@@ -2952,7 +2748,6 @@
         "id": 10205,
         "type": "École d'ingénieur",
         "title": "CESI",
-        "description": "",
         "location": "48.90440, 2.21440",
         "country": "FR",
         "subjects": [
@@ -2968,7 +2763,6 @@
         "id": 10206,
         "type": "Université",
         "title": "Avignon université (AU)",
-        "description": "",
         "location": "43.91120, 4.88950",
         "country": "FR",
         "subjects": [
@@ -2984,7 +2778,6 @@
         "id": 10207,
         "type": "Université",
         "title": "Aix-Marseille université",
-        "description": "",
         "location": "43.30330, 5.38110",
         "country": "FR",
         "subjects": [
@@ -3007,7 +2800,6 @@
         "id": 10208,
         "type": "Université",
         "title": "Communauté d'universités et établissements (COMUE) Angers - Le Mans",
-        "description": "",
         "location": "47.47840, -0.60570",
         "country": "FR",
         "subjects": [
@@ -3023,7 +2815,6 @@
         "id": 10209,
         "type": "Université",
         "title": "La Rochelle Université",
-        "description": "",
         "location": "46.14780, -1.15110",
         "country": "FR",
         "subjects": [
@@ -3039,7 +2830,6 @@
         "id": 10210,
         "type": "Université",
         "title": "Nantes Université",
-        "description": "",
         "location": "47.24310, -1.55390",
         "country": "FR",
         "subjects": [
@@ -3058,7 +2848,6 @@
         "id": 10211,
         "type": "Université",
         "title": "Université d'Artois - Arras",
-        "description": "",
         "location": "50.29100, 2.77700",
         "country": "FR",
         "subjects": [
@@ -3074,7 +2863,6 @@
         "id": 10212,
         "type": "Université",
         "title": "Université Clermont Auvergne",
-        "description": "",
         "location": "45.77720, 3.08700",
         "country": "FR",
         "subjects": [
@@ -3093,7 +2881,6 @@
         "id": 10213,
         "type": "Université",
         "title": "Université Bordeaux-Montaigne",
-        "description": "",
         "location": "44.80640, -0.60830",
         "country": "FR",
         "subjects": [
@@ -3109,7 +2896,6 @@
         "id": 10214,
         "type": "Université",
         "title": "Université ComUE Lyon",
-        "description": "",
         "location": "45.75000, 4.85000",
         "country": "FR",
         "subjects": [
@@ -3126,7 +2912,6 @@
         "id": 10215,
         "type": "Université",
         "title": "Université Côte d'Azur",
-        "description": "",
         "location": "43.71020, 7.26200",
         "country": "FR",
         "subjects": [
@@ -3145,7 +2930,6 @@
         "id": 10216,
         "type": "Université",
         "title": "Université de Bordeaux",
-        "description": "",
         "location": "44.80800, -0.60800",
         "country": "FR",
         "subjects": [
@@ -3167,7 +2951,6 @@
         "id": 10217,
         "type": "Université",
         "title": "Université Bourgogne Europe",
-        "description": "",
         "location": "47.32200, 5.04150",
         "country": "FR",
         "subjects": [
@@ -3184,7 +2967,6 @@
         "id": 10218,
         "type": "Université",
         "title": "Université de Brest",
-        "description": "",
         "location": "48.39080, -4.48640",
         "country": "FR",
         "subjects": [
@@ -3201,7 +2983,6 @@
         "id": 10219,
         "type": "Université",
         "title": "Université de Bretagne-Sud - Lorient",
-        "description": "",
         "location": "47.74860, -3.37000",
         "country": "FR",
         "subjects": [
@@ -3217,7 +2998,6 @@
         "id": 10220,
         "type": "Université",
         "title": "Université de Caen Normandie",
-        "description": "",
         "location": "49.21390, -0.37080",
         "country": "FR",
         "subjects": [
@@ -3233,7 +3013,6 @@
         "id": 10221,
         "type": "Université",
         "title": "Université de Corse Pasquale Paoli - Corte",
-        "description": "",
         "location": "42.30830, 9.15000",
         "country": "FR",
         "subjects": [
@@ -3249,7 +3028,6 @@
         "id": 10222,
         "type": "Université",
         "title": "Université de Marie et Louis Pasteur - Besançon",
-        "description": "",
         "location": "47.24840, 6.02760",
         "country": "FR",
         "subjects": [
@@ -3265,7 +3043,6 @@
         "id": 10223,
         "type": "Université",
         "title": "Université de Cergy-Pontoise",
-        "description": "",
         "location": "49.03810, 2.07330",
         "country": "FR",
         "subjects": [
@@ -3281,7 +3058,6 @@
         "id": 10224,
         "type": "Université",
         "title": "Université de Guyane",
-        "description": "",
         "location": "4.93260, -52.30190",
         "country": "FR",
         "subjects": [
@@ -3297,7 +3073,6 @@
         "id": 10225,
         "type": "Université",
         "title": "Université de Haute-Alsace - Mulhouse",
-        "description": "",
         "location": "47.75000, 7.33330",
         "country": "FR",
         "subjects": [
@@ -3313,7 +3088,6 @@
         "id": 10226,
         "type": "Université",
         "title": "Université de Lille",
-        "description": "",
         "location": "50.60990, 3.13750",
         "country": "FR",
         "subjects": [
@@ -3340,7 +3114,6 @@
         "id": 10227,
         "type": "Université",
         "title": "Université de Limoges",
-        "description": "",
         "location": "45.85000, 1.25000",
         "country": "FR",
         "subjects": [
@@ -3356,7 +3129,6 @@
         "id": 10228,
         "type": "Université",
         "title": "Université de Lorraine - Nancy",
-        "description": "",
         "location": "48.69360, 6.18250",
         "country": "FR",
         "subjects": [
@@ -3377,7 +3149,6 @@
         "id": 10229,
         "type": "Université",
         "title": "Université de Nîmes",
-        "description": "",
         "location": "43.83670, 4.36000",
         "country": "FR",
         "subjects": [
@@ -3393,7 +3164,6 @@
         "id": 10230,
         "type": "Université",
         "title": "Université de Montpellier",
-        "description": "",
         "location": "43.61080, 3.87670",
         "country": "FR",
         "subjects": [
@@ -3416,7 +3186,6 @@
         "id": 10231,
         "type": "Université",
         "title": "Université de Montpellier Paul Valéry",
-        "description": "",
         "location": "43.63330, 3.86670",
         "country": "FR",
         "subjects": [
@@ -3432,7 +3201,6 @@
         "id": 10232,
         "type": "Université",
         "title": "Université Paris Cité",
-        "description": "",
         "location": "48.85200, 2.33800",
         "country": "FR",
         "subjects": [
@@ -3451,7 +3219,6 @@
         "id": 10233,
         "type": "Université",
         "title": "Université de Picardie Jules Verne - Amiens",
-        "description": "",
         "location": "49.89420, 2.29580",
         "country": "FR",
         "subjects": [
@@ -3463,7 +3230,6 @@
         "id": 10234,
         "type": "Université",
         "title": "Université de la Nouvelle-Calédonie",
-        "description": "",
         "location": "-22.26800, 166.41830",
         "country": "FR",
         "subjects": [
@@ -3479,7 +3245,6 @@
         "id": 10235,
         "type": "Université",
         "title": "Université d'Orléans",
-        "description": "",
         "location": "47.84220, 1.93920",
         "country": "FR",
         "subjects": [
@@ -3495,7 +3260,6 @@
         "id": 10236,
         "type": "Université",
         "title": "Université Grenoble Alpes (UGA)",
-        "description": "",
         "location": "45.19150, 5.76750",
         "country": "FR",
         "subjects": [
@@ -3517,7 +3281,6 @@
         "id": 10237,
         "type": "Université",
         "title": "Université des Antilles - Pôle Guadeloupe",
-        "description": "",
         "location": "16.23070, -61.53320",
         "country": "FR",
         "subjects": [
@@ -3533,7 +3296,6 @@
         "id": 10238,
         "type": "Université",
         "title": "Université des Antilles - Pôle Martinique",
-        "description": "",
         "location": "14.61500, -61.05830",
         "country": "FR",
         "subjects": [
@@ -3549,7 +3311,6 @@
         "id": 10239,
         "type": "Université",
         "title": "Université du Havre Normandie",
-        "description": "",
         "location": "49.49440, 0.12360",
         "country": "FR",
         "subjects": [
@@ -3565,7 +3326,6 @@
         "id": 10240,
         "type": "Université",
         "title": "Université du Littoral Côte d'Opale - Dunkerque",
-        "description": "",
         "location": "51.03430, 2.37670",
         "country": "FR",
         "subjects": [
@@ -3581,7 +3341,6 @@
         "id": 10241,
         "type": "Université",
         "title": "Université Gustave Eiffel",
-        "description": "",
         "location": "48.84150, 2.58540",
         "country": "FR",
         "subjects": [
@@ -3597,7 +3356,6 @@
         "id": 10242,
         "type": "Université",
         "title": "Université Paris Dauphine - PSL",
-        "description": "",
         "location": "48.87140, 2.27780",
         "country": "FR",
         "subjects": [
@@ -3613,7 +3371,6 @@
         "id": 10243,
         "type": "Université",
         "title": "Université Paris-Est Créteil Val-de-Marne",
-        "description": "",
         "location": "48.79000, 2.45000",
         "country": "FR",
         "subjects": [
@@ -3629,7 +3386,6 @@
         "id": 10244,
         "type": "Université",
         "title": "Université Paris Nanterre",
-        "description": "",
         "location": "48.90440, 2.21440",
         "country": "FR",
         "subjects": [
@@ -3645,7 +3401,6 @@
         "id": 10245,
         "type": "Université",
         "title": "Université Paris-Panthéon-Assas",
-        "description": "",
         "location": "48.84670, 2.34330",
         "country": "FR",
         "subjects": [
@@ -3661,7 +3416,6 @@
         "id": 10246,
         "type": "Université",
         "title": "Université Paris 1 - Panthéon-Sorbonne",
-        "description": "",
         "location": "48.84830, 2.34330",
         "country": "FR",
         "subjects": [
@@ -3677,7 +3431,6 @@
         "id": 10247,
         "type": "Université",
         "title": "Université Paris 3 - Sorbonne nouvelle",
-        "description": "",
         "location": "48.83500, 2.36110",
         "country": "FR",
         "subjects": [
@@ -3693,7 +3446,6 @@
         "id": 10248,
         "type": "Université",
         "title": "Université Paris 4 et Paris 6 - Sorbonne Université",
-        "description": "",
         "location": "48.84720, 2.35610",
         "country": "FR",
         "subjects": [
@@ -3715,7 +3467,6 @@
         "id": 10249,
         "type": "Université",
         "title": "Université Évry Paris-Saclay",
-        "description": "",
         "location": "48.62810, 2.43310",
         "country": "FR",
         "subjects": [
@@ -3731,7 +3482,6 @@
         "id": 10250,
         "type": "Université",
         "title": "Université Paris-Saclay - IUT d'Orsay",
-        "description": "",
         "location": "48.70560, 2.17220",
         "country": "FR",
         "subjects": [
@@ -3747,7 +3497,6 @@
         "id": 10251,
         "type": "Université",
         "title": "Université Paris-Saclay - Université de Versailles - Saint-Quentin-en-Yvelines",
-        "description": "",
         "location": "48.80140, 2.13030",
         "country": "FR",
         "subjects": [
@@ -3767,7 +3516,6 @@
         "id": 10252,
         "type": "Université",
         "title": "Université Paris Sciences et Lettres",
-        "description": "",
         "location": "48.84500, 2.33940",
         "country": "FR",
         "subjects": [
@@ -3791,7 +3539,6 @@
         "id": 10253,
         "type": "Université",
         "title": "Université Paris 8 - Vincennes-Saint-Denis",
-        "description": "",
         "location": "48.94670, 2.36280",
         "country": "FR",
         "subjects": [
@@ -3807,7 +3554,6 @@
         "id": 10254,
         "type": "Université",
         "title": "Université de Pau et Pays de l'Adour (UPPA)",
-        "description": "",
         "location": "43.31300, -0.36600",
         "country": "FR",
         "subjects": [
@@ -3823,7 +3569,6 @@
         "id": 10255,
         "type": "Université",
         "title": "Université de Poitiers",
-        "description": "",
         "location": "46.58030, 0.38580",
         "country": "FR",
         "subjects": [
@@ -3835,7 +3580,6 @@
         "id": 10256,
         "type": "Université",
         "title": "Université de la Polynésie Française (UPF)",
-        "description": "",
         "location": "-17.57650, -149.60990",
         "country": "FR",
         "subjects": [
@@ -3851,7 +3595,6 @@
         "id": 10257,
         "type": "Université",
         "title": "Université de La Réunion",
-        "description": "",
         "location": "-20.87890, 55.47640",
         "country": "FR",
         "subjects": [
@@ -3867,7 +3610,6 @@
         "id": 10259,
         "type": "Université",
         "title": "Université de Reims - Champagne-Ardenne",
-        "description": "",
         "location": "49.25830, 4.03110",
         "country": "FR",
         "subjects": [
@@ -3883,7 +3625,6 @@
         "id": 10260,
         "type": "Université",
         "title": "Université de Rennes",
-        "description": "",
         "location": "48.11720, -1.67780",
         "country": "FR",
         "subjects": [
@@ -3903,7 +3644,6 @@
         "id": 10261,
         "type": "Université",
         "title": "Université de Rennes 2",
-        "description": "",
         "location": "48.11970, -1.70140",
         "country": "FR",
         "subjects": [
@@ -3919,7 +3659,6 @@
         "id": 10262,
         "type": "Université",
         "title": "Université de Rouen Normandie",
-        "description": "",
         "location": "49.38530, 1.07610",
         "country": "FR",
         "subjects": [
@@ -3935,7 +3674,6 @@
         "id": 10263,
         "type": "Université",
         "title": "Université Polytechnique Hauts-de-France - Valenciennes",
-        "description": "",
         "location": "50.35280, 3.51860",
         "country": "FR",
         "subjects": [
@@ -3951,7 +3689,6 @@
         "id": 10264,
         "type": "Université",
         "title": "Université Savoie Mont Blanc - Chambéry",
-        "description": "",
         "location": "45.64800, 5.86400",
         "country": "FR",
         "subjects": [
@@ -3968,7 +3705,6 @@
         "id": 10265,
         "type": "Université",
         "title": "Université Sorbonne Paris Nord",
-        "description": "",
         "location": "48.95670, 2.34280",
         "country": "FR",
         "subjects": [
@@ -3984,7 +3720,6 @@
         "id": 10266,
         "type": "Université",
         "title": "Université de technologie -Tarbes - Occitanie Pyrénées",
-        "description": "",
         "location": "43.23280, 0.07810",
         "country": "FR",
         "subjects": [
@@ -4000,7 +3735,6 @@
         "id": 10267,
         "type": "Université",
         "title": "Université Jean Monnet - Saint-Etienne",
-        "description": "",
         "location": "45.43970, 4.38720",
         "country": "FR",
         "subjects": [
@@ -4016,7 +3750,6 @@
         "id": 10269,
         "type": "Université",
         "title": "Université de Toulon",
-        "description": "",
         "location": "43.14110, 6.01250",
         "country": "FR",
         "subjects": [
@@ -4032,7 +3765,6 @@
         "id": 10270,
         "type": "Université",
         "title": "Université de Toulouse",
-        "description": "",
         "location": "43.60470, 1.44420",
         "country": "FR",
         "subjects": [
@@ -4056,7 +3788,6 @@
         "id": 10271,
         "type": "Université",
         "title": "Université de Tours",
-        "description": "",
         "location": "47.39000, 0.68480",
         "country": "FR",
         "subjects": [
@@ -4072,7 +3803,6 @@
         "id": 10272,
         "type": "IUT",
         "title": "IUT Lyon 3 Jean Moulin",
-        "description": "",
         "location": "45.74840, 4.84670",
         "country": "FR",
         "subjects": [
@@ -4087,7 +3817,6 @@
         "id": 10273,
         "type": "IUT",
         "title": "IUT Aisne",
-        "description": "",
         "location": "49.56670, 3.61670",
         "country": "FR",
         "subjects": [
@@ -4102,7 +3831,6 @@
         "id": 10274,
         "type": "IUT",
         "title": "IUT Aix-Marseille",
-        "description": "",
         "location": "43.52970, 5.44750",
         "country": "FR",
         "subjects": [
@@ -4118,7 +3846,6 @@
         "id": 10275,
         "type": "IUT",
         "title": "IUT Amiens",
-        "description": "",
         "location": "49.89420, 2.29580",
         "country": "FR",
         "subjects": [
@@ -4133,7 +3860,6 @@
         "id": 10276,
         "type": "IUT",
         "title": "IUT Angers-Cholet",
-        "description": "",
         "location": "47.47840, -0.60570",
         "country": "FR",
         "subjects": [
@@ -4148,7 +3874,6 @@
         "id": 10277,
         "type": "IUT",
         "title": "IUT Angoulême",
-        "description": "",
         "location": "45.65000, 0.15000",
         "country": "FR",
         "subjects": [
@@ -4163,7 +3888,6 @@
         "id": 10278,
         "type": "IUT",
         "title": "IUT Annecy",
-        "description": "",
         "location": "45.90000, 6.13330",
         "country": "FR",
         "subjects": [
@@ -4178,7 +3902,6 @@
         "id": 10279,
         "type": "IUT",
         "title": "IUT Avignon Université",
-        "description": "",
         "location": "43.91120, 4.88950",
         "country": "FR",
         "subjects": [
@@ -4193,7 +3916,6 @@
         "id": 10280,
         "type": "IUT",
         "title": "IUT Bayonne et du Pays Basque",
-        "description": "",
         "location": "43.48330, -1.55000",
         "country": "FR",
         "subjects": [
@@ -4208,7 +3930,6 @@
         "id": 10281,
         "type": "IUT",
         "title": "IUT Besançon-Vesoul-Dole",
-        "description": "",
         "location": "47.24840, 6.02760",
         "country": "FR",
         "subjects": [
@@ -4223,7 +3944,6 @@
         "id": 10282,
         "type": "IUT",
         "title": "IUT Béthune",
-        "description": "",
         "location": "50.53330, 2.63330",
         "country": "FR",
         "subjects": [
@@ -4238,7 +3958,6 @@
         "id": 10283,
         "type": "IUT",
         "title": "IUT Béziers",
-        "description": "",
         "location": "43.34170, 3.21670",
         "country": "FR",
         "subjects": [
@@ -4253,7 +3972,6 @@
         "id": 10284,
         "type": "IUT",
         "title": "IUT Blagnac",
-        "description": "",
         "location": "43.63330, 1.38330",
         "country": "FR",
         "subjects": [
@@ -4268,7 +3986,6 @@
         "id": 10285,
         "type": "IUT",
         "title": "IUT Blois",
-        "description": "",
         "location": "47.58330, 1.33330",
         "country": "FR",
         "subjects": [
@@ -4283,7 +4000,6 @@
         "id": 10286,
         "type": "IUT",
         "title": "IUT Bobigny",
-        "description": "",
         "location": "48.90830, 2.44170",
         "country": "FR",
         "subjects": [
@@ -4298,7 +4014,6 @@
         "id": 10287,
         "type": "IUT",
         "title": "IUT Bordeaux",
-        "description": "",
         "location": "44.80800, -0.60800",
         "country": "FR",
         "subjects": [
@@ -4314,7 +4029,6 @@
         "id": 10288,
         "type": "IUT",
         "title": "IUT Bordeaux Montaigne",
-        "description": "",
         "location": "44.80640, -0.60830",
         "country": "FR",
         "subjects": [
@@ -4329,7 +4043,6 @@
         "id": 10289,
         "type": "IUT",
         "title": "IUT Bourges",
-        "description": "",
         "location": "47.08330, 2.40000",
         "country": "FR",
         "subjects": [
@@ -4344,7 +4057,6 @@
         "id": 10290,
         "type": "IUT",
         "title": "IUT Brest – Morlaix",
-        "description": "",
         "location": "48.39080, -4.48640",
         "country": "FR",
         "subjects": [
@@ -4359,7 +4071,6 @@
         "id": 10291,
         "type": "IUT",
         "title": "IUT Cachan",
-        "description": "",
         "location": "48.79170, 2.33330",
         "country": "FR",
         "subjects": [
@@ -4374,7 +4085,6 @@
         "id": 10292,
         "type": "IUT",
         "title": "IUT Cergy-Pontoise",
-        "description": "",
         "location": "49.03810, 2.07330",
         "country": "FR",
         "subjects": [
@@ -4389,7 +4099,6 @@
         "id": 10293,
         "type": "IUT",
         "title": "IUT Chalon sur Saône",
-        "description": "",
         "location": "46.78330, 4.85000",
         "country": "FR",
         "subjects": [
@@ -4404,7 +4113,6 @@
         "id": 10294,
         "type": "IUT",
         "title": "IUT Chambéry",
-        "description": "",
         "location": "45.64800, 5.86400",
         "country": "FR",
         "subjects": [
@@ -4419,7 +4127,6 @@
         "id": 10295,
         "type": "IUT",
         "title": "IUT Chartres",
-        "description": "",
         "location": "48.44720, 1.48610",
         "country": "FR",
         "subjects": [
@@ -4433,7 +4140,6 @@
         "id": 10296,
         "type": "IUT",
         "title": "IUT Clermont Auvergne",
-        "description": "",
         "location": "45.77720, 3.08700",
         "country": "FR",
         "subjects": [
@@ -4449,7 +4155,6 @@
         "id": 10297,
         "type": "IUT",
         "title": "IUT Colmar",
-        "description": "",
         "location": "48.07920, 7.35830",
         "country": "FR",
         "subjects": [
@@ -4464,7 +4169,6 @@
         "id": 10298,
         "type": "IUT",
         "title": "IUT Corte",
-        "description": "",
         "location": "42.30830, 9.15000",
         "country": "FR",
         "subjects": [
@@ -4478,7 +4182,6 @@
         "id": 10299,
         "type": "IUT",
         "title": "IUT Créteil-Vitry",
-        "description": "",
         "location": "48.79000, 2.45000",
         "country": "FR",
         "subjects": [
@@ -4493,7 +4196,6 @@
         "id": 10300,
         "type": "IUT",
         "title": "IUT Dijon-Auxerre-Nevers",
-        "description": "",
         "location": "47.32200, 5.04150",
         "country": "FR",
         "subjects": [
@@ -4508,7 +4210,6 @@
         "id": 10301,
         "type": "IUT",
         "title": "IUT Épinal – Hubert Curien",
-        "description": "",
         "location": "48.17920, 6.45280",
         "country": "FR",
         "subjects": [
@@ -4523,7 +4224,6 @@
         "id": 10302,
         "type": "IUT",
         "title": "IUT Evreux",
-        "description": "",
         "location": "49.02500, 1.15000",
         "country": "FR",
         "subjects": [
@@ -4538,7 +4238,6 @@
         "id": 10303,
         "type": "IUT",
         "title": "IUT Evry Val d’Essonne",
-        "description": "",
         "location": "48.62810, 2.43310",
         "country": "FR",
         "subjects": [
@@ -4553,7 +4252,6 @@
         "id": 10304,
         "type": "IUT",
         "title": "IUT Figeac",
-        "description": "",
         "location": "44.60830, 2.03330",
         "country": "FR",
         "subjects": [
@@ -4567,7 +4265,6 @@
         "id": 10305,
         "type": "IUT",
         "title": "IUT Grand Ouest Normandie",
-        "description": "",
         "location": "49.21390, -0.37080",
         "country": "FR",
         "subjects": [
@@ -4582,7 +4279,6 @@
         "id": 10306,
         "type": "IUT",
         "title": "IUT Grenoble I",
-        "description": "",
         "location": "45.19150, 5.76750",
         "country": "FR",
         "subjects": [
@@ -4597,7 +4293,6 @@
         "id": 10307,
         "type": "IUT",
         "title": "IUT Grenoble II",
-        "description": "",
         "location": "45.19150, 5.76750",
         "country": "FR",
         "subjects": [
@@ -4612,7 +4307,6 @@
         "id": 10308,
         "type": "IUT",
         "title": "IUT Guadeloupe",
-        "description": "",
         "location": "16.23070, -61.53320",
         "country": "FR",
         "subjects": [
@@ -4626,7 +4320,6 @@
         "id": 10309,
         "type": "IUT",
         "title": "IUT Haguenau",
-        "description": "",
         "location": "48.81670, 7.78330",
         "country": "FR",
         "subjects": [
@@ -4640,7 +4333,6 @@
         "id": 10310,
         "type": "IUT",
         "title": "IUT Henri Poincaré Longwy",
-        "description": "",
         "location": "49.51670, 5.76670",
         "country": "FR",
         "subjects": [
@@ -4655,7 +4347,6 @@
         "id": 10311,
         "type": "IUT",
         "title": "IUT Indre",
-        "description": "",
         "location": "46.81670, 1.68330",
         "country": "FR",
         "subjects": [
@@ -4669,7 +4360,6 @@
         "id": 10312,
         "type": "IUT",
         "title": "IUT Kourou",
-        "description": "",
         "location": "5.15000, -52.65000",
         "country": "FR",
         "subjects": [
@@ -4683,7 +4373,6 @@
         "id": 10313,
         "type": "IUT",
         "title": "IUT La Réunion",
-        "description": "",
         "location": "-20.87890, 55.47640",
         "country": "FR",
         "subjects": [
@@ -4698,7 +4387,6 @@
         "id": 10314,
         "type": "IUT",
         "title": "IUT La Roche-sur-Yon",
-        "description": "",
         "location": "46.66670, -1.43330",
         "country": "FR",
         "subjects": [
@@ -4713,7 +4401,6 @@
         "id": 10315,
         "type": "IUT",
         "title": "IUT La Rochelle",
-        "description": "",
         "location": "46.16030, -1.15110",
         "country": "FR",
         "subjects": [
@@ -4728,7 +4415,6 @@
         "id": 10316,
         "type": "IUT",
         "title": "IUT Lannion",
-        "description": "",
         "location": "48.73330, -3.45000",
         "country": "FR",
         "subjects": [
@@ -4743,7 +4429,6 @@
         "id": 10317,
         "type": "IUT",
         "title": "IUT Laval",
-        "description": "",
         "location": "48.06670, -0.76670",
         "country": "FR",
         "subjects": [
@@ -4758,7 +4443,6 @@
         "id": 10318,
         "type": "IUT",
         "title": "IUT Le Creusot",
-        "description": "",
         "location": "46.80000, 4.43330",
         "country": "FR",
         "subjects": [
@@ -4773,7 +4457,6 @@
         "id": 10319,
         "type": "IUT",
         "title": "IUT Le Havre",
-        "description": "",
         "location": "49.49440, 0.12360",
         "country": "FR",
         "subjects": [
@@ -4788,7 +4471,6 @@
         "id": 10320,
         "type": "IUT",
         "title": "IUT Le Mans",
-        "description": "",
         "location": "48.01960, 0.14560",
         "country": "FR",
         "subjects": [
@@ -4803,7 +4485,6 @@
         "id": 10321,
         "type": "IUT",
         "title": "IUT Lens",
-        "description": "",
         "location": "50.43330, 2.83330",
         "country": "FR",
         "subjects": [
@@ -4818,7 +4499,6 @@
         "id": 10322,
         "type": "IUT",
         "title": "IUT Lille",
-        "description": "",
         "location": "50.60990, 3.13750",
         "country": "FR",
         "subjects": [
@@ -4834,7 +4514,6 @@
         "id": 10323,
         "type": "IUT",
         "title": "IUT Limousin",
-        "description": "",
         "location": "45.85000, 1.25000",
         "country": "FR",
         "subjects": [
@@ -4850,7 +4529,6 @@
         "id": 10324,
         "type": "IUT",
         "title": "IUT Littoral Côte d’Opale",
-        "description": "",
         "location": "50.95130, 1.85870",
         "country": "FR",
         "subjects": [
@@ -4865,7 +4543,6 @@
         "id": 10325,
         "type": "IUT",
         "title": "IUT Lorient – Pontivy",
-        "description": "",
         "location": "47.74860, -3.37000",
         "country": "FR",
         "subjects": [
@@ -4880,7 +4557,6 @@
         "id": 10326,
         "type": "IUT",
         "title": "IUT Lyon 1",
-        "description": "",
         "location": "45.78330, 4.86670",
         "country": "FR",
         "subjects": [
@@ -4896,7 +4572,6 @@
         "id": 10327,
         "type": "IUT",
         "title": "IUT Lyon 2 Lumière",
-        "description": "",
         "location": "45.75000, 4.85000",
         "country": "FR",
         "subjects": [
@@ -4911,7 +4586,6 @@
         "id": 10328,
         "type": "IUT",
         "title": "IUT Mantes en Yvelines",
-        "description": "",
         "location": "48.98330, 1.71670",
         "country": "FR",
         "subjects": [
@@ -4926,7 +4600,6 @@
         "id": 10329,
         "type": "IUT",
         "title": "IUT Marne-la-Vallée",
-        "description": "",
         "location": "48.84150, 2.58540",
         "country": "FR",
         "subjects": [
@@ -4941,7 +4614,6 @@
         "id": 10330,
         "type": "IUT",
         "title": "IUT Martinique",
-        "description": "",
         "location": "14.61500, -61.05830",
         "country": "FR",
         "subjects": [
@@ -4955,7 +4627,6 @@
         "id": 10331,
         "type": "IUT",
         "title": "IUT Metz",
-        "description": "",
         "location": "49.11970, 6.21580",
         "country": "FR",
         "subjects": [
@@ -4970,7 +4641,6 @@
         "id": 10332,
         "type": "IUT",
         "title": "IUT Montpellier-Sète",
-        "description": "",
         "location": "43.61080, 3.87670",
         "country": "FR",
         "subjects": [
@@ -4986,7 +4656,6 @@
         "id": 10333,
         "type": "IUT",
         "title": "IUT Montreuil",
-        "description": "",
         "location": "48.86670, 2.45000",
         "country": "FR",
         "subjects": [
@@ -5000,7 +4669,6 @@
         "id": 10334,
         "type": "IUT",
         "title": "IUT Moselle-Est",
-        "description": "",
         "location": "49.11670, 7.06670",
         "country": "FR",
         "subjects": [
@@ -5015,7 +4683,6 @@
         "id": 10335,
         "type": "IUT",
         "title": "IUT Mulhouse",
-        "description": "",
         "location": "47.75000, 7.33330",
         "country": "FR",
         "subjects": [
@@ -5030,7 +4697,6 @@
         "id": 10336,
         "type": "IUT",
         "title": "IUT Nancy-Brabois",
-        "description": "",
         "location": "48.66670, 6.15000",
         "country": "FR",
         "subjects": [
@@ -5045,7 +4711,6 @@
         "id": 10337,
         "type": "IUT",
         "title": "IUT Nancy-Charlemagne",
-        "description": "",
         "location": "48.69360, 6.18250",
         "country": "FR",
         "subjects": [
@@ -5059,7 +4724,6 @@
         "id": 10338,
         "type": "IUT",
         "title": "IUT Nantes",
-        "description": "",
         "location": "47.24310, -1.55390",
         "country": "FR",
         "subjects": [
@@ -5075,7 +4739,6 @@
         "id": 10339,
         "type": "IUT",
         "title": "IUT Nice Côte d’Azur",
-        "description": "",
         "location": "43.71020, 7.26200",
         "country": "FR",
         "subjects": [
@@ -5090,7 +4753,6 @@
         "id": 10340,
         "type": "IUT",
         "title": "IUT Nîmes",
-        "description": "",
         "location": "43.83670, 4.36000",
         "country": "FR",
         "subjects": [
@@ -5105,7 +4767,6 @@
         "id": 10341,
         "type": "IUT",
         "title": "IUT Nord Franche-Comté",
-        "description": "",
         "location": "47.50000, 6.80000",
         "country": "FR",
         "subjects": [
@@ -5120,7 +4781,6 @@
         "id": 10342,
         "type": "IUT",
         "title": "IUT Nouvelle-Calédonie",
-        "description": "",
         "location": "-22.26800, 166.41830",
         "country": "FR",
         "subjects": [
@@ -5134,7 +4794,6 @@
         "id": 10343,
         "type": "IUT",
         "title": "IUT Oise",
-        "description": "",
         "location": "49.41670, 2.81670",
         "country": "FR",
         "subjects": [
@@ -5149,7 +4808,6 @@
         "id": 10344,
         "type": "IUT",
         "title": "IUT Orléans",
-        "description": "",
         "location": "47.84220, 1.93920",
         "country": "FR",
         "subjects": [
@@ -5164,7 +4822,6 @@
         "id": 10346,
         "type": "IUT",
         "title": "IUT Paris – Rives de Seine",
-        "description": "",
         "location": "48.85200, 2.33800",
         "country": "FR",
         "subjects": [
@@ -5179,7 +4836,6 @@
         "id": 10347,
         "type": "IUT",
         "title": "IUT Paris Pajol",
-        "description": "",
         "location": "48.88890, 2.36670",
         "country": "FR",
         "subjects": [
@@ -5193,7 +4849,6 @@
         "id": 10348,
         "type": "IUT",
         "title": "IUT Pays de l’Adour",
-        "description": "",
         "location": "43.31300, -0.36600",
         "country": "FR",
         "subjects": [
@@ -5208,7 +4863,6 @@
         "id": 10349,
         "type": "IUT",
         "title": "IUT Perpignan",
-        "description": "",
         "location": "42.70470, 2.89310",
         "country": "FR",
         "subjects": [
@@ -5223,7 +4877,6 @@
         "id": 10350,
         "type": "IUT",
         "title": "IUT Poitiers-Niort-Châtellerault",
-        "description": "",
         "location": "46.58030, 0.38580",
         "country": "FR",
         "subjects": [
@@ -5239,7 +4892,6 @@
         "id": 10351,
         "type": "IUT",
         "title": "IUT Quimper",
-        "description": "",
         "location": "47.99610, -4.10260",
         "country": "FR",
         "subjects": [
@@ -5254,7 +4906,6 @@
         "id": 10352,
         "type": "IUT",
         "title": "IUT Reims-Châlons-Charleville",
-        "description": "",
         "location": "49.25830, 4.03110",
         "country": "FR",
         "subjects": [
@@ -5269,7 +4920,6 @@
         "id": 10353,
         "type": "IUT",
         "title": "IUT Rennes",
-        "description": "",
         "location": "48.11720, -1.67780",
         "country": "FR",
         "subjects": [
@@ -5285,7 +4935,6 @@
         "id": 10354,
         "type": "IUT",
         "title": "IUT Roanne",
-        "description": "",
         "location": "46.03330, 4.06670",
         "country": "FR",
         "subjects": [
@@ -5300,7 +4949,6 @@
         "id": 10355,
         "type": "IUT",
         "title": "IUT Rodez",
-        "description": "",
         "location": "44.35000, 2.56670",
         "country": "FR",
         "subjects": [
@@ -5314,7 +4962,6 @@
         "id": 10356,
         "type": "IUT",
         "title": "IUT Rouen",
-        "description": "",
         "location": "49.38530, 1.07610",
         "country": "FR",
         "subjects": [
@@ -5329,7 +4976,6 @@
         "id": 10357,
         "type": "IUT",
         "title": "IUT Saint-Brieuc",
-        "description": "",
         "location": "48.51390, -2.76530",
         "country": "FR",
         "subjects": [
@@ -5344,7 +4990,6 @@
         "id": 10358,
         "type": "IUT",
         "title": "IUT Saint-Denis",
-        "description": "",
         "location": "48.93560, 2.35830",
         "country": "FR",
         "subjects": [
@@ -5359,7 +5004,6 @@
         "id": 10359,
         "type": "IUT",
         "title": "IUT Saint-Dié",
-        "description": "",
         "location": "48.29170, 6.95000",
         "country": "FR",
         "subjects": [
@@ -5373,7 +5017,6 @@
         "id": 10360,
         "type": "IUT",
         "title": "IUT Saint-Etienne",
-        "description": "",
         "location": "45.43970, 4.38720",
         "country": "FR",
         "subjects": [
@@ -5388,7 +5031,6 @@
         "id": 10361,
         "type": "IUT",
         "title": "IUT Saint-Malo",
-        "description": "",
         "location": "48.64920, -2.01500",
         "country": "FR",
         "subjects": [
@@ -5403,7 +5045,6 @@
         "id": 10362,
         "type": "IUT",
         "title": "IUT Saint-Nazaire",
-        "description": "",
         "location": "47.27330, -2.21390",
         "country": "FR",
         "subjects": [
@@ -5418,7 +5059,6 @@
         "id": 10363,
         "type": "IUT",
         "title": "IUT Sceaux",
-        "description": "",
         "location": "48.77500, 2.29170",
         "country": "FR",
         "subjects": [
@@ -5433,7 +5073,6 @@
         "id": 10364,
         "type": "IUT",
         "title": "IUT Sénart-Fontainebleau",
-        "description": "",
         "location": "48.64000, 2.56000",
         "country": "FR",
         "subjects": [
@@ -5448,7 +5087,6 @@
         "id": 10365,
         "type": "IUT",
         "title": "IUT Strasbourg – Robert Schuman",
-        "description": "",
         "location": "48.58390, 7.74550",
         "country": "FR",
         "subjects": [
@@ -5463,7 +5101,6 @@
         "id": 10366,
         "type": "IUT",
         "title": "IUT Tarbes",
-        "description": "",
         "location": "43.23280, 0.07810",
         "country": "FR",
         "subjects": [
@@ -5478,7 +5115,6 @@
         "id": 10367,
         "type": "IUT",
         "title": "IUT Thionville-Yutz",
-        "description": "",
         "location": "49.35830, 6.16670",
         "country": "FR",
         "subjects": [
@@ -5493,7 +5129,6 @@
         "id": 10368,
         "type": "IUT",
         "title": "IUT Toulon",
-        "description": "",
         "location": "43.14110, 6.01250",
         "country": "FR",
         "subjects": [
@@ -5508,7 +5143,6 @@
         "id": 10369,
         "type": "IUT",
         "title": "IUT Toulouse-Auch-Castres",
-        "description": "",
         "location": "43.60470, 1.44420",
         "country": "FR",
         "subjects": [
@@ -5523,7 +5157,6 @@
         "id": 10370,
         "type": "IUT",
         "title": "IUT Tours",
-        "description": "",
         "location": "47.39000, 0.68480",
         "country": "FR",
         "subjects": [
@@ -5538,7 +5171,6 @@
         "id": 10371,
         "type": "IUT",
         "title": "IUT Tremblay-en-France",
-        "description": "",
         "location": "48.96670, 2.53330",
         "country": "FR",
         "subjects": [
@@ -5552,7 +5184,6 @@
         "id": 10372,
         "type": "IUT",
         "title": "IUT Troyes",
-        "description": "",
         "location": "48.26940, 4.07170",
         "country": "FR",
         "subjects": [
@@ -5567,7 +5198,6 @@
         "id": 10373,
         "type": "IUT",
         "title": "IUT Valence",
-        "description": "",
         "location": "44.93330, 4.89170",
         "country": "FR",
         "subjects": [
@@ -5582,7 +5212,6 @@
         "id": 10374,
         "type": "IUT",
         "title": "IUT Valenciennes",
-        "description": "",
         "location": "50.35280, 3.51860",
         "country": "FR",
         "subjects": [
@@ -5597,7 +5226,6 @@
         "id": 10375,
         "type": "IUT",
         "title": "IUT Vannes",
-        "description": "",
         "location": "47.65830, -2.76110",
         "country": "FR",
         "subjects": [
@@ -5611,7 +5239,6 @@
         "id": 10376,
         "type": "IUT",
         "title": "IUT Vélizy – Rambouillet",
-        "description": "",
         "location": "48.78330, 2.21670",
         "country": "FR",
         "subjects": [
@@ -5626,7 +5253,6 @@
         "id": 10377,
         "type": "IUT",
         "title": "IUT Ville d’Avray – Saint-Cloud – Nanterre",
-        "description": "",
         "location": "48.81670, 2.20000",
         "country": "FR",
         "subjects": [
@@ -5641,7 +5267,6 @@
         "id": 10378,
         "type": "IUT",
         "title": "IUT Villetaneuse",
-        "description": "",
         "location": "48.95670, 2.34280",
         "country": "FR",
         "subjects": [
@@ -5656,7 +5281,6 @@
         "id": 10379,
         "type": "IUT",
         "title": "UT Strasbourg Louis Pasteur",
-        "description": "",
         "location": "48.58390, 7.74550",
         "country": "FR",
         "subjects": [

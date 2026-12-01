@@ -4,7 +4,6 @@ class Poi {
   final String id;
   final String title;
   final String type;
-  final String description;
   final LatLng location;
   final String country;
   final Iterable<String> subjects;
@@ -14,7 +13,6 @@ class Poi {
     required this.id,
     required this.title,
     required this.type,
-    required this.description,
     required this.location,
     required this.country,
     required this.subjects,
@@ -31,7 +29,6 @@ class Poi {
       id: json['id'].toString(), // Convert int ID to String if needed
       title: json['title'] as String,
       type: json["type"] as String,
-      description: json['description'] as String,
       location: LatLng(lat, lng),
       country: json['country'] as String,
       subjects: (json['subjects'] as List<dynamic>).cast<String>(),

@@ -26,7 +26,6 @@ void main() {
       id: '$index',
       title: 'School $index',
       type: 'university',
-      description: '',
       location: LatLng(
         location.latitude + index * latitudeStep,
         location.longitude,
