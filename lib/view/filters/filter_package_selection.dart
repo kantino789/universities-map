@@ -1,3 +1,4 @@
+import 'package:flag/flag_widget.dart';
 import 'package:flutter/material.dart';
 import 'package:property_change_notifier/property_change_notifier.dart';
 import 'package:universities_map/config.dart';
@@ -26,8 +27,13 @@ class _FilterPackageSelectionState extends State<FilterPackageSelection> {
       DropdownMenuItem(
         value: 0,
         child: Builder(
-          builder: (context) =>
+          builder: (context) => Row(
+            spacing: 8,
+            children: [
+              Flag.fromString('un', width: 24, height: 24),
               Text(AppLocalizations.of(context)!.packageWorld),
+            ],
+          ),
         ),
       ),
     ];
@@ -36,8 +42,13 @@ class _FilterPackageSelectionState extends State<FilterPackageSelection> {
         DropdownMenuItem(
           value: 1,
           child: Builder(
-            builder: (context) =>
+            builder: (context) => Row(
+              spacing: 8,
+              children: [
+                Flag.fromString('fr', width: 24, height: 24),
                 Text(AppLocalizations.of(context)!.packageFrance),
+              ],
+            ),
           ),
         ),
       );
@@ -47,8 +58,13 @@ class _FilterPackageSelectionState extends State<FilterPackageSelection> {
         DropdownMenuItem(
           value: 2,
           child: Builder(
-            builder: (context) =>
+            builder: (context) => Row(
+              spacing: 8,
+              children: [
+                Flag.fromString('de', width: 24, height: 24),
                 Text(AppLocalizations.of(context)!.packageGermany),
+              ],
+            ),
           ),
         ),
       );
@@ -58,8 +74,13 @@ class _FilterPackageSelectionState extends State<FilterPackageSelection> {
         DropdownMenuItem(
           value: 3,
           child: Builder(
-            builder: (context) =>
+            builder: (context) => Row(
+              spacing: 8,
+              children: [
+                Flag.fromString('it', width: 24, height: 24),
                 Text(AppLocalizations.of(context)!.packageItaly),
+              ],
+            ),
           ),
         ),
       );
@@ -70,8 +91,13 @@ class _FilterPackageSelectionState extends State<FilterPackageSelection> {
         DropdownMenuItem(
           value: 5,
           child: Builder(
-            builder: (context) =>
+            builder: (context) => Row(
+              spacing: 8,
+              children: [
+                Flag.fromString('pt', width: 24, height: 24),
                 Text(AppLocalizations.of(context)!.packagePortugal),
+              ],
+            ),
           ),
         ),
       );
@@ -81,8 +107,13 @@ class _FilterPackageSelectionState extends State<FilterPackageSelection> {
         DropdownMenuItem(
           value: 4,
           child: Builder(
-            builder: (context) =>
+            builder: (context) => Row(
+              spacing: 8,
+              children: [
+                Flag.fromString('es', width: 24, height: 24),
                 Text(AppLocalizations.of(context)!.packageSpain),
+              ],
+            ),
           ),
         ),
       );
@@ -92,7 +123,13 @@ class _FilterPackageSelectionState extends State<FilterPackageSelection> {
         DropdownMenuItem(
           value: 6,
           child: Builder(
-            builder: (context) => Text(AppLocalizations.of(context)!.packageUK),
+            builder: (context) => Row(
+              spacing: 8,
+              children: [
+                Flag.fromString('gb', width: 24, height: 24),
+                Text(AppLocalizations.of(context)!.packageUK),
+              ],
+            ),
           ),
         ),
       );
