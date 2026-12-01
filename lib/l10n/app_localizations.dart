@@ -241,6 +241,12 @@ abstract class AppLocalizations {
   /// **'Italy'**
   String get packageItaly;
 
+  /// Spanish university dataset option in the package selector
+  ///
+  /// In en, this message translates to:
+  /// **'Spain'**
+  String get packageSpain;
+
   /// No description provided for @resetFilters.
   ///
   /// In en, this message translates to:

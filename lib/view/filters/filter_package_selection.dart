@@ -64,6 +64,17 @@ class _FilterPackageSelectionState extends State<FilterPackageSelection> {
         ),
       );
     }
+    if (loadSpanishData) {
+      packages.add(
+        DropdownMenuItem(
+          value: 4,
+          child: Builder(
+            builder: (context) =>
+                Text(AppLocalizations.of(context)!.packageSpain),
+          ),
+        ),
+      );
+    }
     return packages;
   }
 

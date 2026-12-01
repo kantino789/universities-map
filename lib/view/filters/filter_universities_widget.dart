@@ -23,7 +23,10 @@ class FilterUniversitiesWidget extends StatelessWidget {
         mainAxisSize: MainAxisSize.min,
         spacing: 16,
         children: [
-          if (loadFrenchData || loadGermanData || loadItalianData) ...[
+          if (loadFrenchData ||
+              loadGermanData ||
+              loadItalianData ||
+              loadSpanishData) ...[
             FilterPackageSelection(),
             FilterPackageCategoriesSelection(),
           ],

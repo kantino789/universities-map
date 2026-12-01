@@ -23,6 +23,7 @@
   "packageFrance": "Frankreich",
   "packageGermany": "Deutschland",
   "packageItaly": "Italien",
+  "packageSpain": "Spanien",
   "resetFilters": "Filter zurücksetzen",
   "close": "Schließen",
   "mapLoadError": "Karte konnte nicht geladen werden:\n{error}",

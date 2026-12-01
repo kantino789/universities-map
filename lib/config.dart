@@ -7,3 +7,4 @@ bool get showAds => _showAds;
 final bool loadFrenchData = true;
 final bool loadGermanData = true;
 final bool loadItalianData = true;
+final bool loadSpanishData = true;
