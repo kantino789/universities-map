@@ -48,7 +48,6 @@ class _FilterPackageCategoriesSelection
     return categories.length > 1
         ? DropdownButton<String>(
             value: editor.selectedPackageCategory,
-            // TODO: Translate All, and decide if type should be translated
             items: categories
                 .map((c) => DropdownMenuItem<String>(value: c, child: Text(c)))
                 .toList(),

@@ -24,6 +24,7 @@
   "packageGermany": "Allemagne",
   "packageItaly": "Italie",
   "packageSpain": "Espagne",
+  "packagePortugal": "Portugal",
   "resetFilters": "Réinitialiser les filtres",
   "close": "Fermer",
   "mapLoadError": "Impossible de charger la carte :\n{error}",

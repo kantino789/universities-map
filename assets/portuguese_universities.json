@@ -1,0 +1,1729 @@
+[
+    {
+        "id": 50000,
+        "type": "Universidade",
+        "title": "Universidade Aberta",
+        "description": "",
+        "location": "38.72444, -9.15583",
+        "country": "PT",
+        "subjects": [
+            "Business Administration",
+            "Communication",
+            "Computer Science & Engineering",
+            "Education",
+            "Law",
+            "Management",
+            "Political Sciences",
+            "Psychology",
+            "Sociology"
+        ],
+        "website": "https://portal.uab.pt/"
+    },
+    {
+        "id": 50001,
+        "type": "Universidade",
+        "title": "Universidade dos Açores",
+        "description": "",
+        "location": "37.74639, -25.66333",
+        "country": "PT",
+        "subjects": [
+            "Agricultural Sciences",
+            "Biological Sciences",
+            "Earth Sciences",
+            "Ecology",
+            "Economics",
+            "Education",
+            "Environmental Science & Engineering",
+            "Geography",
+            "Marine/Ocean Engineering",
+            "Nursing",
+            "Oceanography",
+            "Psychology",
+            "Sociology"
+        ],
+        "website": "https://www.uac.pt/"
+    },
+    {
+        "id": 50002,
+        "type": "Universidade",
+        "title": "Universidade do Algarve",
+        "description": "",
+        "location": "37.04333, -7.97333",
+        "country": "PT",
+        "subjects": [
+            "Biological Sciences",
+            "Business Administration",
+            "Chemistry",
+            "Clinical Medicine",
+            "Communication",
+            "Computer Science & Engineering",
+            "Earth Sciences",
+            "Ecology",
+            "Economics",
+            "Education",
+            "Environmental Science & Engineering",
+            "Finance",
+            "Food Science & Technology",
+            "Geography",
+            "Hospitality & Tourism Management",
+            "Law",
+            "Management",
+            "Marine/Ocean Engineering",
+            "Mathematics",
+            "Nursing",
+            "Oceanography",
+            "Psychology",
+            "Public Health"
+        ],
+        "website": "http://www.ualg.pt/"
+    },
+    {
+        "id": 50003,
+        "type": "Universidade",
+        "title": "Universidade de Aveiro",
+        "description": "",
+        "location": "40.63056, -8.65750",
+        "country": "PT",
+        "subjects": [
+            "Environmental Science & Engineering",
+            "Food Science & Technology",
+            "Instruments Science & Technology",
+            "Materials Science & Engineering",
+            "Mechanical Engineering",
+            "Metallurgical Engineering",
+            "Oceanography",
+            "Telecommunication Engineering",
+            "Veterinary Sciences"
+        ],
+        "website": "http://www.ua.pt/"
+    },
+    {
+        "id": 50004,
+        "type": "Universidade",
+        "title": "Universidade da Beira Interior",
+        "description": "",
+        "location": "40.27833, -7.50833",
+        "country": "PT",
+        "subjects": [
+            "Aerospace Engineering",
+            "Biomedical Engineering",
+            "Business Administration",
+            "Chemical Engineering",
+            "Chemistry",
+            "Civil Engineering",
+            "Clinical Medicine",
+            "Communication",
+            "Computer Science & Engineering",
+            "Economics",
+            "Education",
+            "Electrical & Electronic Engineering",
+            "Management",
+            "Mathematics",
+            "Mechanical Engineering",
+            "Nursing",
+            "Physics",
+            "Psychology",
+            "Telecommunication Engineering",
+            "Textile Science & Engineering"
+        ],
+        "website": "http://www.ubi.pt/en/"
+    },
+    {
+        "id": 50005,
+        "type": "Universidade",
+        "title": "Universidade de Coimbra",
+        "description": "",
+        "location": "40.20750, -8.42639",
+        "country": "PT",
+        "subjects": [
+            "Agricultural Sciences",
+            "Biotechnology",
+            "Civil Engineering",
+            "Clinical Medicine",
+            "Dentistry & Oral Sciences",
+            "Ecology",
+            "Electrical & Electronic Engineering",
+            "Environmental Science & Engineering",
+            "Food Science & Technology",
+            "Human Biological Sciences",
+            "Instruments Science & Technology",
+            "Mechanical Engineering",
+            "Pharmacy & Pharmaceutical Sciences"
+        ],
+        "website": "http://www.uc.pt/"
+    },
+    {
+        "id": 50006,
+        "type": "Universidade",
+        "title": "Universidade de Évora",
+        "description": "",
+        "location": "38.57333, -7.90444",
+        "country": "PT",
+        "subjects": [
+            "Agricultural Sciences",
+            "Biological Sciences",
+            "Business Administration",
+            "Chemistry",
+            "Earth Sciences",
+            "Ecology",
+            "Economics",
+            "Education",
+            "Environmental Science & Engineering",
+            "Geography",
+            "Law",
+            "Management",
+            "Physics",
+            "Psychology",
+            "Sociology",
+            "Veterinary Sciences"
+        ],
+        "website": "http://www.uevora.pt/"
+    },
+    {
+        "id": 50007,
+        "type": "Universidade",
+        "title": "Universidade de Lisboa",
+        "description": "",
+        "location": "38.75250, -9.15833",
+        "country": "PT",
+        "subjects": [
+            "Agricultural Sciences",
+            "Atmospheric Science",
+            "Civil Engineering",
+            "Ecology",
+            "Economics",
+            "Marine/Ocean Engineering",
+            "Oceanography",
+            "Statistics",
+            "Veterinary Sciences",
+            "Water Resources"
+        ],
+        "website": "http://www.ulisboa.pt/"
+    },
+    {
+        "id": 50008,
+        "type": "Universidade",
+        "title": "Universidade da Madeira",
+        "description": "",
+        "location": "32.65833, -16.92444",
+        "country": "PT",
+        "subjects": [
+            "Biological Sciences",
+            "Business Administration",
+            "Chemistry",
+            "Computer Science & Engineering",
+            "Economics",
+            "Education",
+            "Electrical & Electronic Engineering",
+            "Environmental Science & Engineering",
+            "Geography",
+            "Management",
+            "Mathematics",
+            "Nursing",
+            "Psychology",
+            "Sociology"
+        ],
+        "website": "https://www.uma.pt/"
+    },
+    {
+        "id": 50009,
+        "type": "Universidade",
+        "title": "Universidade do Minho",
+        "description": "",
+        "location": "41.56083, -8.39639",
+        "country": "PT",
+        "subjects": [
+            "Biomedical Engineering",
+            "Biotechnology",
+            "Chemical Engineering",
+            "Civil Engineering",
+            "Food Science & Technology",
+            "Human Biological Sciences",
+            "Materials Science & Engineering",
+            "Mechanical Engineering",
+            "Psychology"
+        ],
+        "website": "https://www.uminho.pt/PT"
+    },
+    {
+        "id": 50010,
+        "type": "Universidade",
+        "title": "Universidade Nova de Lisboa",
+        "description": "",
+        "location": "38.73333, -9.16056",
+        "country": "PT",
+        "subjects": [
+            "Biotechnology",
+            "Business Administration",
+            "Clinical Medicine",
+            "Economics",
+            "Finance",
+            "Food Science & Technology",
+            "Management",
+            "Mechanical Engineering",
+            "Metallurgical Engineering",
+            "Public Health"
+        ],
+        "website": "https://www.unl.pt/"
+    },
+    {
+        "id": 50011,
+        "type": "Universidade",
+        "title": "Universidade do Porto",
+        "description": "",
+        "location": "41.14694, -8.61556",
+        "country": "PT",
+        "subjects": [
+            "Biotechnology",
+            "Chemical Engineering",
+            "Civil Engineering",
+            "Ecology",
+            "Food Science & Technology",
+            "Marine/Ocean Engineering",
+            "Mathematics",
+            "Oceanography",
+            "Pharmacy & Pharmaceutical Sciences",
+            "Veterinary Sciences"
+        ],
+        "website": "https://www.up.pt/"
+    },
+    {
+        "id": 50012,
+        "type": "Universidade",
+        "title": "Universidade de Trás-os-Montes e Alto Douro",
+        "description": "",
+        "location": "41.28833, -7.73833",
+        "country": "PT",
+        "subjects": [
+            "Agricultural Sciences",
+            "Biological Sciences",
+            "Business Administration",
+            "Chemistry",
+            "Clinical Medicine",
+            "Communication",
+            "Computer Science & Engineering",
+            "Ecology",
+            "Economics",
+            "Education",
+            "Environmental Science & Engineering",
+            "Food Science & Technology",
+            "Geography",
+            "Human Biological Sciences",
+            "Law",
+            "Management",
+            "Nursing",
+            "Psychology",
+            "Veterinary Sciences"
+        ],
+        "website": "http://www.utad.pt/"
+    },
+    {
+        "id": 50013,
+        "type": "Universidade",
+        "title": "Universidade Autónoma de Lisboa Luís de Camões",
+        "description": "",
+        "location": "38.72333, -9.14667",
+        "country": "PT",
+        "subjects": [
+            "Business Administration",
+            "Communication",
+            "Economics",
+            "Law",
+            "Management",
+            "Political Sciences",
+            "Psychology",
+            "Sociology"
+        ],
+        "website": "https://www.autonoma.pt/"
+    },
+    {
+        "id": 50014,
+        "type": "Universidade",
+        "title": "Universidade Católica Portuguesa",
+        "description": "",
+        "location": "38.74833, -9.16833",
+        "country": "PT",
+        "subjects": [
+            "Business Administration",
+            "Clinical Medicine",
+            "Communication",
+            "Computer Science & Engineering",
+            "Economics",
+            "Education",
+            "Finance",
+            "Law",
+            "Management",
+            "Nursing",
+            "Psychology",
+            "Public Health",
+            "Sociology"
+        ],
+        "website": "http://www.ucp.pt/"
+    },
+    {
+        "id": 50015,
+        "type": "Universidade",
+        "title": "Universidade da Maia",
+        "description": "",
+        "location": "41.26833, -8.61556",
+        "country": "PT",
+        "subjects": [
+            "Business Administration",
+            "Communication",
+            "Computer Science & Engineering",
+            "Education",
+            "Law",
+            "Management",
+            "Psychology",
+            "Sociology"
+        ],
+        "website": "https://www.umaia.pt/pt/"
+    },
+    {
+        "id": 50016,
+        "type": "Universidade",
+        "title": "Universidade Europeia",
+        "description": "",
+        "location": "38.75833, -9.19333",
+        "country": "PT",
+        "subjects": [
+            "Business Administration",
+            "Communication",
+            "Hospitality & Tourism Management",
+            "Law",
+            "Management"
+        ],
+        "website": "https://www.europeia.pt/"
+    },
+    {
+        "id": 50017,
+        "type": "Universidade",
+        "title": "Universidade Fernando Pessoa",
+        "description": "",
+        "location": "41.17333, -8.61167",
+        "country": "PT",
+        "subjects": [
+            "Biological Sciences",
+            "Biomedical Engineering",
+            "Business Administration",
+            "Clinical Medicine",
+            "Communication",
+            "Computer Science & Engineering",
+            "Dentistry & Oral Sciences",
+            "Law",
+            "Management",
+            "Nursing",
+            "Psychology"
+        ],
+        "website": "http://www.ufp.pt/"
+    },
+    {
+        "id": 50018,
+        "type": "Universidade",
+        "title": "Universidade Lusíada",
+        "description": "",
+        "location": "38.70167, -9.18833",
+        "country": "PT",
+        "subjects": [
+            "Business Administration",
+            "Civil Engineering",
+            "Communication",
+            "Computer Science & Engineering",
+            "Economics",
+            "Law",
+            "Management",
+            "Political Sciences",
+            "Psychology"
+        ],
+        "website": "https://www.lis.ulusiada.pt/"
+    },
+    {
+        "id": 50019,
+        "type": "Universidade",
+        "title": "Universidade Lusíada - Norte",
+        "description": "",
+        "location": "41.16833, -8.64833",
+        "country": "PT",
+        "subjects": [
+            "Business Administration",
+            "Communication",
+            "Computer Science & Engineering",
+            "Economics",
+            "Law",
+            "Management",
+            "Psychology"
+        ],
+        "website": "https://www.por.ulusiada.pt/"
+    },
+    {
+        "id": 50020,
+        "type": "Universidade",
+        "title": "Universidade Lusófona de Humanidades e Tecnologias",
+        "description": "",
+        "location": "38.75833, -9.15333",
+        "country": "PT",
+        "subjects": [
+            "Biomedical Engineering",
+            "Business Administration",
+            "Communication",
+            "Computer Science & Engineering",
+            "Education",
+            "Law",
+            "Management",
+            "Psychology",
+            "Veterinary Sciences"
+        ],
+        "website": "http://www.ulusofona.pt/"
+    },
+    {
+        "id": 50021,
+        "type": "Universidade",
+        "title": "Universidade Lusófona do Porto",
+        "description": "",
+        "location": "41.14833, -8.60556",
+        "country": "PT",
+        "subjects": [
+            "Business Administration",
+            "Communication",
+            "Computer Science & Engineering",
+            "Law",
+            "Management",
+            "Psychology"
+        ],
+        "website": "http://www.ulp.pt/"
+    },
+    {
+        "id": 50022,
+        "type": "Universidade",
+        "title": "Universidade Portucalense Infante D. Henrique",
+        "description": "",
+        "location": "41.17833, -8.60556",
+        "country": "PT",
+        "subjects": [
+            "Business Administration",
+            "Communication",
+            "Computer Science & Engineering",
+            "Economics",
+            "Hospitality & Tourism Management",
+            "Law",
+            "Management",
+            "Psychology"
+        ],
+        "website": "https://www.upt.pt/"
+    },
+    {
+        "id": 50023,
+        "type": "Universidade",
+        "title": "Universidade Politécnica de Beja",
+        "description": "",
+        "location": "38.01667, -7.87333",
+        "country": "PT",
+        "subjects": [
+            "Agricultural Sciences",
+            "Business Administration",
+            "Education",
+            "Environmental Science & Engineering",
+            "Food Science & Technology",
+            "Management",
+            "Nursing"
+        ],
+        "website": "http://www.ipbeja.pt/"
+    },
+    {
+        "id": 50024,
+        "type": "Universidade",
+        "title": "Universidade Politécnica de Bragança",
+        "description": "",
+        "location": "41.79667, -6.76833",
+        "country": "PT",
+        "subjects": [
+            "Agricultural Sciences",
+            "Business Administration",
+            "Chemistry",
+            "Computer Science & Engineering",
+            "Education",
+            "Environmental Science & Engineering",
+            "Food Science & Technology",
+            "Management",
+            "Mechanical Engineering",
+            "Nursing"
+        ],
+        "website": "https://unipb.pt/pt"
+    },
+    {
+        "id": 50025,
+        "type": "Universidade",
+        "title": "Universidade Politécnica de Castelo Branco",
+        "description": "",
+        "location": "39.81833, -7.49833",
+        "country": "PT",
+        "subjects": [
+            "Agricultural Sciences",
+            "Business Administration",
+            "Education",
+            "Environmental Science & Engineering",
+            "Management",
+            "Nursing"
+        ],
+        "website": "https://www.ipcb.pt/"
+    },
+    {
+        "id": 50026,
+        "type": "Universidade",
+        "title": "Universidade Politécnica do Cávado e do Ave",
+        "description": "",
+        "location": "41.53667, -8.62833",
+        "country": "PT",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "http://www.ipca.pt/"
+    },
+    {
+        "id": 50027,
+        "type": "Universidade",
+        "title": "Universidade Politécnica de Coimbra",
+        "description": "",
+        "location": "40.21333, -8.45333",
+        "country": "PT",
+        "subjects": [
+            "Business Administration",
+            "Civil Engineering",
+            "Education",
+            "Electrical & Electronic Engineering",
+            "Mechanical Engineering",
+            "Nursing"
+        ],
+        "website": "https://www.ipc.pt/"
+    },
+    {
+        "id": 50028,
+        "type": "Universidade",
+        "title": "Universidade Politécnica da Guarda",
+        "description": "",
+        "location": "40.54167, -7.28333",
+        "country": "PT",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Hospitality & Tourism Management",
+            "Management",
+            "Nursing"
+        ],
+        "website": "https://politecnicoguarda.pt/"
+    },
+    {
+        "id": 50029,
+        "type": "Universidade",
+        "title": "Universidade Politécnica de Lisboa",
+        "description": "",
+        "location": "38.74833, -9.19667",
+        "country": "PT",
+        "subjects": [
+            "Business Administration",
+            "Communication",
+            "Computer Science & Engineering",
+            "Education",
+            "Nursing"
+        ],
+        "website": "https://www.ipl.pt/"
+    },
+    {
+        "id": 50030,
+        "type": "Universidade",
+        "title": "Universidade Politécnica de Portalegre",
+        "description": "",
+        "location": "39.28833, -7.43333",
+        "country": "PT",
+        "subjects": [
+            "Agricultural Sciences",
+            "Business Administration",
+            "Education",
+            "Nursing"
+        ],
+        "website": "https://www.ipportalegre.pt/"
+    },
+    {
+        "id": 50031,
+        "type": "Universidade",
+        "title": "Universidade Politécnica de Santarém",
+        "description": "",
+        "location": "39.24167, -8.68833",
+        "country": "PT",
+        "subjects": [
+            "Agricultural Sciences",
+            "Education",
+            "Nursing"
+        ],
+        "website": "http://www.ipsantarem.pt/"
+    },
+    {
+        "id": 50032,
+        "type": "Universidade",
+        "title": "Universidade Politécnica de Setúbal",
+        "description": "",
+        "location": "38.52167, -8.83833",
+        "country": "PT",
+        "subjects": [
+            "Business Administration",
+            "Education",
+            "Management",
+            "Nursing"
+        ],
+        "website": "https://www.unips.pt/"
+    },
+    {
+        "id": 50033,
+        "type": "Universidade",
+        "title": "Universidade Politécnica de Tomar",
+        "description": "",
+        "location": "39.59833, -8.38833",
+        "country": "PT",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "https://www.ipt.pt/"
+    },
+    {
+        "id": 50034,
+        "type": "Universidade",
+        "title": "Universidade Politécnica de Viana do Castelo",
+        "description": "",
+        "location": "41.69333, -8.84667",
+        "country": "PT",
+        "subjects": [
+            "Agricultural Sciences",
+            "Business Administration",
+            "Education",
+            "Environmental Science & Engineering",
+            "Marine/Ocean Engineering",
+            "Nursing"
+        ],
+        "website": "http://www.unipvc.pt/"
+    },
+    {
+        "id": 50035,
+        "type": "Universidade",
+        "title": "Universidade Politécnica de Viseu",
+        "description": "",
+        "location": "40.66833, -7.90833",
+        "country": "PT",
+        "subjects": [
+            "Business Administration",
+            "Education",
+            "Nursing"
+        ],
+        "website": "https://www.ipv.pt/"
+    },
+    {
+        "id": 50036,
+        "type": "Universidade",
+        "title": "Universidade Fernando Pessoa - Ponte de Lima",
+        "description": "",
+        "location": "41.76667, -8.58333",
+        "country": "PT",
+        "subjects": [
+            "Nursing",
+            "Psychology"
+        ],
+        "website": "https://www.ufp.pt/"
+    },
+    {
+        "id": 50037,
+        "type": "Instituto Superior",
+        "title": "ISCTE - Instituto Universitário de Lisboa",
+        "description": "",
+        "location": "38.74833, -9.15333",
+        "country": "PT",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Economics",
+            "Finance",
+            "Management",
+            "Political Sciences",
+            "Public Administration",
+            "Sociology",
+            "Statistics"
+        ],
+        "website": "http://iscte-iul.pt/"
+    },
+    {
+        "id": 50038,
+        "type": "Instituto Superior",
+        "title": "Instituto Superior Miguel Torga",
+        "description": "",
+        "location": "40.21333, -8.41833",
+        "country": "PT",
+        "subjects": [
+            "Communication",
+            "Psychology",
+            "Sociology"
+        ],
+        "website": "http://www.ismt.pt/"
+    },
+    {
+        "id": 50039,
+        "type": "Instituto Superior",
+        "title": "Atlântica - Instituto Universitário",
+        "description": "",
+        "location": "38.73833, -9.28833",
+        "country": "PT",
+        "subjects": [
+            "Aerospace Engineering",
+            "Biomedical Engineering",
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management",
+            "Nursing"
+        ],
+        "website": "http://www.uatlantica.pt/"
+    },
+    {
+        "id": 50040,
+        "type": "Instituto Superior",
+        "title": "Instituto Universitário Egas Moniz",
+        "description": "",
+        "location": "38.66833, -9.19833",
+        "country": "PT",
+        "subjects": [
+            "Biological Sciences",
+            "Biomedical Engineering",
+            "Clinical Medicine",
+            "Dentistry & Oral Sciences",
+            "Medical Technology",
+            "Nursing",
+            "Psychology",
+            "Public Health"
+        ],
+        "website": "http://www.egasmoniz.com.pt/"
+    },
+    {
+        "id": 50041,
+        "type": "Instituto Superior",
+        "title": "ISPA - Instituto Universitário de Ciências Psicológicas, Sociais e da Vida",
+        "description": "",
+        "location": "38.71333, -9.12833",
+        "country": "PT",
+        "subjects": [
+            "Biological Sciences",
+            "Psychology",
+            "Sociology"
+        ],
+        "website": "http://www.ispa.pt/"
+    },
+    {
+        "id": 50042,
+        "type": "Instituto Superior",
+        "title": "Instituto Superior de Estudos Interculturais e Transdisciplinares - Almada",
+        "description": "",
+        "location": "38.66333, -9.17833",
+        "country": "PT",
+        "subjects": [
+            "Education",
+            "Nursing",
+            "Psychology"
+        ],
+        "website": "https://www.ipiaget.org/"
+    },
+    {
+        "id": 50043,
+        "type": "Instituto Superior",
+        "title": "Instituto Superior de Gestão",
+        "description": "",
+        "location": "38.76333, -9.16333",
+        "country": "PT",
+        "subjects": [
+            "Business Administration",
+            "Management"
+        ],
+        "website": "https://www.isg.pt/"
+    },
+    {
+        "id": 50044,
+        "type": "Instituto Superior",
+        "title": "Instituto Superior Manuel Teixeira Gomes",
+        "description": "",
+        "location": "37.13833, -8.53833",
+        "country": "PT",
+        "subjects": [
+            "Business Administration",
+            "Law",
+            "Management"
+        ],
+        "website": "https://www.ismat.pt/"
+    },
+    {
+        "id": 50045,
+        "type": "Instituto Superior",
+        "title": "Instituto Politécnico da Maia",
+        "description": "",
+        "location": "41.26833, -8.61556",
+        "country": "PT",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "https://www.ipmaia.pt/pt"
+    },
+    {
+        "id": 50046,
+        "type": "Instituto Superior",
+        "title": "Instituto Superior Politécnico Gaya",
+        "description": "",
+        "location": "41.12333, -8.60833",
+        "country": "PT",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Electrical & Electronic Engineering",
+            "Management",
+            "Mechanical Engineering"
+        ],
+        "website": "http://www.ispgaya.pt/"
+    },
+    {
+        "id": 50047,
+        "type": "Instituto Superior",
+        "title": "Instituto Superior de Administração e Línguas",
+        "description": "",
+        "location": "32.64833, -16.90833",
+        "country": "PT",
+        "subjects": [
+            "Business Administration",
+            "Hospitality & Tourism Management",
+            "Management"
+        ],
+        "website": "http://www.isal.pt/"
+    },
+    {
+        "id": 50048,
+        "type": "Instituto Superior",
+        "title": "CESPU - Instituto Politécnico de Saúde do Norte",
+        "description": "",
+        "location": "41.19833, -8.44833",
+        "country": "PT",
+        "subjects": [
+            "Biomedical Engineering",
+            "Clinical Medicine",
+            "Dentistry & Oral Sciences",
+            "Medical Technology",
+            "Nursing",
+            "Pharmacy & Pharmaceutical Sciences",
+            "Public Health"
+        ],
+        "website": "https://www.cespu.pt/"
+    },
+    {
+        "id": 50049,
+        "type": "Instituto Superior",
+        "title": "Instituto Politécnico da Lusofonia",
+        "description": "",
+        "location": "38.75833, -9.15333",
+        "country": "PT",
+        "subjects": [
+            "Business Administration",
+            "Communication",
+            "Education",
+            "Management"
+        ],
+        "website": "https://www.ipluso.pt/pt/"
+    },
+    {
+        "id": 50050,
+        "type": "Instituto Superior",
+        "title": "Instituto Politécnico Jean Piaget do Norte",
+        "description": "",
+        "location": "41.06333, -8.62833",
+        "country": "PT",
+        "subjects": [
+            "Education",
+            "Nursing",
+            "Psychology"
+        ],
+        "website": "https://www.ipiaget.org/"
+    },
+    {
+        "id": 50051,
+        "type": "Instituto Superior",
+        "title": "Instituto Politécnico Jean Piaget do Sul",
+        "description": "",
+        "location": "38.01667, -7.87333",
+        "country": "PT",
+        "subjects": [
+            "Education",
+            "Nursing",
+            "Psychology"
+        ],
+        "website": "https://www.ipiaget.org/"
+    },
+    {
+        "id": 50052,
+        "type": "Instituto Superior",
+        "title": "ISLA - Instituto Politécnico de Gestão e Tecnologia",
+        "description": "",
+        "location": "41.12333, -8.60833",
+        "country": "PT",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "https://www.islagaia.pt/"
+    },
+    {
+        "id": 50053,
+        "type": "Instituto Superior",
+        "title": "ISAVE - Instituto Superior de Saúde",
+        "description": "",
+        "location": "41.56083, -8.39639",
+        "country": "PT",
+        "subjects": [
+            "Nursing",
+            "Public Health"
+        ],
+        "website": "https://isave.pt/"
+    },
+    {
+        "id": 50054,
+        "type": "Instituto Superior",
+        "title": "ISCE - Instituto Superior de Lisboa e Vale do Tejo",
+        "description": "",
+        "location": "38.78833, -9.18333",
+        "country": "PT",
+        "subjects": [
+            "Education",
+            "Management",
+            "Psychology"
+        ],
+        "website": "https://www.isce.pt/"
+    },
+    {
+        "id": 50055,
+        "type": "Instituto Superior",
+        "title": "ISEC Lisboa - Instituto Superior de Educação e Ciências",
+        "description": "",
+        "location": "38.76333, -9.16333",
+        "country": "PT",
+        "subjects": [
+            "Education",
+            "Management"
+        ],
+        "website": "https://www.iseclisboa.pt/"
+    },
+    {
+        "id": 50056,
+        "type": "Instituto Superior",
+        "title": "ISLA - Instituto Superior de Gestão e Administração de Santarém",
+        "description": "",
+        "location": "39.24167, -8.68833",
+        "country": "PT",
+        "subjects": [
+            "Business Administration",
+            "Management"
+        ],
+        "website": "https://www.islasantarem.pt/"
+    },
+    {
+        "id": 50057,
+        "type": "Instituto Superior",
+        "title": "Instituto Português de Administração de Marketing de Lisboa",
+        "description": "",
+        "location": "38.74833, -9.19667",
+        "country": "PT",
+        "subjects": [
+            "Business Administration",
+            "Management"
+        ],
+        "website": "https://www.ipam.pt/"
+    },
+    {
+        "id": 50058,
+        "type": "Instituto Superior",
+        "title": "Instituto Português de Administração de Marketing do Porto",
+        "description": "",
+        "location": "41.17833, -8.60556",
+        "country": "PT",
+        "subjects": [
+            "Business Administration",
+            "Management"
+        ],
+        "website": "https://www.ipam.pt/"
+    },
+    {
+        "id": 50059,
+        "type": "Instituto Superior",
+        "title": "Instituto Superior de Administração e Gestão",
+        "description": "",
+        "location": "41.14833, -8.60556",
+        "country": "PT",
+        "subjects": [
+            "Business Administration",
+            "Management"
+        ],
+        "website": "https://www.isag.pt/"
+    },
+    {
+        "id": 50060,
+        "type": "Instituto Superior",
+        "title": "Instituto Superior de Ciências Educativas do Douro",
+        "description": "",
+        "location": "41.28833, -7.73833",
+        "country": "PT",
+        "subjects": [
+            "Education",
+            "Management"
+        ],
+        "website": "https://www.iscedouro.pt/"
+    },
+    {
+        "id": 50061,
+        "type": "Instituto Superior",
+        "title": "Instituto Superior de Ciências Empresariais e do Turismo",
+        "description": "",
+        "location": "41.14694, -8.61556",
+        "country": "PT",
+        "subjects": [
+            "Business Administration",
+            "Hospitality & Tourism Management",
+            "Management"
+        ],
+        "website": "https://www.iscet.pt/"
+    },
+    {
+        "id": 50062,
+        "type": "Instituto Superior",
+        "title": "Instituto Superior de Ciências da Informação e da Administração",
+        "description": "",
+        "location": "40.63056, -8.65750",
+        "country": "PT",
+        "subjects": [
+            "Business Administration",
+            "Communication",
+            "Management"
+        ],
+        "website": "https://iscia.edu.pt/"
+    },
+    {
+        "id": 50063,
+        "type": "Instituto Superior",
+        "title": "Instituto Superior D. Dinis",
+        "description": "",
+        "location": "39.59833, -8.38833",
+        "country": "PT",
+        "subjects": [
+            "Business Administration",
+            "Management"
+        ],
+        "website": "https://www.isdom.pt/"
+    },
+    {
+        "id": 50064,
+        "type": "Instituto Superior",
+        "title": "Instituto Superior de Entre Douro e Vouga",
+        "description": "",
+        "location": "41.01667, -8.48333",
+        "country": "PT",
+        "subjects": [
+            "Business Administration",
+            "Management"
+        ],
+        "website": "https://isvouga.pt/"
+    },
+    {
+        "id": 50065,
+        "type": "Instituto Superior",
+        "title": "Instituto Superior de Tecnologias Avançadas de Lisboa",
+        "description": "",
+        "location": "38.75833, -9.15333",
+        "country": "PT",
+        "subjects": [
+            "Computer Science & Engineering"
+        ],
+        "website": "https://istec.pt/"
+    },
+    {
+        "id": 50066,
+        "type": "Instituto Superior",
+        "title": "Instituto Superior de Tecnologias Avançadas do Porto",
+        "description": "",
+        "location": "41.14833, -8.60556",
+        "country": "PT",
+        "subjects": [
+            "Computer Science & Engineering"
+        ],
+        "website": "https://istec-porto.pt/"
+    },
+    {
+        "id": 50067,
+        "type": "Instituto Superior",
+        "title": "Instituto Superior de Engenharia",
+        "description": "",
+        "location": "37.04333, -7.97333",
+        "country": "PT",
+        "subjects": [
+            "Civil Engineering",
+            "Electrical & Electronic Engineering",
+            "Mechanical Engineering"
+        ],
+        "website": "https://ise.ualg.pt/"
+    },
+    {
+        "id": 50068,
+        "type": "Instituto Superior",
+        "title": "Instituto Superior de Contabilidade e Administração de Aveiro",
+        "description": "",
+        "location": "40.63056, -8.65750",
+        "country": "PT",
+        "subjects": [
+            "Business Administration",
+            "Finance",
+            "Management"
+        ],
+        "website": "https://www.ua.pt/pt/isca"
+    },
+    {
+        "id": 50069,
+        "type": "Escola Superior",
+        "title": "Escola Superior Artística do Porto",
+        "description": "",
+        "location": "41.14694, -8.61556",
+        "country": "PT",
+        "subjects": [
+            "Communication"
+        ],
+        "website": "https://www.esap.pt/"
+    },
+    {
+        "id": 50070,
+        "type": "Escola Superior",
+        "title": "Escola Superior de Enfermagem de Lisboa",
+        "description": "",
+        "location": "38.74833, -9.19667",
+        "country": "PT",
+        "subjects": [
+            "Nursing"
+        ],
+        "website": "https://enfermagem.ulisboa.pt/"
+    },
+    {
+        "id": 50071,
+        "type": "Escola Superior",
+        "title": "Escola Superior de Enfermagem do Porto",
+        "description": "",
+        "location": "41.14694, -8.61556",
+        "country": "PT",
+        "subjects": [
+            "Nursing"
+        ],
+        "website": "https://www.up.pt/esep/pt/"
+    },
+    {
+        "id": 50072,
+        "type": "Escola Superior",
+        "title": "Escola Superior de Hotelaria e Turismo do Estoril",
+        "description": "",
+        "location": "38.70833, -9.39833",
+        "country": "PT",
+        "subjects": [
+            "Business Administration",
+            "Hospitality & Tourism Management",
+            "Management"
+        ],
+        "website": "https://www.eshte.pt/"
+    },
+    {
+        "id": 50073,
+        "type": "Escola Superior",
+        "title": "Escola Superior Náutica Infante D. Henrique",
+        "description": "",
+        "location": "38.66833, -9.19833",
+        "country": "PT",
+        "subjects": [
+            "Marine/Ocean Engineering",
+            "Transportation Science & Technology"
+        ],
+        "website": "https://www.enautica.pt/"
+    },
+    {
+        "id": 50074,
+        "type": "Escola Superior",
+        "title": "Escola Superior de Saúde do Alcoitão",
+        "description": "",
+        "location": "38.71833, -9.41833",
+        "country": "PT",
+        "subjects": [
+            "Nursing",
+            "Public Health"
+        ],
+        "website": "https://www.essa.pt/"
+    },
+    {
+        "id": 50075,
+        "type": "Escola Superior",
+        "title": "Escola Superior de Tecnologia e Gestão de Águeda",
+        "description": "",
+        "location": "40.57833, -8.44833",
+        "country": "PT",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management",
+            "Mechanical Engineering"
+        ],
+        "website": "https://www.ua.pt/pt/estga"
+    },
+    {
+        "id": 50076,
+        "type": "Escola Superior",
+        "title": "Escola Superior de Enfermagem de Coimbra",
+        "description": "",
+        "location": "40.20750, -8.42639",
+        "country": "PT",
+        "subjects": [
+            "Nursing"
+        ],
+        "website": "https://www.uc.pt/eseuc"
+    },
+    {
+        "id": 50077,
+        "type": "Escola Superior",
+        "title": "Academia Nacional Superior de Orquestra",
+        "description": "",
+        "location": "38.71333, -9.14833",
+        "country": "PT",
+        "subjects": [
+            "Education"
+        ],
+        "website": "https://www.metropolitana.pt/"
+    },
+    {
+        "id": 50078,
+        "type": "Escola Superior",
+        "title": "Escola Superior de Artes e Design",
+        "description": "",
+        "location": "41.18333, -8.63833",
+        "country": "PT",
+        "subjects": [
+            "Education"
+        ],
+        "website": "https://esad.pt/"
+    },
+    {
+        "id": 50079,
+        "type": "Escola Superior",
+        "title": "Escola Superior de Atividades Imobiliárias",
+        "description": "",
+        "location": "38.74833, -9.15333",
+        "country": "PT",
+        "subjects": [
+            "Business Administration",
+            "Management"
+        ],
+        "website": "https://esai.pt/"
+    },
+    {
+        "id": 50080,
+        "type": "Escola Superior",
+        "title": "Escola Superior de Educação de Fafe",
+        "description": "",
+        "location": "41.44833, -8.17833",
+        "country": "PT",
+        "subjects": [
+            "Education"
+        ],
+        "website": "https://iees.pt/escola-superior-de-educacao-de-fafe/"
+    },
+    {
+        "id": 50081,
+        "type": "Escola Superior",
+        "title": "Escola Superior de Educação de João de Deus",
+        "description": "",
+        "location": "38.74833, -9.15333",
+        "country": "PT",
+        "subjects": [
+            "Education"
+        ],
+        "website": "https://joaodedeus.pt/"
+    },
+    {
+        "id": 50082,
+        "type": "Escola Superior",
+        "title": "Escola Superior de Educação de Paula Frassinetti",
+        "description": "",
+        "location": "41.14694, -8.61556",
+        "country": "PT",
+        "subjects": [
+            "Education"
+        ],
+        "website": "https://esepf.pt/"
+    },
+    {
+        "id": 50083,
+        "type": "Escola Superior",
+        "title": "Escola Superior de Educadores de Infância Maria Ulrich",
+        "description": "",
+        "location": "38.71333, -9.12833",
+        "country": "PT",
+        "subjects": [
+            "Education"
+        ],
+        "website": "https://www.ispa.pt/educacao/"
+    },
+    {
+        "id": 50084,
+        "type": "Escola Superior",
+        "title": "Escola Superior de Enfermagem Cruz Vermelha Portuguesa - Alto Tâmega",
+        "description": "",
+        "location": "41.63333, -7.46833",
+        "country": "PT",
+        "subjects": [
+            "Nursing"
+        ],
+        "website": "https://esscvpaltotamega.pt/"
+    },
+    {
+        "id": 50085,
+        "type": "Escola Superior",
+        "title": "Escola Superior de Enfermagem S. Francisco das Misericórdias",
+        "description": "",
+        "location": "38.71333, -9.13833",
+        "country": "PT",
+        "subjects": [
+            "Nursing"
+        ],
+        "website": "https://esesfm.pt/"
+    },
+    {
+        "id": 50086,
+        "type": "Escola Superior",
+        "title": "Escola Superior de Enfermagem São José de Cluny",
+        "description": "",
+        "location": "32.65833, -16.92444",
+        "country": "PT",
+        "subjects": [
+            "Nursing"
+        ],
+        "website": "https://www.esesjcluny.pt/"
+    },
+    {
+        "id": 50087,
+        "type": "Escola Superior",
+        "title": "Escola Superior de Negócios Atlântico",
+        "description": "",
+        "location": "41.17833, -8.60556",
+        "country": "PT",
+        "subjects": [
+            "Business Administration",
+            "Management"
+        ],
+        "website": "https://www.abs.pt/"
+    },
+    {
+        "id": 50088,
+        "type": "Escola Superior",
+        "title": "Escola Superior de Saúde Atlântica",
+        "description": "",
+        "location": "38.73833, -9.28833",
+        "country": "PT",
+        "subjects": [
+            "Nursing",
+            "Public Health"
+        ],
+        "website": "https://essatla.pt/"
+    },
+    {
+        "id": 50089,
+        "type": "Escola Superior",
+        "title": "Escola Superior de Saúde da Fundação «Fernando Pessoa»",
+        "description": "",
+        "location": "41.17333, -8.61167",
+        "country": "PT",
+        "subjects": [
+            "Nursing"
+        ],
+        "website": "https://www.ufp.pt/"
+    },
+    {
+        "id": 50090,
+        "type": "Escola Superior",
+        "title": "Escola Superior de Saúde da Cruz Vermelha Portuguesa - Lisboa",
+        "description": "",
+        "location": "38.74833, -9.18333",
+        "country": "PT",
+        "subjects": [
+            "Nursing"
+        ],
+        "website": "https://www.esscvp.eu/"
+    },
+    {
+        "id": 50091,
+        "type": "Escola Superior",
+        "title": "Escola Superior de Saúde de Santa Maria",
+        "description": "",
+        "location": "41.14694, -8.61556",
+        "country": "PT",
+        "subjects": [
+            "Nursing"
+        ],
+        "website": "https://www.santamariasaude.pt/"
+    },
+    {
+        "id": 50092,
+        "type": "Escola Superior",
+        "title": "Escola Superior de Saúde Egas Moniz",
+        "description": "",
+        "location": "38.66833, -9.19833",
+        "country": "PT",
+        "subjects": [
+            "Nursing"
+        ],
+        "website": "https://www.egasmoniz.com.pt/"
+    },
+    {
+        "id": 50093,
+        "type": "Escola Superior",
+        "title": "Escola Superior de Saúde Jean Piaget de Vila Nova de Gaia",
+        "description": "",
+        "location": "41.12333, -8.60833",
+        "country": "PT",
+        "subjects": [
+            "Nursing"
+        ],
+        "website": "https://www.ipiaget.org/"
+    },
+    {
+        "id": 50094,
+        "type": "Escola Superior",
+        "title": "Escola Superior de Saúde Jean Piaget de Viseu",
+        "description": "",
+        "location": "40.66833, -7.90833",
+        "country": "PT",
+        "subjects": [
+            "Nursing"
+        ],
+        "website": "https://www.ipiaget.org/"
+    },
+    {
+        "id": 50095,
+        "type": "Escola Superior",
+        "title": "Escola Superior de Saúde Norte da Cruz Vermelha Portuguesa",
+        "description": "",
+        "location": "41.18333, -8.33833",
+        "country": "PT",
+        "subjects": [
+            "Nursing"
+        ],
+        "website": "https://essnortecvp.pt/"
+    },
+    {
+        "id": 50096,
+        "type": "Escola Superior",
+        "title": "Escola Superior de Tecnologias de Fafe",
+        "description": "",
+        "location": "41.44833, -8.17833",
+        "country": "PT",
+        "subjects": [
+            "Business Administration",
+            "Communication",
+            "Computer Science & Engineering",
+            "Hospitality & Tourism Management",
+            "Management"
+        ],
+        "website": "https://iees.pt/escola-superior-de-tecnologias-de-fafe/"
+    },
+    {
+        "id": 50097,
+        "type": "Escola Superior",
+        "title": "Escola Superior de Educação e Comunicação - Universidade do Algarve",
+        "description": "",
+        "location": "37.04333, -7.97333",
+        "country": "PT",
+        "subjects": [
+            "Communication",
+            "Education"
+        ],
+        "website": "https://esec.ualg.pt/"
+    },
+    {
+        "id": 50098,
+        "type": "Escola Superior",
+        "title": "Escola Superior de Gestão, Hotelaria e Turismo",
+        "description": "",
+        "location": "37.04333, -7.97333",
+        "country": "PT",
+        "subjects": [
+            "Business Administration",
+            "Hospitality & Tourism Management",
+            "Management"
+        ],
+        "website": "https://esght.ualg.pt/"
+    },
+    {
+        "id": 50099,
+        "type": "Escola Superior",
+        "title": "Escola Superior de Saúde - Universidade do Algarve",
+        "description": "",
+        "location": "37.04333, -7.97333",
+        "country": "PT",
+        "subjects": [
+            "Nursing"
+        ],
+        "website": "https://ess.ualg.pt/"
+    },
+    {
+        "id": 50100,
+        "type": "Escola Superior",
+        "title": "Escola Superior de Enfermagem de São João de Deus",
+        "description": "",
+        "location": "38.57333, -7.90444",
+        "country": "PT",
+        "subjects": [
+            "Nursing"
+        ],
+        "website": "https://www.uevora.pt/unidades/organicas/esesjd"
+    },
+    {
+        "id": 50101,
+        "type": "Escola Superior",
+        "title": "Escola Superior de Saúde - Universidade dos Açores",
+        "description": "",
+        "location": "37.74639, -25.66333",
+        "country": "PT",
+        "subjects": [
+            "Nursing"
+        ],
+        "website": "https://www.uac.pt/"
+    },
+    {
+        "id": 50102,
+        "type": "Escola Superior",
+        "title": "Escola Superior de Tecnologias - Universidade dos Açores",
+        "description": "",
+        "location": "38.65417, -27.22556",
+        "country": "PT",
+        "subjects": [
+            "Civil Engineering",
+            "Computer Science & Engineering",
+            "Electrical & Electronic Engineering",
+            "Environmental Science & Engineering",
+            "Mechanical Engineering"
+        ],
+        "website": "https://www.uac.pt/"
+    },
+    {
+        "id": 50103,
+        "type": "Escola Superior",
+        "title": "Escola Superior de Saúde de Aveiro",
+        "description": "",
+        "location": "40.63056, -8.65750",
+        "country": "PT",
+        "subjects": [
+            "Nursing"
+        ],
+        "website": "https://www.ua.pt/pt/essua"
+    },
+    {
+        "id": 50104,
+        "type": "Escola Superior",
+        "title": "Escola Superior de Design, Gestão e Tecnologias da Produção de Aveiro-Norte",
+        "description": "",
+        "location": "40.83833, -8.47833",
+        "country": "PT",
+        "subjects": [
+            "Business Administration",
+            "Management"
+        ],
+        "website": "https://www.ua.pt/pt/esan"
+    },
+    {
+        "id": 50105,
+        "type": "Escola Superior",
+        "title": "Escola Superior de Saúde - Universidade Fernando Pessoa",
+        "description": "",
+        "location": "41.17333, -8.61167",
+        "country": "PT",
+        "subjects": [
+            "Nursing"
+        ],
+        "website": "https://www.ufp.pt/"
+    },
+    {
+        "id": 50106,
+        "type": "Escola Superior",
+        "title": "Escola Superior de Saúde - Universidade da Madeira",
+        "description": "",
+        "location": "32.65833, -16.92444",
+        "country": "PT",
+        "subjects": [
+            "Nursing"
+        ],
+        "website": "https://www.uma.pt/"
+    },
+    {
+        "id": 50107,
+        "type": "Escola Superior",
+        "title": "Escola Superior de Tecnologias e Gestão - Universidade da Madeira",
+        "description": "",
+        "location": "32.65833, -16.92444",
+        "country": "PT",
+        "subjects": [
+            "Business Administration",
+            "Management"
+        ],
+        "website": "https://www.uma.pt/"
+    },
+    {
+        "id": 50108,
+        "type": "Escola Superior",
+        "title": "Escola Superior de Enfermagem - Universidade do Minho",
+        "description": "",
+        "location": "41.56083, -8.39639",
+        "country": "PT",
+        "subjects": [
+            "Nursing"
+        ],
+        "website": "https://www.ese.uminho.pt/pt"
+    },
+    {
+        "id": 50109,
+        "type": "Escola Superior",
+        "title": "Escola Superior de Saúde - Universidade de Trás-os-Montes e Alto Douro",
+        "description": "",
+        "location": "41.28833, -7.73833",
+        "country": "PT",
+        "subjects": [
+            "Nursing"
+        ],
+        "website": "https://www.utad.pt/ess/"
+    },
+    {
+        "id": 50110,
+        "type": "Escola Superior",
+        "title": "Escola Superior Politécnica de Saúde (Lisboa)",
+        "description": "",
+        "location": "38.74833, -9.16833",
+        "country": "PT",
+        "subjects": [
+            "Nursing"
+        ],
+        "website": "https://www.ucp.pt/"
+    },
+    {
+        "id": 50111,
+        "type": "Escola Superior",
+        "title": "Escola Superior Politécnica de Saúde (Porto)",
+        "description": "",
+        "location": "41.17833, -8.60556",
+        "country": "PT",
+        "subjects": [
+            "Nursing"
+        ],
+        "website": "https://www.ucp.pt/"
+    }
+]

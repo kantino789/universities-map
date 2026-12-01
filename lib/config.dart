@@ -8,3 +8,4 @@ final bool loadFrenchData = true;
 final bool loadGermanData = true;
 final bool loadItalianData = true;
 final bool loadSpanishData = true;
+final bool loadPortugueseData = true;

@@ -83,6 +83,9 @@ class AppLocalizationsDe extends AppLocalizations {
   String get packageSpain => 'Spanien';
 
   @override
+  String get packagePortugal => 'Portugal';
+
+  @override
   String get resetFilters => 'Filter zurücksetzen';
 
   @override

@@ -24,6 +24,7 @@
   "packageGermany": "Alemanha",
   "packageItaly": "Itália",
   "packageSpain": "Espanha",
+  "packagePortugal": "Portugal",
   "resetFilters": "Redefinir filtros",
   "close": "Fechar",
   "mapLoadError": "Não foi possível carregar o mapa:\n{error}",
