@@ -18,7 +18,7 @@
             "Sociology",
             "Statistics"
         ],
-        "website": "http://www.harvard.edu/"
+        "website": "https://www.harvard.edu/"
     },
     {
         "id": 2,
@@ -38,7 +38,7 @@
             "Robotic Science & Engineering",
             "Statistics"
         ],
-        "website": "http://www.stanford.edu/"
+        "website": "https://www.stanford.edu/"
     },
     {
         "id": 3,
@@ -56,7 +56,7 @@
             "Physics",
             "Robotic Science & Engineering"
         ],
-        "website": "http: //web.mit.edu/"
+        "website": "https://web.mit.edu/"
     },
     {
         "id": 4,
@@ -75,7 +75,7 @@
             "Mechanical Engineering",
             "Psychology"
         ],
-        "website": "http://www.cam.ac.uk/"
+        "website": "https://www.cam.ac.uk/"
     },
     {
         "id": 5,
@@ -94,7 +94,7 @@
             "Political Sciences",
             "Statistics"
         ],
-        "website": "http://berkeley.edu/"
+        "website": "https://berkeley.edu/"
     },
     {
         "id": 6,
@@ -112,7 +112,7 @@
             "Statistics",
             "Telecommunication Engineering"
         ],
-        "website": "http://www.princeton.edu/main/"
+        "website": "https://www.princeton.edu/main/"
     },
     {
         "id": 7,
@@ -131,7 +131,7 @@
             "Public Health",
             "Sociology"
         ],
-        "website": "http://www.ox.ac.uk/"
+        "website": "https://www.ox.ac.uk/"
     },
     {
         "id": 8,
@@ -149,7 +149,7 @@
             "Public Health",
             "Statistics"
         ],
-        "website": "http://www.columbia.edu/"
+        "website": "https://www.columbia.edu/"
     },
     {
         "id": 9,
@@ -167,7 +167,7 @@
             "Political Sciences",
             "Statistics"
         ],
-        "website": "http://www.uchicago.edu/"
+        "website": "https://www.uchicago.edu/"
     },
     {
         "id": 10,
@@ -186,7 +186,7 @@
             "Remote Sensing",
             "Robotic Science & Engineering"
         ],
-        "website": "http://www.caltech.edu/"
+        "website": "https://www.caltech.edu/"
     },
     {
         "id": 11,
@@ -205,7 +205,7 @@
             "Psychology",
             "Public Health"
         ],
-        "website": "http://www.yale.edu/"
+        "website": "https://www.yale.edu/"
     },
     {
         "id": 12,
@@ -223,7 +223,7 @@
             "Medical Technology",
             "Veterinary Sciences"
         ],
-        "website": "http://www.cornell.edu/"
+        "website": "https://www.cornell.edu/"
     },
     {
         "id": 13,
@@ -241,7 +241,7 @@
             "Physics",
             "Statistics"
         ],
-        "website": "http://www.universite-paris-saclay.fr/"
+        "website": "https://www.universite-paris-saclay.fr/"
     },
     {
         "id": 14,
@@ -259,7 +259,7 @@
             "Materials Science & Engineering",
             "Psychology"
         ],
-        "website": "http://www.ucla.edu/"
+        "website": "https://www.ucla.edu/"
     },
     {
         "id": 15,
@@ -277,7 +277,7 @@
             "Nursing",
             "Statistics"
         ],
-        "website": "http://www.upenn.edu/"
+        "website": "https://www.upenn.edu/"
     },
     {
         "id": 16,
@@ -295,7 +295,7 @@
             "Public Health",
             "Statistics"
         ],
-        "website": "http://www.washington.edu/"
+        "website": "https://www.washington.edu/"
     },
     {
         "id": 17,
@@ -313,7 +313,7 @@
             "Public Health",
             "Sociology"
         ],
-        "website": "http://www.ucl.ac.uk/"
+        "website": "https://www.ucl.ac.uk/"
     },
     {
         "id": 18,
@@ -334,7 +334,7 @@
             "Nanoscience & Nanotechnology",
             "Water Resources"
         ],
-        "website": "http://www.tsinghua.edu.cn/"
+        "website": "https://www.tsinghua.edu.cn/"
     },
     {
         "id": 19,
@@ -352,7 +352,7 @@
             "Statistics",
             "Transportation Science & Technology"
         ],
-        "website": "http://www.ethz.ch/"
+        "website": "https://www.ethz.ch/"
     },
     {
         "id": 20,
@@ -370,7 +370,7 @@
             "Political Sciences",
             "Robotic Science & Engineering"
         ],
-        "website": "http://www.ucsd.edu/"
+        "website": "https://www.ucsd.edu/"
     },
     {
         "id": 21,
@@ -388,7 +388,7 @@
             "Nursing",
             "Public Health"
         ],
-        "website": "http://www.ucsf.edu/"
+        "website": "https://www.ucsf.edu/"
     },
     {
         "id": 22,
@@ -407,7 +407,7 @@
             "Physics",
             "Remote Sensing"
         ],
-        "website": "http://www.pku.edu.cn/"
+        "website": "https://www.pku.edu.cn/"
     },
     {
         "id": 23,
@@ -425,7 +425,7 @@
             "Public Health",
             "Statistics"
         ],
-        "website": "http://www.jhu.edu/"
+        "website": "https://www.jhu.edu/"
     },
     {
         "id": 24,
@@ -443,7 +443,7 @@
             "Public Health",
             "Statistics"
         ],
-        "website": "http://www.utoronto.ca/"
+        "website": "https://www.utoronto.ca/"
     },
     {
         "id": 25,
@@ -461,7 +461,7 @@
             "Instruments Science & Technology",
             "Nanoscience & Nanotechnology"
         ],
-        "website": "http://www.zju.edu.cn/"
+        "website": "https://www.zju.edu.cn/"
     },
     {
         "id": 26,
@@ -479,7 +479,7 @@
             "Psychology",
             "Sociology"
         ],
-        "website": "http://www.nyu.edu/"
+        "website": "https://www.nyu.edu/"
     },
     {
         "id": 27,
@@ -497,7 +497,7 @@
             "Nanoscience & Nanotechnology",
             "Oceanography"
         ],
-        "website": "http://www.sjtu.edu.cn/"
+        "website": "https://www.sjtu.edu.cn/"
     },
     {
         "id": 28,
@@ -515,7 +515,7 @@
             "Psychology",
             "Public Health"
         ],
-        "website": "http://www.wustl.edu/"
+        "website": "https://www.wustl.edu/"
     },
     {
         "id": 29,
@@ -533,7 +533,7 @@
             "Mathematics",
             "Mechanical Engineering"
         ],
-        "website": "http://www.imperial.ac.uk/"
+        "website": "https://www.imperial.ac.uk/"
     },
     {
         "id": 30,
@@ -551,7 +551,7 @@
             "Oceanography",
             "Physics"
         ],
-        "website": "http://www.u-tokyo.ac.jp/"
+        "website": "https://www.u-tokyo.ac.jp/"
     },
     {
         "id": 31,
@@ -569,7 +569,7 @@
             "Medical Technology",
             "Psychology"
         ],
-        "website": "http://www.northwestern.edu/"
+        "website": "https://www.northwestern.edu/"
     },
     {
         "id": 32,
@@ -582,7 +582,7 @@
             "Clinical Medicine",
             "Human Biological Sciences"
         ],
-        "website": "http://www.rockefeller.edu/"
+        "website": "https://www.rockefeller.edu/"
     },
     {
         "id": 33,
@@ -624,7 +624,7 @@
             "Statistics",
             "Veterinary Sciences"
         ],
-        "website": "http://www.ku.dk/"
+        "website": "https://www.ku.dk/"
     },
     {
         "id": 35,
@@ -642,7 +642,7 @@
             "Public Health",
             "Sociology"
         ],
-        "website": "http://umich.edu/"
+        "website": "https://umich.edu/"
     },
     {
         "id": 36,
@@ -660,7 +660,7 @@
             "Sociology",
             "Statistics"
         ],
-        "website": "http://www.wisc.edu/"
+        "website": "https://www.wisc.edu/"
     },
     {
         "id": 37,
@@ -679,7 +679,7 @@
             "Sociology",
             "Veterinary Sciences"
         ],
-        "website": "http://www.unimelb.edu.au/"
+        "website": "https://www.unimelb.edu.au/"
     },
     {
         "id": 38,
@@ -697,7 +697,7 @@
             "Sociology",
             "Veterinary Sciences"
         ],
-        "website": "http://www.ed.ac.uk/"
+        "website": "https://www.ed.ac.uk/"
     },
     {
         "id": 39,
@@ -715,7 +715,7 @@
             "Nanoscience & Nanotechnology",
             "Physics"
         ],
-        "website": "http://www.ustc.edu.cn/"
+        "website": "https://www.ustc.edu.cn/"
     },
     {
         "id": 40,
@@ -733,7 +733,7 @@
             "Sociology",
             "Statistics"
         ],
-        "website": "http://www.unc.edu/"
+        "website": "https://www.unc.edu/"
     },
     {
         "id": 41,
@@ -752,7 +752,7 @@
             "Pharmacy & Pharmaceutical Sciences",
             "Textile Science & Engineering"
         ],
-        "website": "http://www.fudan.edu.cn/"
+        "website": "https://www.fudan.edu.cn/"
     },
     {
         "id": 42,
@@ -770,7 +770,7 @@
             "Pharmacy & Pharmaceutical Sciences",
             "Public Health"
         ],
-        "website": "http://www.ki.se/"
+        "website": "https://www.ki.se/"
     },
     {
         "id": 43,
@@ -788,7 +788,7 @@
             "Metallurgical Engineering",
             "Physics"
         ],
-        "website": "http://www.kyoto-u.ac.jp/index-e.html"
+        "website": "https://www.kyoto-u.ac.jp/index-e.html"
     },
     {
         "id": 44,
@@ -810,7 +810,7 @@
             "Transportation Science & Technology",
             "Water Resources"
         ],
-        "website": "http://www.epfl.ch/"
+        "website": "https://www.epfl.ch/"
     },
     {
         "id": 45,
@@ -828,7 +828,7 @@
             "Robotic Science & Engineering",
             "Transportation Science & Technology"
         ],
-        "website": "http://www.tum.de/"
+        "website": "https://www.tum.de/"
     },
     {
         "id": 46,
@@ -846,7 +846,7 @@
             "Psychology",
             "Water Resources"
         ],
-        "website": "http://illinois.edu"
+        "website": "https://illinois.edu"
     },
     {
         "id": 47,
@@ -864,7 +864,7 @@
             "Nursing",
             "Sociology"
         ],
-        "website": "http://www.utexas.edu/"
+        "website": "https://www.utexas.edu/"
     },
     {
         "id": 48,
@@ -882,7 +882,7 @@
             "Sociology",
             "Statistics"
         ],
-        "website": "http://www.duke.edu/"
+        "website": "https://www.duke.edu/"
     },
     {
         "id": 49,
@@ -922,7 +922,7 @@
             "Physics",
             "Water Resources"
         ],
-        "website": "http://www.colorado.edu/"
+        "website": "https://www.colorado.edu/"
     },
     {
         "id": 51,
@@ -940,7 +940,7 @@
             "Sociology",
             "Textile Science & Engineering"
         ],
-        "website": "http://www.manchester.ac.uk/"
+        "website": "https://www.manchester.ac.uk/"
     },
     {
         "id": 52,
@@ -976,7 +976,7 @@
             "Nursing",
             "Transportation Science & Technology"
         ],
-        "website": "http://www.nus.edu.sg/"
+        "website": "https://www.nus.edu.sg/"
     },
     {
         "id": 54,
@@ -994,7 +994,7 @@
             "Public Health",
             "Telecommunication Engineering"
         ],
-        "website": "http://www.ubc.ca/"
+        "website": "https://www.ubc.ca/"
     },
     {
         "id": 55,
@@ -1015,7 +1015,7 @@
             "Physics",
             "Statistics"
         ],
-        "website": "http://www.sorbonne-universite.fr/"
+        "website": "https://www.sorbonne-universite.fr/"
     },
     {
         "id": 56,
@@ -1037,7 +1037,7 @@
             "Psychology",
             "Statistics"
         ],
-        "website": "http://www.unige.ch/"
+        "website": "https://www.unige.ch/"
     },
     {
         "id": 57,
@@ -1073,7 +1073,7 @@
             "Mathematics",
             "Remote Sensing"
         ],
-        "website": "http://www.umd.edu/"
+        "website": "https://www.umd.edu/"
     },
     {
         "id": 59,
@@ -1093,7 +1093,7 @@
             "Public Health",
             "Remote Sensing"
         ],
-        "website": "http://www.uni-heidelberg.de/"
+        "website": "https://www.uni-heidelberg.de/"
     },
     {
         "id": 60,
@@ -1111,7 +1111,7 @@
             "Veterinary Sciences",
             "Water Resources"
         ],
-        "website": "http://www.uu.nl/"
+        "website": "https://www.uu.nl/"
     },
     {
         "id": 61,
@@ -1132,7 +1132,7 @@
             "Physics",
             "Psychology"
         ],
-        "website": "http://www.ucsb.edu/"
+        "website": "https://www.ucsb.edu/"
     },
     {
         "id": 62,
@@ -1150,7 +1150,7 @@
             "Remote Sensing",
             "Water Resources"
         ],
-        "website": "http://www.sysu.edu.cn/"
+        "website": "https://www.sysu.edu.cn/"
     },
     {
         "id": 63,
@@ -1168,7 +1168,7 @@
             "Remote Sensing",
             "Transportation Science & Technology"
         ],
-        "website": "http://www.hku.hk/"
+        "website": "https://www.hku.hk/"
     },
     {
         "id": 64,
@@ -1186,7 +1186,7 @@
             "Pharmacy & Pharmaceutical Sciences",
             "Public Health"
         ],
-        "website": "http://www.swmed.edu"
+        "website": "https://www.swmed.edu"
     },
     {
         "id": 65,
@@ -1204,7 +1204,7 @@
             "Robotic Science & Engineering",
             "Veterinary Sciences"
         ],
-        "website": "http://www.uzh.ch/"
+        "website": "https://www.uzh.ch/"
     },
     {
         "id": 66,
@@ -1227,7 +1227,7 @@
             "Political Sciences",
             "Psychology"
         ],
-        "website": "http://www.vanderbilt.edu/"
+        "website": "https://www.vanderbilt.edu/"
     },
     {
         "id": 67,
@@ -1245,7 +1245,7 @@
             "Political Sciences",
             "Psychology"
         ],
-        "website": "http://www.kcl.ac.uk/"
+        "website": "https://www.kcl.ac.uk/"
     },
     {
         "id": 68,
@@ -1263,7 +1263,7 @@
             "Robotic Science & Engineering",
             "Statistics"
         ],
-        "website": "http://www.usc.edu/"
+        "website": "https://www.usc.edu/"
     },
     {
         "id": 69,
@@ -1287,7 +1287,7 @@
             "Physics",
             "Robotic Science & Engineering"
         ],
-        "website": "http://www.uni-bonn.de/"
+        "website": "https://www.uni-bonn.de/"
     },
     {
         "id": 70,
@@ -1305,7 +1305,7 @@
             "Remote Sensing",
             "Water Resources"
         ],
-        "website": "http://www.nju.edu.cn/"
+        "website": "https://www.nju.edu.cn/"
     },
     {
         "id": 71,
@@ -1323,7 +1323,7 @@
             "Mathematics",
             "Physics"
         ],
-        "website": "http://www.weizmann.ac.il/"
+        "website": "https://www.weizmann.ac.il/"
     },
     {
         "id": 72,
@@ -1341,7 +1341,7 @@
             "Mechanical Engineering",
             "Nanoscience & Nanotechnology"
         ],
-        "website": "http://www.hust.edu.cn/"
+        "website": "https://www.hust.edu.cn/"
     },
     {
         "id": 73,
@@ -1365,7 +1365,7 @@
             "Statistics",
             "Transportation Science & Technology"
         ],
-        "website": "http://www.mcgill.ca/"
+        "website": "https://www.mcgill.ca/"
     },
     {
         "id": 74,
@@ -1403,7 +1403,7 @@
             "Statistics",
             "Water Resources"
         ],
-        "website": "http://www.uci.edu/"
+        "website": "https://www.uci.edu/"
     },
     {
         "id": 76,
@@ -1421,7 +1421,7 @@
             "Pharmacy & Pharmaceutical Sciences",
             "Public Health"
         ],
-        "website": "http://www.monash.edu.au/"
+        "website": "https://www.monash.edu.au/"
     },
     {
         "id": 77,
@@ -1439,7 +1439,7 @@
             "Nanoscience & Nanotechnology",
             "Pharmacy & Pharmaceutical Sciences"
         ],
-        "website": "http://www.scu.edu.cn/"
+        "website": "https://www.scu.edu.cn/"
     },
     {
         "id": 78,
@@ -1457,7 +1457,7 @@
             "Remote Sensing",
             "Water Resources"
         ],
-        "website": "http://www.whu.edu.cn/"
+        "website": "https://www.whu.edu.cn/"
     },
     {
         "id": 79,
@@ -1475,7 +1475,7 @@
             "Telecommunication Engineering",
             "Transportation Science & Technology"
         ],
-        "website": "http://sydney.edu.au/"
+        "website": "https://sydney.edu.au/"
     },
     {
         "id": 80,
@@ -1493,7 +1493,7 @@
             "Metallurgical Engineering",
             "Nanoscience & Nanotechnology"
         ],
-        "website": "http://www.xjtu.edu.cn/"
+        "website": "https://www.xjtu.edu.cn/"
     },
     {
         "id": 81,
@@ -1516,7 +1516,7 @@
             "Public Administration",
             "Public Health"
         ],
-        "website": "http://www.au.dk/en"
+        "website": "https://www.au.dk/en"
     },
     {
         "id": 82,
@@ -1534,7 +1534,7 @@
             "Public Health",
             "Telecommunication Engineering"
         ],
-        "website": "http://www.unsw.edu.au/"
+        "website": "https://www.unsw.edu.au/"
     },
     {
         "id": 83,
@@ -1552,7 +1552,7 @@
             "Mining & Mineral Engineering",
             "Transportation Science & Technology"
         ],
-        "website": "http://www.csu.edu.cn/"
+        "website": "https://www.csu.edu.cn/"
     },
     {
         "id": 84,
@@ -1570,7 +1570,7 @@
             "Telecommunication Engineering",
             "Transportation Science & Technology"
         ],
-        "website": "http://www.ntu.edu.sg/"
+        "website": "https://www.ntu.edu.sg/"
     },
     {
         "id": 85,
@@ -1593,7 +1593,7 @@
             "Psychology",
             "Sociology"
         ],
-        "website": "http://www.rug.nl/"
+        "website": "https://www.rug.nl/"
     },
     {
         "id": 86,
@@ -1612,7 +1612,7 @@
             "Public Health",
             "Sociology"
         ],
-        "website": "http://www.uio.no/"
+        "website": "https://www.uio.no/"
     },
     {
         "id": 87,
@@ -1637,7 +1637,7 @@
             "Public Administration",
             "Statistics"
         ],
-        "website": "http://www.kuleuven.be/"
+        "website": "https://www.kuleuven.be/"
     },
     {
         "id": 88,
@@ -1655,7 +1655,7 @@
             "Textile Science & Engineering",
             "Veterinary Sciences"
         ],
-        "website": "http://www.snu.ac.kr/"
+        "website": "https://www.snu.ac.kr/"
     },
     {
         "id": 89,
@@ -1673,7 +1673,7 @@
             "Textile Science & Engineering",
             "Transportation Science & Technology"
         ],
-        "website": "http://www.seu.edu.cn/"
+        "website": "https://www.seu.edu.cn/"
     },
     {
         "id": 90,
@@ -1696,7 +1696,7 @@
             "Public Administration",
             "Sociology"
         ],
-        "website": "http://www.huji.ac.il/"
+        "website": "https://www.huji.ac.il/"
     },
     {
         "id": 91,
@@ -1716,7 +1716,7 @@
             "Pharmacy & Pharmaceutical Sciences",
             "Public Health"
         ],
-        "website": "http://www.unibas.ch/"
+        "website": "https://www.unibas.ch/"
     },
     {
         "id": 92,
@@ -1737,7 +1737,7 @@
             "Statistics",
             "Water Resources"
         ],
-        "website": "http://www.bristol.ac.uk/"
+        "website": "https://www.bristol.ac.uk/"
     },
     {
         "id": 93,
@@ -1755,7 +1755,7 @@
             "Sociology",
             "Veterinary Sciences"
         ],
-        "website": "http://www.osu.edu"
+        "website": "https://www.osu.edu"
     },
     {
         "id": 94,
@@ -1775,7 +1775,7 @@
             "Political Sciences",
             "Public Health"
         ],
-        "website": "http://www.uu.se/"
+        "website": "https://www.uu.se/"
     },
     {
         "id": 95,
@@ -1793,7 +1793,7 @@
             "Nanoscience & Nanotechnology",
             "Public Administration"
         ],
-        "website": "http://www.cityu.edu.hk/"
+        "website": "https://www.cityu.edu.hk/"
     },
     {
         "id": 96,
@@ -1811,7 +1811,7 @@
             "Pharmacy & Pharmaceutical Sciences",
             "Statistics"
         ],
-        "website": "http://mdanderson.org/"
+        "website": "https://mdanderson.org/"
     },
     {
         "id": 97,
@@ -1829,7 +1829,7 @@
             "Mechanical Engineering",
             "Metallurgical Engineering"
         ],
-        "website": "http://www.hit.edu.cn/"
+        "website": "https://www.hit.edu.cn/"
     },
     {
         "id": 98,
@@ -1854,7 +1854,7 @@
             "Transportation Science & Technology",
             "Veterinary Sciences"
         ],
-        "website": "http://www.ugent.be/"
+        "website": "https://www.ugent.be/"
     },
     {
         "id": 99,
@@ -1872,7 +1872,7 @@
             "Metallurgical Engineering",
             "Water Resources"
         ],
-        "website": "http://www.tju.edu.cn/"
+        "website": "https://www.tju.edu.cn/"
     },
     {
         "id": 100,
@@ -1890,7 +1890,7 @@
             "Pharmacy & Pharmaceutical Sciences",
             "Veterinary Sciences"
         ],
-        "website": "http://www.purdue.edu/"
+        "website": "https://www.purdue.edu/"
     },
     {
         "id": 101,
@@ -1926,7 +1926,7 @@
             "Management",
             "Psychology"
         ],
-        "website": "http://www.asu.edu/"
+        "website": "https://www.asu.edu/"
     },
     {
         "id": 103,
@@ -1944,7 +1944,7 @@
             "Metallurgical Engineering",
             "Transportation Science & Technology"
         ],
-        "website": "http://www.buaa.edu.cn/"
+        "website": "https://www.buaa.edu.cn/"
     },
     {
         "id": 104,
@@ -1962,7 +1962,7 @@
             "Robotic Science & Engineering",
             "Telecommunication Engineering"
         ],
-        "website": "http://www.bit.edu.cn/"
+        "website": "https://www.bit.edu.cn/"
     },
     {
         "id": 105,
@@ -1981,7 +1981,7 @@
             "Remote Sensing",
             "Water Resources"
         ],
-        "website": "http://www.bnu.edu.cn/"
+        "website": "https://www.bnu.edu.cn/"
     },
     {
         "id": 106,
@@ -1999,7 +1999,7 @@
             "Public Health",
             "Remote Sensing"
         ],
-        "website": "http://www.bu.edu/"
+        "website": "https://www.bu.edu/"
     },
     {
         "id": 107,
@@ -2021,7 +2021,7 @@
             "Sociology",
             "Statistics"
         ],
-        "website": "http://www.brown.edu/"
+        "website": "https://www.brown.edu/"
     },
     {
         "id": 108,
@@ -2041,7 +2041,7 @@
             "Robotic Science & Engineering",
             "Statistics"
         ],
-        "website": "http://www.cmu.edu/"
+        "website": "https://www.cmu.edu/"
     },
     {
         "id": 109,
@@ -2062,7 +2062,7 @@
             "Public Health",
             "Sociology"
         ],
-        "website": "http://www.emory.edu/"
+        "website": "https://www.emory.edu/"
     },
     {
         "id": 110,
@@ -2081,7 +2081,7 @@
             "Public Administration",
             "Public Health"
         ],
-        "website": "http://www.eur.nl/"
+        "website": "https://www.eur.nl/"
     },
     {
         "id": 111,
@@ -2100,7 +2100,7 @@
             "Psychology",
             "Public Health"
         ],
-        "website": "http://www.mssm.edu/"
+        "website": "https://www.mssm.edu/"
     },
     {
         "id": 112,
@@ -2118,7 +2118,7 @@
             "Nanoscience & Nanotechnology",
             "Remote Sensing"
         ],
-        "website": "http://www.jlu.edu.cn/"
+        "website": "https://www.jlu.edu.cn/"
     },
     {
         "id": 113,
@@ -2137,7 +2137,7 @@
             "Public Administration",
             "Statistics"
         ],
-        "website": "http://www.leiden.edu/"
+        "website": "https://www.leiden.edu/"
     },
     {
         "id": 114,
@@ -2164,7 +2164,7 @@
             "Sociology",
             "Water Resources"
         ],
-        "website": "http://www.lunduniversity.lu.se/"
+        "website": "https://www.lunduniversity.lu.se/"
     },
     {
         "id": 115,
@@ -2203,7 +2203,7 @@
             "Statistics",
             "Transportation Science & Technology"
         ],
-        "website": "http://www.mcmaster.ca/"
+        "website": "https://www.mcmaster.ca/"
     },
     {
         "id": 117,
@@ -2223,7 +2223,7 @@
             "Metallurgical Engineering",
             "Physics"
         ],
-        "website": "http://en.nagoya-u.ac.jp/"
+        "website": "https://en.nagoya-u.ac.jp/"
     },
     {
         "id": 118,
@@ -2280,7 +2280,7 @@
             "Mining & Mineral Engineering",
             "Sociology"
         ],
-        "website": "http://www.psu.edu/"
+        "website": "https://www.psu.edu/"
     },
     {
         "id": 121,
@@ -2337,7 +2337,7 @@
             "Mining & Mineral Engineering",
             "Nanoscience & Nanotechnology"
         ],
-        "website": "http://www.sdu.edu.cn/"
+        "website": "https://www.sdu.edu.cn/"
     },
     {
         "id": 124,
@@ -2355,7 +2355,7 @@
             "Nanoscience & Nanotechnology",
             "Textile Science & Engineering"
         ],
-        "website": "http://www.suda.edu.cn/"
+        "website": "https://www.suda.edu.cn/"
     },
     {
         "id": 125,
@@ -2374,7 +2374,7 @@
             "Nanoscience & Nanotechnology",
             "Textile Science & Engineering"
         ],
-        "website": "http://www.scut.edu.cn/"
+        "website": "https://www.scut.edu.cn/"
     },
     {
         "id": 126,
@@ -2392,7 +2392,7 @@
             "Robotic Science & Engineering",
             "Water Resources"
         ],
-        "website": "http://www.sustech.edu.cn/"
+        "website": "https://www.sustech.edu.cn/"
     },
     {
         "id": 127,
@@ -2411,7 +2411,7 @@
             "Political Sciences",
             "Sociology"
         ],
-        "website": "http://www.su.se/english/"
+        "website": "https://www.su.se/english/"
     },
     {
         "id": 128,
@@ -2430,7 +2430,7 @@
             "Oceanography",
             "Transportation Science & Technology"
         ],
-        "website": "http://www.dtu.dk/"
+        "website": "https://www.dtu.dk/"
     },
     {
         "id": 129,
@@ -2452,7 +2452,7 @@
             "Physics",
             "Water Resources"
         ],
-        "website": "http://www.technion.ac.il/"
+        "website": "https://www.technion.ac.il/"
     },
     {
         "id": 130,
@@ -2488,7 +2488,7 @@
             "Robotic Science & Engineering",
             "Telecommunication Engineering"
         ],
-        "website": "http://www.cuhk.edu.hk/"
+        "website": "https://www.cuhk.edu.hk/"
     },
     {
         "id": 132,
@@ -2506,7 +2506,7 @@
             "Textile Science & Engineering",
             "Transportation Science & Technology"
         ],
-        "website": "http://www.polyu.edu.hk/"
+        "website": "https://www.polyu.edu.hk/"
     },
     {
         "id": 133,
@@ -2525,7 +2525,7 @@
             "Sociology",
             "Statistics"
         ],
-        "website": "http://www.lse.ac.uk"
+        "website": "https://www.lse.ac.uk"
     },
     {
         "id": 134,
@@ -2544,7 +2544,7 @@
             "Sociology",
             "Statistics"
         ],
-        "website": "http://www.warwick.ac.uk"
+        "website": "https://www.warwick.ac.uk"
     },
     {
         "id": 135,
@@ -2562,7 +2562,7 @@
             "Mining & Mineral Engineering",
             "Oceanography"
         ],
-        "website": "http://www.uwa.edu.au/"
+        "website": "https://www.uwa.edu.au/"
     },
     {
         "id": 136,
@@ -2580,7 +2580,7 @@
             "Transportation Science & Technology",
             "Water Resources"
         ],
-        "website": "http://www.tongji.edu.cn/"
+        "website": "https://www.tongji.edu.cn/"
     },
     {
         "id": 137,
@@ -2601,7 +2601,7 @@
             "Public Health",
             "Statistics"
         ],
-        "website": "http://www.ulb.ac.be"
+        "website": "https://www.ulb.ac.be"
     },
     {
         "id": 138,
@@ -2624,7 +2624,7 @@
             "Nursing",
             "Public Health"
         ],
-        "website": "http://www.ualberta.ca/"
+        "website": "https://www.ualberta.ca/"
     },
     {
         "id": 139,
@@ -2642,7 +2642,7 @@
             "Public Health",
             "Sociology"
         ],
-        "website": "http://www.uva.nl/en/home"
+        "website": "https://www.uva.nl/en/home"
     },
     {
         "id": 140,
@@ -2663,7 +2663,7 @@
             "Psychology",
             "Sociology"
         ],
-        "website": "http://www.birmingham.ac.uk/"
+        "website": "https://www.birmingham.ac.uk/"
     },
     {
         "id": 141,
@@ -2681,7 +2681,7 @@
             "Veterinary Sciences",
             "Water Resources"
         ],
-        "website": "http://www.ucdavis.edu/"
+        "website": "https://www.ucdavis.edu/"
     },
     {
         "id": 142,
@@ -2701,7 +2701,7 @@
             "Medical Technology",
             "Robotic Science & Engineering"
         ],
-        "website": "http://www.uni-freiburg.de/"
+        "website": "https://www.uni-freiburg.de/"
     },
     {
         "id": 143,
@@ -2742,7 +2742,7 @@
             "Public Administration",
             "Sociology"
         ],
-        "website": "http://www.nottingham.ac.uk/"
+        "website": "https://www.nottingham.ac.uk/"
     },
     {
         "id": 145,
@@ -2760,7 +2760,7 @@
             "Nursing",
             "Psychology"
         ],
-        "website": "http://www.pitt.edu/"
+        "website": "https://www.pitt.edu/"
     },
     {
         "id": 146,
@@ -2784,7 +2784,7 @@
             "Public Health",
             "Veterinary Sciences"
         ],
-        "website": "http://www.usp.br/"
+        "website": "https://www.usp.br/"
     },
     {
         "id": 147,
@@ -2804,7 +2804,7 @@
             "Nanoscience & Nanotechnology",
             "Physics"
         ],
-        "website": "http://www.unistra.fr/"
+        "website": "https://www.unistra.fr/"
     },
     {
         "id": 148,
@@ -2823,7 +2823,7 @@
             "Political Sciences",
             "Psychology"
         ],
-        "website": "http://www.univie.ac.at/"
+        "website": "https://www.univie.ac.at/"
     },
     {
         "id": 149,
@@ -2841,7 +2841,7 @@
             "Veterinary Sciences",
             "Water Resources"
         ],
-        "website": "http://www.wur.nl/"
+        "website": "https://www.wur.nl/"
     },
     {
         "id": 150,
@@ -2863,7 +2863,7 @@
             "Oceanography",
             "Remote Sensing"
         ],
-        "website": "http://www.xmu.edu.cn/"
+        "website": "https://www.xmu.edu.cn/"
     },
     {
         "id": 151,
@@ -2885,7 +2885,7 @@
             "Psychology",
             "Public Health"
         ],
-        "website": "http://www.univ-amu.fr/"
+        "website": "https://www.univ-amu.fr/"
     },
     {
         "id": 152,
@@ -2903,7 +2903,7 @@
             "Public Health",
             "Sociology"
         ],
-        "website": "http://www.case.edu/"
+        "website": "https://www.case.edu/"
     },
     {
         "id": 153,
@@ -2921,7 +2921,7 @@
             "Veterinary Sciences",
             "Water Resources"
         ],
-        "website": "http://www.cau.edu.cn/"
+        "website": "https://www.cau.edu.cn/"
     },
     {
         "id": 154,
@@ -2939,7 +2939,7 @@
             "Metallurgical Engineering",
             "Mining & Mineral Engineering"
         ],
-        "website": "http://www.cqu.edu.cn/"
+        "website": "https://www.cqu.edu.cn/"
     },
     {
         "id": 155,
@@ -2957,7 +2957,7 @@
             "Mining & Mineral Engineering",
             "Transportation Science & Technology"
         ],
-        "website": "http://www.dlut.edu.cn/"
+        "website": "https://www.dlut.edu.cn/"
     },
     {
         "id": 156,
@@ -2975,7 +2975,7 @@
             "Transportation Science & Technology",
             "Water Resources"
         ],
-        "website": "http://home.tudelft.nl/"
+        "website": "https://home.tudelft.nl/"
     },
     {
         "id": 157,
@@ -2995,7 +2995,7 @@
             "Transportation Science & Technology",
             "Water Resources"
         ],
-        "website": "http://tu-dresden.de"
+        "website": "https://tu-dresden.de"
     },
     {
         "id": 158,
@@ -3013,7 +3013,7 @@
             "Mechanical Engineering",
             "Robotic Science & Engineering"
         ],
-        "website": "http://www.gatech.edu/"
+        "website": "https://www.gatech.edu/"
     },
     {
         "id": 159,
@@ -3033,7 +3033,7 @@
             "Political Sciences",
             "Sociology"
         ],
-        "website": "http://www.uni-frankfurt.de/"
+        "website": "https://www.uni-frankfurt.de/"
     },
     {
         "id": 160,
@@ -3051,7 +3051,7 @@
             "Nanoscience & Nanotechnology",
             "Remote Sensing"
         ],
-        "website": "http://www.hnu.edu.cn/"
+        "website": "https://www.hnu.edu.cn/"
     },
     {
         "id": 161,
@@ -3089,7 +3089,7 @@
             "Physics",
             "Robotic Science & Engineering"
         ],
-        "website": "http://www.titech.ac.jp/"
+        "website": "https://www.titech.ac.jp/"
     },
     {
         "id": 163,
@@ -3116,7 +3116,7 @@
             "Veterinary Sciences",
             "Water Resources"
         ],
-        "website": "http://www.ksu.edu.sa/"
+        "website": "https://www.ksu.edu.sa/"
     },
     {
         "id": 164,
@@ -3134,7 +3134,7 @@
             "Law",
             "Management"
         ],
-        "website": "http://www.msu.edu/"
+        "website": "https://www.msu.edu/"
     },
     {
         "id": 165,
@@ -3152,7 +3152,7 @@
             "Mathematics",
             "Physics"
         ],
-        "website": "http://www.msu.ru/"
+        "website": "https://www.msu.ru/"
     },
     {
         "id": 166,
@@ -3170,7 +3170,7 @@
             "Nanoscience & Nanotechnology",
             "Remote Sensing"
         ],
-        "website": "http://www.nwpu.edu.cn/"
+        "website": "https://www.nwpu.edu.cn/"
     },
     {
         "id": 167,
@@ -3193,7 +3193,7 @@
             "Oceanography",
             "Public Health"
         ],
-        "website": "http://www.ntnu.edu/"
+        "website": "https://www.ntnu.edu/"
     },
     {
         "id": 168,
@@ -3213,7 +3213,7 @@
             "Pharmacy & Pharmaceutical Sciences",
             "Public Health"
         ],
-        "website": "http://www.cams.ac.cn/"
+        "website": "https://www.cams.ac.cn/"
     },
     {
         "id": 169,
@@ -3235,7 +3235,7 @@
             "Public Administration",
             "Sociology"
         ],
-        "website": "http://www.ru.nl/"
+        "website": "https://www.ru.nl/"
     },
     {
         "id": 170,
@@ -3253,7 +3253,7 @@
             "Statistics",
             "Telecommunication Engineering"
         ],
-        "website": "http://www.uniroma1.it/"
+        "website": "https://www.uniroma1.it/"
     },
     {
         "id": 171,
@@ -3271,7 +3271,7 @@
             "Telecommunication Engineering",
             "Transportation Science & Technology"
         ],
-        "website": "http://www.szu.edu.cn/"
+        "website": "https://www.szu.edu.cn/"
     },
     {
         "id": 172,
@@ -3289,7 +3289,7 @@
             "Physics",
             "Telecommunication Engineering"
         ],
-        "website": "http://www.stonybrook.edu/"
+        "website": "https://www.stonybrook.edu/"
     },
     {
         "id": 173,
@@ -3315,7 +3315,7 @@
             "Sociology",
             "Statistics"
         ],
-        "website": "http://www.tau.ac.il/"
+        "website": "https://www.tau.ac.il/"
     },
     {
         "id": 174,
@@ -3333,7 +3333,7 @@
             "Veterinary Sciences",
             "Water Resources"
         ],
-        "website": "http://tamu.edu/"
+        "website": "https://tamu.edu/"
     },
     {
         "id": 175,
@@ -3359,7 +3359,7 @@
             "Sociology",
             "Telecommunication Engineering"
         ],
-        "website": "http://www.sheffield.ac.uk/"
+        "website": "https://www.sheffield.ac.uk/"
     },
     {
         "id": 176,
@@ -3400,7 +3400,7 @@
             "Psychology",
             "Water Resources"
         ],
-        "website": "http://www.arizona.edu/"
+        "website": "https://www.arizona.edu/"
     },
     {
         "id": 178,
@@ -3423,7 +3423,7 @@
             "Public Administration",
             "Public Health"
         ],
-        "website": "http://www.ub.edu/"
+        "website": "https://www.ub.edu/"
     },
     {
         "id": 179,
@@ -3442,7 +3442,7 @@
             "Public Administration",
             "Veterinary Sciences"
         ],
-        "website": "http://www.unibe.ch/eng/"
+        "website": "https://www.unibe.ch/eng/"
     },
     {
         "id": 180,
@@ -3462,7 +3462,7 @@
             "Physics",
             "Statistics"
         ],
-        "website": "http://www.ucsc.edu/"
+        "website": "https://www.ucsc.edu/"
     },
     {
         "id": 181,
@@ -3480,7 +3480,7 @@
             "Psychology",
             "Sociology"
         ],
-        "website": "http://www.uni-koeln.de/"
+        "website": "https://www.uni-koeln.de/"
     },
     {
         "id": 182,
@@ -3498,7 +3498,7 @@
             "Telecommunication Engineering",
             "Transportation Science & Technology"
         ],
-        "website": "http://www.uestc.edu.cn/"
+        "website": "https://www.uestc.edu.cn/"
     },
     {
         "id": 183,
@@ -3516,7 +3516,7 @@
             "Public Administration",
             "Water Resources"
         ],
-        "website": "http://www.ex.ac.uk/"
+        "website": "https://www.ex.ac.uk/"
     },
     {
         "id": 184,
@@ -3534,7 +3534,7 @@
             "Management",
             "Pharmacy & Pharmaceutical Sciences"
         ],
-        "website": "http://www.ufl.edu/"
+        "website": "https://www.ufl.edu/"
     },
     {
         "id": 185,
@@ -3552,7 +3552,7 @@
             "Robotic Science & Engineering",
             "Sociology"
         ],
-        "website": "http://www.gla.ac.uk/"
+        "website": "https://www.gla.ac.uk/"
     },
     {
         "id": 186,
@@ -3571,7 +3571,7 @@
             "Human Biological Sciences",
             "Statistics"
         ],
-        "website": "http://www.uni-goettingen.de/"
+        "website": "https://www.uni-goettingen.de/"
     },
     {
         "id": 187,
@@ -3591,7 +3591,7 @@
             "Political Sciences",
             "Public Administration"
         ],
-        "website": "http://www.gu.se/"
+        "website": "https://www.gu.se/"
     },
     {
         "id": 188,
@@ -3613,7 +3613,7 @@
             "Public Health",
             "Sociology"
         ],
-        "website": "http://www.unil.ch/"
+        "website": "https://www.unil.ch/"
     },
     {
         "id": 189,
@@ -3636,7 +3636,7 @@
             "Transportation Science & Technology",
             "Water Resources"
         ],
-        "website": "http://www.leeds.ac.uk/"
+        "website": "https://www.leeds.ac.uk/"
     },
     {
         "id": 190,
@@ -3654,7 +3654,7 @@
             "Transportation Science & Technology",
             "Veterinary Sciences"
         ],
-        "website": "http://www.liv.ac.uk/"
+        "website": "https://www.liv.ac.uk/"
     },
     {
         "id": 191,
@@ -3676,7 +3676,7 @@
             "Statistics",
             "Water Resources"
         ],
-        "website": "http://www.umontpellier.fr/"
+        "website": "https://www.umontpellier.fr/"
     },
     {
         "id": 192,
@@ -3694,7 +3694,7 @@
             "Transportation Science & Technology",
             "Veterinary Sciences"
         ],
-        "website": "http://www.umontreal.ca/"
+        "website": "https://www.umontreal.ca/"
     },
     {
         "id": 193,
@@ -3712,7 +3712,7 @@
             "Pharmacy & Pharmaceutical Sciences",
             "Psychology"
         ],
-        "website": "http://www.uni-muenster.de/en/"
+        "website": "https://www.uni-muenster.de/en/"
     },
     {
         "id": 194,
@@ -3732,7 +3732,7 @@
             "Veterinary Sciences",
             "Water Resources"
         ],
-        "website": "http://www.unipd.it/"
+        "website": "https://www.unipd.it/"
     },
     {
         "id": 195,
@@ -3756,7 +3756,7 @@
             "Pharmacy & Pharmaceutical Sciences",
             "Psychology"
         ],
-        "website": "http://www.uni-tuebingen.de/"
+        "website": "https://www.uni-tuebingen.de/"
     },
     {
         "id": 196,
@@ -3774,7 +3774,7 @@
             "Public Health",
             "Sociology"
         ],
-        "website": "http://www.utah.edu/"
+        "website": "https://www.utah.edu/"
     },
     {
         "id": 197,
@@ -3792,7 +3792,7 @@
             "Telecommunication Engineering",
             "Water Resources"
         ],
-        "website": "http://www.uwaterloo.ca/"
+        "website": "https://www.uwaterloo.ca/"
     },
     {
         "id": 198,
@@ -3811,7 +3811,7 @@
             "Psychology",
             "Public Administration"
         ],
-        "website": "http://www.vu.nl/en"
+        "website": "https://www.vu.nl/en"
     },
     {
         "id": 199,
@@ -3830,7 +3830,7 @@
             "Nursing",
             "Telecommunication Engineering"
         ],
-        "website": "http://www.yonsei.ac.kr/en_sc"
+        "website": "https://www.yonsei.ac.kr/en_sc"
     },
     {
         "id": 200,
@@ -3848,7 +3848,7 @@
             "Nanoscience & Nanotechnology",
             "Textile Science & Engineering"
         ],
-        "website": "http://www.zzu.edu.cn/"
+        "website": "https://www.zzu.edu.cn/"
     },
     {
         "id": 201,
@@ -3870,7 +3870,7 @@
             "Sociology",
             "Veterinary Sciences"
         ],
-        "website": "http://http//www.uab.cat/en"
+        "website": "https://www.uab.cat/en"
     },
     {
         "id": 202,
@@ -3889,7 +3889,7 @@
             "Psychology",
             "Public Health"
         ],
-        "website": "http://www.bcm.edu/"
+        "website": "https://www.bcm.edu/"
     },
     {
         "id": 203,
@@ -3907,7 +3907,7 @@
             "Nanoscience & Nanotechnology",
             "Textile Science & Engineering"
         ],
-        "website": "http://www.buct.edu.cn/"
+        "website": "https://www.buct.edu.cn/"
     },
     {
         "id": 204,
@@ -3926,7 +3926,7 @@
             "Mining & Mineral Engineering",
             "Transportation Science & Technology"
         ],
-        "website": "http://www.bjut.edu.cn/"
+        "website": "https://www.bjut.edu.cn/"
     },
     {
         "id": 205,
@@ -3944,7 +3944,7 @@
             "Pharmacy & Pharmaceutical Sciences",
             "Public Health"
         ],
-        "website": "http://www.ccmu.edu.cn/"
+        "website": "https://www.ccmu.edu.cn/"
     },
     {
         "id": 206,
@@ -3965,7 +3965,7 @@
             "Public Administration",
             "Sociology"
         ],
-        "website": "http://www.cardiff.ac.uk/"
+        "website": "https://www.cardiff.ac.uk/"
     },
     {
         "id": 207,
@@ -4020,7 +4020,7 @@
             "Mechanical Engineering",
             "Medical Technology"
         ],
-        "website": "http://www.univ-lyon1.fr/"
+        "website": "https://www.univ-lyon1.fr/"
     },
     {
         "id": 210,
@@ -4040,7 +4040,7 @@
             "Veterinary Sciences",
             "Water Resources"
         ],
-        "website": "http://www.colostate.edu/"
+        "website": "https://www.colostate.edu/"
     },
     {
         "id": 211,
@@ -4060,7 +4060,7 @@
             "Pharmacy & Pharmaceutical Sciences",
             "Veterinary Sciences"
         ],
-        "website": "http://www.ucm.es/"
+        "website": "https://www.ucm.es/"
     },
     {
         "id": 212,
@@ -4079,7 +4079,7 @@
             "Mining & Mineral Engineering",
             "Public Health"
         ],
-        "website": "http://www.curtin.edu.au/"
+        "website": "https://www.curtin.edu.au/"
     },
     {
         "id": 213,
@@ -4099,7 +4099,7 @@
             "Political Sciences",
             "Psychology"
         ],
-        "website": "http://www.dartmouth.edu/"
+        "website": "https://www.dartmouth.edu/"
     },
     {
         "id": 214,
@@ -4123,7 +4123,7 @@
             "Sociology",
             "Telecommunication Engineering"
         ],
-        "website": "http://www.deakin.edu.au/"
+        "website": "https://www.deakin.edu.au/"
     },
     {
         "id": 215,
@@ -4145,7 +4145,7 @@
             "Sociology",
             "Telecommunication Engineering"
         ],
-        "website": "http://www.durham.ac.uk/"
+        "website": "https://www.durham.ac.uk/"
     },
     {
         "id": 216,
@@ -4165,7 +4165,7 @@
             "Statistics",
             "Water Resources"
         ],
-        "website": "http://www.ecnu.edu.cn/"
+        "website": "https://www.ecnu.edu.cn/"
     },
     {
         "id": 217,
@@ -4186,7 +4186,7 @@
             "Metallurgical Engineering",
             "Nanoscience & Nanotechnology"
         ],
-        "website": "http://www.ecust.edu.cn/"
+        "website": "https://www.ecust.edu.cn/"
     },
     {
         "id": 218,
@@ -4204,7 +4204,7 @@
             "Remote Sensing",
             "Textile Science & Engineering"
         ],
-        "website": "http://www.fzu.edu.cn/"
+        "website": "https://www.fzu.edu.cn/"
     },
     {
         "id": 219,
@@ -4223,7 +4223,7 @@
             "Public Administration",
             "Statistics"
         ],
-        "website": "http://www.gmu.edu/"
+        "website": "https://www.gmu.edu/"
     },
     {
         "id": 220,
@@ -4243,7 +4243,7 @@
             "Psychology",
             "Public Health"
         ],
-        "website": "http://www.uni-duesseldorf.de/"
+        "website": "https://www.uni-duesseldorf.de/"
     },
     {
         "id": 221,
@@ -4286,7 +4286,7 @@
             "Veterinary Sciences",
             "Water Resources"
         ],
-        "website": "http://www.hzau.edu.cn/"
+        "website": "https://www.hzau.edu.cn/"
     },
     {
         "id": 223,
@@ -4328,7 +4328,7 @@
             "Metallurgical Engineering",
             "Textile Science & Engineering"
         ],
-        "website": "http://www.ujs.edu.cn/"
+        "website": "https://www.ujs.edu.cn/"
     },
     {
         "id": 225,
@@ -4347,7 +4347,7 @@
             "Telecommunication Engineering",
             "Transportation Science & Technology"
         ],
-        "website": "http://www.jnu.edu.cn/"
+        "website": "https://www.jnu.edu.cn/"
     },
     {
         "id": 226,
@@ -4365,7 +4365,7 @@
             "Pharmacy & Pharmaceutical Sciences",
             "Physics"
         ],
-        "website": "http://www.uni-mainz.de"
+        "website": "https://www.uni-mainz.de"
     },
     {
         "id": 227,
@@ -4383,7 +4383,7 @@
             "Physics",
             "Robotic Science & Engineering"
         ],
-        "website": "http://www.kit.edu/"
+        "website": "https://www.kit.edu/"
     },
     {
         "id": 228,
@@ -4401,7 +4401,7 @@
             "Human Biological Sciences",
             "Oceanography"
         ],
-        "website": "http://www.uni-kiel.de"
+        "website": "https://www.uni-kiel.de"
     },
     {
         "id": 229,
@@ -4419,7 +4419,7 @@
             "Statistics",
             "Water Resources"
         ],
-        "website": "http://www.kaust.edu.sa/"
+        "website": "https://www.kaust.edu.sa/"
     },
     {
         "id": 230,
@@ -4438,7 +4438,7 @@
             "Nanoscience & Nanotechnology",
             "Robotic Science & Engineering"
         ],
-        "website": "http://www.kaist.edu/english/"
+        "website": "https://www.kaist.edu/english/"
     },
     {
         "id": 231,
@@ -4458,7 +4458,7 @@
             "Materials Science & Engineering",
             "Nanoscience & Nanotechnology"
         ],
-        "website": "http://www.korea.edu/"
+        "website": "https://www.korea.edu/"
     },
     {
         "id": 232,
@@ -4476,7 +4476,7 @@
             "Robotic Science & Engineering",
             "Telecommunication Engineering"
         ],
-        "website": "http://www.kth.se/"
+        "website": "https://www.kth.se/"
     },
     {
         "id": 233,
@@ -4496,7 +4496,7 @@
             "Veterinary Sciences",
             "Water Resources"
         ],
-        "website": "http://www.lzu.edu.cn/"
+        "website": "https://www.lzu.edu.cn/"
     },
     {
         "id": 234,
@@ -4514,7 +4514,7 @@
             "Sociology",
             "Statistics"
         ],
-        "website": "http://www.lshtm.ac.uk/"
+        "website": "https://www.lshtm.ac.uk/"
     },
     {
         "id": 235,
@@ -4552,7 +4552,7 @@
             "Remote Sensing",
             "Veterinary Sciences"
         ],
-        "website": "http://www.njau.edu.cn/"
+        "website": "https://www.njau.edu.cn/"
     },
     {
         "id": 237,
@@ -4572,7 +4572,7 @@
             "Pharmacy & Pharmaceutical Sciences",
             "Public Health"
         ],
-        "website": "http://www.njmu.edu.cn/"
+        "website": "https://www.njmu.edu.cn/"
     },
     {
         "id": 238,
@@ -4591,7 +4591,7 @@
             "Textile Science & Engineering",
             "Water Resources"
         ],
-        "website": "http://www.njtech.edu.cn/"
+        "website": "https://www.njtech.edu.cn/"
     },
     {
         "id": 239,
@@ -4610,7 +4610,7 @@
             "Telecommunication Engineering",
             "Transportation Science & Technology"
         ],
-        "website": "http://www.nuaa.edu.cn/"
+        "website": "https://www.nuaa.edu.cn/"
     },
     {
         "id": 240,
@@ -4631,7 +4631,7 @@
             "Telecommunication Engineering",
             "Transportation Science & Technology"
         ],
-        "website": "http://www.njust.edu.cn"
+        "website": "https://www.njust.edu.cn"
     },
     {
         "id": 241,
@@ -4652,7 +4652,7 @@
             "Public Health",
             "Veterinary Sciences"
         ],
-        "website": "http://www.unam.mx/"
+        "website": "https://www.unam.mx/"
     },
     {
         "id": 242,
@@ -4675,7 +4675,7 @@
             "Public Health",
             "Water Resources"
         ],
-        "website": "http://www.ntu.edu.tw/"
+        "website": "https://www.ntu.edu.tw/"
     },
     {
         "id": 243,
@@ -4693,7 +4693,7 @@
             "Political Sciences",
             "Water Resources"
         ],
-        "website": "http://www.ncl.ac.uk/"
+        "website": "https://www.ncl.ac.uk/"
     },
     {
         "id": 244,
@@ -4711,7 +4711,7 @@
             "Textile Science & Engineering",
             "Veterinary Sciences"
         ],
-        "website": "http://www.ncsu.edu/"
+        "website": "https://www.ncsu.edu/"
     },
     {
         "id": 245,
@@ -4731,7 +4731,7 @@
             "Psychology",
             "Sociology"
         ],
-        "website": "http://www.northeastern.edu/"
+        "website": "https://www.northeastern.edu/"
     },
     {
         "id": 246,
@@ -4753,7 +4753,7 @@
             "Mining & Mineral Engineering",
             "Transportation Science & Technology"
         ],
-        "website": "http://www.neu.edu.cn/"
+        "website": "https://www.neu.edu.cn/"
     },
     {
         "id": 247,
@@ -4771,7 +4771,7 @@
             "Remote Sensing",
             "Water Resources"
         ],
-        "website": "http://www.ouc.edu.cn/"
+        "website": "https://www.ouc.edu.cn/"
     },
     {
         "id": 248,
@@ -4789,7 +4789,7 @@
             "Pharmacy & Pharmaceutical Sciences",
             "Public Health"
         ],
-        "website": "http://www.ohsu.edu/"
+        "website": "https://www.ohsu.edu/"
     },
     {
         "id": 249,
@@ -4809,7 +4809,7 @@
             "Public Health",
             "Water Resources"
         ],
-        "website": "http://www.oregonstate.edu/"
+        "website": "https://www.oregonstate.edu/"
     },
     {
         "id": 250,
@@ -4829,7 +4829,7 @@
             "Robotic Science & Engineering",
             "Statistics"
         ],
-        "website": "http://www.polimi.it/"
+        "website": "https://www.polimi.it/"
     },
     {
         "id": 251,
@@ -4848,7 +4848,7 @@
             "Telecommunication Engineering",
             "Transportation Science & Technology"
         ],
-        "website": "http://www.qmul.ac.uk/"
+        "website": "https://www.qmul.ac.uk/"
     },
     {
         "id": 252,
@@ -4887,7 +4887,7 @@
             "Telecommunication Engineering",
             "Transportation Science & Technology"
         ],
-        "website": "http://www.qub.ac.uk/"
+        "website": "https://www.qub.ac.uk/"
     },
     {
         "id": 254,
@@ -4907,7 +4907,7 @@
             "Metallurgical Engineering",
             "Mining & Mineral Engineering"
         ],
-        "website": "http://www.rwth-aachen.de/"
+        "website": "https://www.rwth-aachen.de/"
     },
     {
         "id": 255,
@@ -4933,7 +4933,7 @@
             "Physics",
             "Telecommunication Engineering"
         ],
-        "website": "http://www.shanghaitech.edu.cn/"
+        "website": "https://www.shanghaitech.edu.cn/"
     },
     {
         "id": 256,
@@ -4953,7 +4953,7 @@
             "Nursing",
             "Pharmacy & Pharmaceutical Sciences"
         ],
-        "website": "http://www.fimmu.com/"
+        "website": "https://www.fimmu.com/"
     },
     {
         "id": 257,
@@ -4993,7 +4993,7 @@
             "Nursing",
             "Transportation Science & Technology"
         ],
-        "website": "http://www.swinburne.edu.au/"
+        "website": "https://www.swinburne.edu.au/"
     },
     {
         "id": 259,
@@ -5012,7 +5012,7 @@
             "Remote Sensing",
             "Robotic Science & Engineering"
         ],
-        "website": "http://www.tu-berlin.de/"
+        "website": "https://www.tu-berlin.de/"
     },
     {
         "id": 260,
@@ -5030,7 +5030,7 @@
             "Telecommunication Engineering",
             "Transportation Science & Technology"
         ],
-        "website": "http://www.ust.hk/"
+        "website": "https://www.ust.hk/"
     },
     {
         "id": 261,
@@ -5050,7 +5050,7 @@
             "Public Health",
             "Robotic Science & Engineering"
         ],
-        "website": "http://www.auckland.ac.nz/"
+        "website": "https://www.auckland.ac.nz/"
     },
     {
         "id": 262,
@@ -5072,7 +5072,7 @@
             "Veterinary Sciences",
             "Water Resources"
         ],
-        "website": "http://www.ucalgary.ca/"
+        "website": "https://www.ucalgary.ca/"
     },
     {
         "id": 263,
@@ -5090,7 +5090,7 @@
             "Pharmacy & Pharmaceutical Sciences",
             "Public Health"
         ],
-        "website": "http://www.uth.edu/"
+        "website": "https://www.uth.edu/"
     },
     {
         "id": 264,
@@ -5130,7 +5130,7 @@
             "Sociology",
             "Telecommunication Engineering"
         ],
-        "website": "http://www.tcd.ie/"
+        "website": "https://www.tcd.ie/"
     },
     {
         "id": 266,
@@ -5148,7 +5148,7 @@
             "Psychology",
             "Public Health"
         ],
-        "website": "http://www.tufts.edu/"
+        "website": "https://www.tufts.edu/"
     },
     {
         "id": 267,
@@ -5167,7 +5167,7 @@
             "Public Administration",
             "Public Health"
         ],
-        "website": "http://www.uantwerp.be/"
+        "website": "https://www.uantwerp.be/"
     },
     {
         "id": 268,
@@ -5185,7 +5185,7 @@
             "Veterinary Sciences",
             "Water Resources"
         ],
-        "website": "http://www.unibo.it/"
+        "website": "https://www.unibo.it/"
     },
     {
         "id": 269,
@@ -5205,7 +5205,7 @@
             "Public Health",
             "Veterinary Sciences"
         ],
-        "website": "http://www.uba.ar/"
+        "website": "https://www.uba.ar/"
     },
     {
         "id": 270,
@@ -5223,7 +5223,7 @@
             "Sociology",
             "Water Resources"
         ],
-        "website": "http://www.ucr.edu/"
+        "website": "https://www.ucr.edu/"
     },
     {
         "id": 271,
@@ -5242,7 +5242,7 @@
             "Oceanography",
             "Public Health"
         ],
-        "website": "http://www.uct.ac.za/"
+        "website": "https://www.uct.ac.za/"
     },
     {
         "id": 272,
@@ -5285,7 +5285,7 @@
             "Sociology",
             "Statistics"
         ],
-        "website": "http://uconn.edu/"
+        "website": "https://uconn.edu/"
     },
     {
         "id": 274,
@@ -5305,7 +5305,7 @@
             "Remote Sensing",
             "Sociology"
         ],
-        "website": "http://www.udel.edu/"
+        "website": "https://www.udel.edu/"
     },
     {
         "id": 275,
@@ -5327,7 +5327,7 @@
             "Physics",
             "Telecommunication Engineering"
         ],
-        "website": "http://www.fau.de/"
+        "website": "https://www.fau.de/"
     },
     {
         "id": 276,
@@ -5346,7 +5346,7 @@
             "Psychology",
             "Public Administration"
         ],
-        "website": "http://www.uni-hamburg.de/"
+        "website": "https://www.uni-hamburg.de/"
     },
     {
         "id": 277,
@@ -5385,7 +5385,7 @@
             "Remote Sensing",
             "Veterinary Sciences"
         ],
-        "website": "http://www.uni-leipzig.de/"
+        "website": "https://www.uni-leipzig.de/"
     },
     {
         "id": 279,
@@ -5402,7 +5402,7 @@
             "Psychology",
             "Public Health"
         ],
-        "website": "http://www.umassmed.edu/"
+        "website": "https://www.umassmed.edu/"
     },
     {
         "id": 280,
@@ -5424,7 +5424,7 @@
             "Public Health",
             "Sociology"
         ],
-        "website": "http://www.umass.edu/"
+        "website": "https://www.umass.edu/"
     },
     {
         "id": 281,
@@ -5442,7 +5442,7 @@
             "Sociology",
             "Veterinary Sciences"
         ],
-        "website": "http://www.unimi.it/ENG/"
+        "website": "https://www.unimi.it/ENG/"
     },
     {
         "id": 282,
@@ -5461,7 +5461,7 @@
             "Statistics",
             "Veterinary Sciences"
         ],
-        "website": "http://www.missouri.edu/"
+        "website": "https://www.missouri.edu/"
     },
     {
         "id": 283,
@@ -5479,7 +5479,7 @@
             "Physics",
             "Veterinary Sciences"
         ],
-        "website": "http://www.unina.it/"
+        "website": "https://www.unina.it/"
     },
     {
         "id": 284,
@@ -5497,7 +5497,7 @@
             "Political Sciences",
             "Public Health"
         ],
-        "website": "http://www.uottawa.ca/"
+        "website": "https://www.uottawa.ca/"
     },
     {
         "id": 285,
@@ -5516,7 +5516,7 @@
             "Telecommunication Engineering",
             "Veterinary Sciences"
         ],
-        "website": "http://www.unipi.it/"
+        "website": "https://www.unipi.it/"
     },
     {
         "id": 286,
@@ -5535,7 +5535,7 @@
             "Political Sciences",
             "Public Health"
         ],
-        "website": "http://www.rochester.edu/"
+        "website": "https://www.rochester.edu/"
     },
     {
         "id": 287,
@@ -5553,7 +5553,7 @@
             "Mining & Mineral Engineering",
             "Nanoscience & Nanotechnology"
         ],
-        "website": "http://www.ustb.edu.cn/"
+        "website": "https://www.ustb.edu.cn/"
     },
     {
         "id": 288,
@@ -5571,7 +5571,7 @@
             "Public Health",
             "Telecommunication Engineering"
         ],
-        "website": "http://www.southampton.ac.uk/"
+        "website": "https://www.southampton.ac.uk/"
     },
     {
         "id": 289,
@@ -5589,7 +5589,7 @@
             "Psychology",
             "Sociology"
         ],
-        "website": "http://www.sussex.ac.uk/"
+        "website": "https://www.sussex.ac.uk/"
     },
     {
         "id": 290,
@@ -5609,7 +5609,7 @@
             "Telecommunication Engineering",
             "Water Resources"
         ],
-        "website": "http://www.uts.edu.au/"
+        "website": "https://www.uts.edu.au/"
     },
     {
         "id": 291,
@@ -5627,7 +5627,7 @@
             "Physics",
             "Veterinary Sciences"
         ],
-        "website": "http://www.unito.it/"
+        "website": "https://www.unito.it/"
     },
     {
         "id": 292,
@@ -5648,7 +5648,7 @@
             "Nursing",
             "Psychology"
         ],
-        "website": "http://www.virginia.edu/"
+        "website": "https://www.virginia.edu/"
     },
     {
         "id": 293,
@@ -5667,7 +5667,7 @@
             "Pharmacy & Pharmaceutical Sciences",
             "Physics"
         ],
-        "website": "http://www.uni-wuerzburg.de/"
+        "website": "https://www.uni-wuerzburg.de/"
     },
     {
         "id": 294,
@@ -5686,7 +5686,7 @@
             "Statistics",
             "Telecommunication Engineering"
         ],
-        "website": "http://www.vt.edu/"
+        "website": "https://www.vt.edu/"
     },
     {
         "id": 295,
@@ -5709,7 +5709,7 @@
             "Political Sciences",
             "Sociology"
         ],
-        "website": "http://www.vub.be/en"
+        "website": "https://www.vub.be/en"
     },
     {
         "id": 296,
@@ -5727,7 +5727,7 @@
             "Public Health",
             "Sociology"
         ],
-        "website": "http://www.uwo.ca/"
+        "website": "https://www.uwo.ca/"
     },
     {
         "id": 297,
@@ -5746,7 +5746,7 @@
             "Materials Science & Engineering",
             "Nanoscience & Nanotechnology"
         ],
-        "website": "http://www.westlake.edu.cn/"
+        "website": "https://www.westlake.edu.cn/"
     },
     {
         "id": 298,
@@ -5764,7 +5764,7 @@
             "Nanoscience & Nanotechnology",
             "Transportation Science & Technology"
         ],
-        "website": "http://www.whut.edu.cn/"
+        "website": "https://www.whut.edu.cn/"
     },
     {
         "id": 299,
@@ -5782,7 +5782,7 @@
             "Veterinary Sciences",
             "Water Resources"
         ],
-        "website": "http://www.yzu.edu.cn/"
+        "website": "https://www.yzu.edu.cn/"
     },
     {
         "id": 300,
@@ -5802,7 +5802,7 @@
             "Telecommunication Engineering",
             "Transportation Science & Technology"
         ],
-        "website": "http://www.zjut.edu.cn/"
+        "website": "https://www.zjut.edu.cn/"
     },
     {
         "id": 301,
@@ -5821,7 +5821,7 @@
             "Sociology",
             "Telecommunication Engineering"
         ],
-        "website": "http://www.en.aau.dk/"
+        "website": "https://www.en.aau.dk/"
     },
     {
         "id": 302,
@@ -5839,7 +5839,7 @@
             "Pharmacy & Pharmaceutical Sciences",
             "Public Health"
         ],
-        "website": "http://www.ahmu.edu.cn/"
+        "website": "https://www.ahmu.edu.cn/"
     },
     {
         "id": 303,
@@ -5858,7 +5858,7 @@
             "Remote Sensing",
             "Transportation Science & Technology"
         ],
-        "website": "http://www.ahu.edu.cn/"
+        "website": "https://www.ahu.edu.cn/"
     },
     {
         "id": 304,
@@ -5880,7 +5880,7 @@
             "Psychology",
             "Public Health"
         ],
-        "website": "http://www.uam.es/"
+        "website": "https://www.uam.es/"
     },
     {
         "id": 305,
@@ -5966,7 +5966,7 @@
             "Public Health",
             "Water Resources"
         ],
-        "website": "http://www.dal.ca/"
+        "website": "https://www.dal.ca/"
     },
     {
         "id": 309,
@@ -5983,7 +5983,7 @@
             "Mathematics",
             "Physics"
         ],
-        "website": "http://www.ens-lyon.eu/"
+        "website": "https://www.ens-lyon.eu/"
     },
     {
         "id": 310,
@@ -6003,7 +6003,7 @@
             "Psychology",
             "Transportation Science & Technology"
         ],
-        "website": "http://www.tue.nl/en"
+        "website": "https://www.tue.nl/en"
     },
     {
         "id": 311,
@@ -6021,7 +6021,7 @@
             "Public Administration",
             "Sociology"
         ],
-        "website": "http://www.fsu.edu/"
+        "website": "https://www.fsu.edu/"
     },
     {
         "id": 312,
@@ -6039,7 +6039,7 @@
             "Nursing",
             "Pharmacy & Pharmaceutical Sciences"
         ],
-        "website": "http://www.fjmu.edu.cn/"
+        "website": "https://www.fjmu.edu.cn/"
     },
     {
         "id": 313,
@@ -6058,7 +6058,7 @@
             "Public Health",
             "Statistics"
         ],
-        "website": "http://www.gwu.edu/"
+        "website": "https://www.gwu.edu/"
     },
     {
         "id": 314,
@@ -6097,7 +6097,7 @@
             "Transportation Science & Technology",
             "Water Resources"
         ],
-        "website": "http://www.gdut.edu.cn/"
+        "website": "https://www.gdut.edu.cn/"
     },
     {
         "id": 316,
@@ -6116,7 +6116,7 @@
             "Textile Science & Engineering",
             "Veterinary Sciences"
         ],
-        "website": "http://www.gxu.edu.cn/"
+        "website": "https://www.gxu.edu.cn/"
     },
     {
         "id": 317,
@@ -6153,7 +6153,7 @@
             "Veterinary Sciences",
             "Water Resources"
         ],
-        "website": "http://www.gzu.edu.cn/"
+        "website": "https://www.gzu.edu.cn/"
     },
     {
         "id": 319,
@@ -6191,7 +6191,7 @@
             "Metallurgical Engineering",
             "Nanoscience & Nanotechnology"
         ],
-        "website": "http://www.hanyang.ac.kr/english/"
+        "website": "https://www.hanyang.ac.kr/english/"
     },
     {
         "id": 321,
@@ -6213,7 +6213,7 @@
             "Remote Sensing",
             "Water Resources"
         ],
-        "website": "http://www.henu.edu.cn/"
+        "website": "https://www.henu.edu.cn/"
     },
     {
         "id": 322,
@@ -6232,7 +6232,7 @@
             "Remote Sensing",
             "Water Resources"
         ],
-        "website": "http://www.hhu.edu.cn/"
+        "website": "https://www.hhu.edu.cn/"
     },
     {
         "id": 323,
@@ -6253,7 +6253,7 @@
             "Public Health",
             "Veterinary Sciences"
         ],
-        "website": "http://jcu.edu.au/"
+        "website": "https://jcu.edu.au/"
     },
     {
         "id": 324,
@@ -6273,7 +6273,7 @@
             "Remote Sensing",
             "Textile Science & Engineering"
         ],
-        "website": "http://www.jiangnan.edu.cn/"
+        "website": "https://www.jiangnan.edu.cn/"
     },
     {
         "id": 325,
@@ -6289,7 +6289,7 @@
             "Human Biological Sciences",
             "Mechanical Engineering"
         ],
-        "website": "http://www.keio.ac.jp/"
+        "website": "https://www.keio.ac.jp/"
     },
     {
         "id": 326,
@@ -6311,7 +6311,7 @@
             "Telecommunication Engineering",
             "Transportation Science & Technology"
         ],
-        "website": "http://www.khu.ac.kr/"
+        "website": "https://www.khu.ac.kr/"
     },
     {
         "id": 327,
@@ -6331,7 +6331,7 @@
             "Metallurgical Engineering",
             "Oceanography"
         ],
-        "website": "http://www.kyushu-u.ac.jp/"
+        "website": "https://www.kyushu-u.ac.jp/"
     },
     {
         "id": 328,
@@ -6349,7 +6349,7 @@
             "Statistics",
             "Water Resources"
         ],
-        "website": "http://www.lancs.ac.uk/"
+        "website": "https://www.lancs.ac.uk/"
     },
     {
         "id": 329,
@@ -6368,7 +6368,7 @@
             "Telecommunication Engineering",
             "Veterinary Sciences"
         ],
-        "website": "http://www.liu.se/"
+        "website": "https://www.liu.se/"
     },
     {
         "id": 330,
@@ -6389,7 +6389,7 @@
             "Political Sciences",
             "Psychology"
         ],
-        "website": "http://www.maastrichtuniversity.nl/"
+        "website": "https://www.maastrichtuniversity.nl/"
     },
     {
         "id": 331,
@@ -6411,7 +6411,7 @@
             "Psychology",
             "Statistics"
         ],
-        "website": "http://www.mq.edu.au/"
+        "website": "https://www.mq.edu.au/"
     },
     {
         "id": 332,
@@ -6436,7 +6436,7 @@
             "Pharmacy & Pharmaceutical Sciences",
             "Telecommunication Engineering"
         ],
-        "website": "http://www.ncu.edu.cn/"
+        "website": "https://www.ncu.edu.cn/"
     },
     {
         "id": 333,
@@ -6457,7 +6457,7 @@
             "Remote Sensing",
             "Water Resources"
         ],
-        "website": "http://www.nnu.edu.cn/"
+        "website": "https://www.nnu.edu.cn/"
     },
     {
         "id": 334,
@@ -6477,7 +6477,7 @@
             "Telecommunication Engineering",
             "Water Resources"
         ],
-        "website": "http://www.nuist.edu.cn/"
+        "website": "https://www.nuist.edu.cn/"
     },
     {
         "id": 335,
@@ -6497,7 +6497,7 @@
             "Telecommunication Engineering",
             "Transportation Science & Technology"
         ],
-        "website": "http://www.njupt.edu.cn/"
+        "website": "https://www.njupt.edu.cn/"
     },
     {
         "id": 336,
@@ -6516,7 +6516,7 @@
             "Physics",
             "Telecommunication Engineering"
         ],
-        "website": "http://www.uoa.gr/"
+        "website": "https://www.uoa.gr/"
     },
     {
         "id": 337,
@@ -6553,7 +6553,7 @@
             "Mining & Mineral Engineering",
             "Remote Sensing"
         ],
-        "website": "http://www.nbu.edu.cn/"
+        "website": "https://www.nbu.edu.cn/"
     },
     {
         "id": 339,
@@ -6614,7 +6614,7 @@
             "Metallurgical Engineering",
             "Nanoscience & Nanotechnology"
         ],
-        "website": "http://www.postech.edu/"
+        "website": "https://www.postech.edu/"
     },
     {
         "id": 342,
@@ -6653,7 +6653,7 @@
             "Textile Science & Engineering",
             "Transportation Science & Technology"
         ],
-        "website": "http://www.qdu.edu.cn/"
+        "website": "https://www.qdu.edu.cn/"
     },
     {
         "id": 344,
@@ -6671,7 +6671,7 @@
             "Robotic Science & Engineering",
             "Transportation Science & Technology"
         ],
-        "website": "http://www.qut.edu.au/"
+        "website": "https://www.qut.edu.au/"
     },
     {
         "id": 345,
@@ -6690,7 +6690,7 @@
             "Public Administration",
             "Statistics"
         ],
-        "website": "http://www.ruc.edu.cn/"
+        "website": "https://www.ruc.edu.cn/"
     },
     {
         "id": 346,
@@ -6708,7 +6708,7 @@
             "Mechanical Engineering",
             "Nanoscience & Nanotechnology"
         ],
-        "website": "http://www.rmit.edu.au/"
+        "website": "https://www.rmit.edu.au/"
     },
     {
         "id": 347,
@@ -6729,7 +6729,7 @@
             "Statistics",
             "Telecommunication Engineering"
         ],
-        "website": "http://www.ruhr-uni-bochum.de/"
+        "website": "https://www.ruhr-uni-bochum.de/"
     },
     {
         "id": 348,
@@ -6768,7 +6768,7 @@
             "Nanoscience & Nanotechnology",
             "Transportation Science & Technology"
         ],
-        "website": "http://www.shu.edu.cn/"
+        "website": "https://www.shu.edu.cn/"
     },
     {
         "id": 350,
@@ -6787,7 +6787,7 @@
             "Telecommunication Engineering",
             "Transportation Science & Technology"
         ],
-        "website": "http://www.swjtu.edu.cn/"
+        "website": "https://www.swjtu.edu.cn/"
     },
     {
         "id": 351,
@@ -6806,7 +6806,7 @@
             "Veterinary Sciences",
             "Water Resources"
         ],
-        "website": "http://www.swu.edu.cn/"
+        "website": "https://www.swu.edu.cn/"
     },
     {
         "id": 352,
@@ -6824,7 +6824,7 @@
             "Public Administration",
             "Veterinary Sciences"
         ],
-        "website": "http://www.uga.edu/"
+        "website": "https://www.uga.edu/"
     },
     {
         "id": 353,
@@ -6842,7 +6842,7 @@
             "Materials Science & Engineering",
             "Metallurgical Engineering"
         ],
-        "website": "http://www.utk.edu/"
+        "website": "https://www.utk.edu/"
     },
     {
         "id": 354,
@@ -6860,7 +6860,7 @@
             "Public Administration",
             "Telecommunication Engineering"
         ],
-        "website": "http://www.utdallas.edu/"
+        "website": "https://www.utdallas.edu/"
     },
     {
         "id": 355,
@@ -6896,7 +6896,7 @@
             "Pharmacy & Pharmaceutical Sciences",
             "Veterinary Sciences"
         ],
-        "website": "http://www.ucd.ie/"
+        "website": "https://www.ucd.ie/"
     },
     {
         "id": 357,
@@ -6914,7 +6914,7 @@
             "Pharmacy & Pharmaceutical Sciences",
             "Water Resources"
         ],
-        "website": "http://www.abdn.ac.uk/"
+        "website": "https://www.abdn.ac.uk/"
     },
     {
         "id": 358,
@@ -6932,7 +6932,7 @@
             "Psychology",
             "Public Administration"
         ],
-        "website": "http://www.uib.no/en"
+        "website": "https://www.uib.no/en"
     },
     {
         "id": 359,
@@ -6953,7 +6953,7 @@
             "Public Health",
             "Remote Sensing"
         ],
-        "website": "http://www.u-bordeaux.fr/"
+        "website": "https://www.u-bordeaux.fr/"
     },
     {
         "id": 360,
@@ -6972,7 +6972,7 @@
             "Nursing",
             "Sociology"
         ],
-        "website": "http://www.uc.edu/"
+        "website": "https://www.uc.edu/"
     },
     {
         "id": 361,
@@ -6992,7 +6992,7 @@
             "Medical Technology",
             "Political Sciences"
         ],
-        "website": "http://www.uni-due.de/"
+        "website": "https://www.uni-due.de/"
     },
     {
         "id": 362,
@@ -7010,7 +7010,7 @@
             "Political Sciences",
             "Public Health"
         ],
-        "website": "http://www.uea.ac.uk/"
+        "website": "https://www.uea.ac.uk/"
     },
     {
         "id": 363,
@@ -7032,7 +7032,7 @@
             "Remote Sensing",
             "Water Resources"
         ],
-        "website": "http://www.unifi.it/"
+        "website": "https://www.unifi.it/"
     },
     {
         "id": 364,
@@ -7071,7 +7071,7 @@
             "Telecommunication Engineering",
             "Transportation Science & Technology"
         ],
-        "website": "http://www.uh.edu/"
+        "website": "https://www.uh.edu/"
     },
     {
         "id": 366,
@@ -7090,7 +7090,7 @@
             "Public Administration",
             "Sociology"
         ],
-        "website": "http://www.uic.edu/"
+        "website": "https://www.uic.edu/"
     },
     {
         "id": 367,
@@ -7110,7 +7110,7 @@
             "Psychology",
             "Public Health"
         ],
-        "website": "http://www.uiowa.edu/"
+        "website": "https://www.uiowa.edu/"
     },
     {
         "id": 368,
@@ -7154,7 +7154,7 @@
             "Sociology",
             "Veterinary Sciences"
         ],
-        "website": "http://www.uky.edu/"
+        "website": "https://www.uky.edu/"
     },
     {
         "id": 370,
@@ -7174,7 +7174,7 @@
             "Remote Sensing",
             "Sociology"
         ],
-        "website": "http://www.le.ac.uk/"
+        "website": "https://www.le.ac.uk/"
     },
     {
         "id": 371,
@@ -7194,7 +7194,7 @@
             "Veterinary Sciences",
             "Water Resources"
         ],
-        "website": "http://www.ulisboa.pt/"
+        "website": "https://www.ulisboa.pt/"
     },
     {
         "id": 372,
@@ -7214,7 +7214,7 @@
             "Metallurgical Engineering",
             "Mining & Mineral Engineering"
         ],
-        "website": "http://www.univ-lorraine.fr/"
+        "website": "https://www.univ-lorraine.fr/"
     },
     {
         "id": 373,
@@ -7235,7 +7235,7 @@
             "Telecommunication Engineering",
             "Transportation Science & Technology"
         ],
-        "website": "http://www.um.edu.mo/"
+        "website": "https://www.um.edu.mo/"
     },
     {
         "id": 374,
@@ -7253,7 +7253,7 @@
             "Pharmacy & Pharmaceutical Sciences",
             "Psychology"
         ],
-        "website": "http://www.uni-marburg.de/"
+        "website": "https://www.uni-marburg.de/"
     },
     {
         "id": 375,
@@ -7276,7 +7276,7 @@
             "Psychology",
             "Statistics"
         ],
-        "website": "http://www.miami.edu/"
+        "website": "https://www.miami.edu/"
     },
     {
         "id": 376,
@@ -7300,7 +7300,7 @@
             "Remote Sensing",
             "Statistics"
         ],
-        "website": "http://www.unimib.it/"
+        "website": "https://www.unimib.it/"
     },
     {
         "id": 377,
@@ -7320,7 +7320,7 @@
             "Sociology",
             "Veterinary Sciences"
         ],
-        "website": "http://www.unl.edu/"
+        "website": "https://www.unl.edu/"
     },
     {
         "id": 378,
@@ -7340,7 +7340,7 @@
             "Sociology",
             "Statistics"
         ],
-        "website": "http://www.nd.edu/"
+        "website": "https://www.nd.edu/"
     },
     {
         "id": 379,
@@ -7360,7 +7360,7 @@
             "Pharmacy & Pharmaceutical Sciences",
             "Veterinary Sciences"
         ],
-        "website": "http://www.up.pt/"
+        "website": "https://www.up.pt/"
     },
     {
         "id": 380,
@@ -7397,7 +7397,7 @@
             "Nanoscience & Nanotechnology",
             "Transportation Science & Technology"
         ],
-        "website": "http://www.usst.edu.cn/"
+        "website": "https://www.usst.edu.cn/"
     },
     {
         "id": 382,
@@ -7418,7 +7418,7 @@
             "Public Administration",
             "Public Health"
         ],
-        "website": "http://www.sdu.dk/"
+        "website": "https://www.sdu.dk/"
     },
     {
         "id": 383,
@@ -7438,7 +7438,7 @@
             "Political Sciences",
             "Sociology"
         ],
-        "website": "http://www.st-andrews.ac.uk/"
+        "website": "https://www.st-andrews.ac.uk/"
     },
     {
         "id": 384,
@@ -7461,7 +7461,7 @@
             "Robotic Science & Engineering",
             "Water Resources"
         ],
-        "website": "http://www.uni-stuttgart.de/home/index.en.html"
+        "website": "https://www.uni-stuttgart.de/home/index.en.html"
     },
     {
         "id": 385,
@@ -7479,7 +7479,7 @@
             "Mining & Mineral Engineering",
             "Oceanography"
         ],
-        "website": "http://www.utas.edu.au/"
+        "website": "https://www.utas.edu.au/"
     },
     {
         "id": 386,
@@ -7499,7 +7499,7 @@
             "Nanoscience & Nanotechnology",
             "Psychology"
         ],
-        "website": "http://www.ehu.es/"
+        "website": "https://www.ehu.es/"
     },
     {
         "id": 387,
@@ -7518,7 +7518,7 @@
             "Public Health",
             "Sociology"
         ],
-        "website": "http://www.wits.ac.za/"
+        "website": "https://www.wits.ac.za/"
     },
     {
         "id": 388,
@@ -7538,7 +7538,7 @@
             "Telecommunication Engineering",
             "Water Resources"
         ],
-        "website": "http://www.unitn.it/en"
+        "website": "https://www.unitn.it/en"
     },
     {
         "id": 389,
@@ -7579,7 +7579,7 @@
             "Public Health",
             "Sociology"
         ],
-        "website": "http://www.utu.fi/"
+        "website": "https://www.utu.fi/"
     },
     {
         "id": 391,
@@ -7606,7 +7606,7 @@
             "Remote Sensing",
             "Sociology"
         ],
-        "website": "http://www.uv.es/"
+        "website": "https://www.uv.es/"
     },
     {
         "id": 392,
@@ -7645,7 +7645,7 @@
             "Nanoscience & Nanotechnology",
             "Nursing"
         ],
-        "website": "http://www.uow.edu.au/"
+        "website": "https://www.uow.edu.au/"
     },
     {
         "id": 394,
@@ -7663,7 +7663,7 @@
             "Public Health",
             "Sociology"
         ],
-        "website": "http://www.york.ac.uk/"
+        "website": "https://www.york.ac.uk/"
     },
     {
         "id": 395,
@@ -7683,7 +7683,7 @@
             "Statistics",
             "Water Resources"
         ],
-        "website": "http://www.tuwien.ac.at/"
+        "website": "https://www.tuwien.ac.at/"
     },
     {
         "id": 396,
@@ -7703,7 +7703,7 @@
             "Public Health",
             "Statistics"
         ],
-        "website": "http://www.vcu.edu/"
+        "website": "https://www.vcu.edu/"
     },
     {
         "id": 397,
@@ -7722,7 +7722,7 @@
             "Nursing",
             "Pharmacy & Pharmaceutical Sciences"
         ],
-        "website": "http://www.wmu.edu.cn/"
+        "website": "https://www.wmu.edu.cn/"
     },
     {
         "id": 398,
@@ -7762,7 +7762,7 @@
             "Telecommunication Engineering",
             "Transportation Science & Technology"
         ],
-        "website": "http://www.xidian.edu.cn/"
+        "website": "https://www.xidian.edu.cn/"
     },
     {
         "id": 400,
@@ -7785,7 +7785,7 @@
             "Statistics",
             "Water Resources"
         ],
-        "website": "http://www.ynu.edu.cn/"
+        "website": "https://www.ynu.edu.cn/"
     },
     {
         "id": 401,
@@ -7808,7 +7808,7 @@
             "Textile Science & Engineering",
             "Transportation Science & Technology"
         ],
-        "website": "http://www.aalto.fi/en/"
+        "website": "https://www.aalto.fi/en/"
     },
     {
         "id": 402,
@@ -7841,7 +7841,7 @@
             "Telecommunication Engineering",
             "Veterinary Sciences"
         ],
-        "website": "http://www.auburn.edu/"
+        "website": "https://www.auburn.edu/"
     },
     {
         "id": 404,
@@ -7859,7 +7859,7 @@
             "Psychology",
             "Public Health"
         ],
-        "website": "http://www.bangor.ac.uk/"
+        "website": "https://www.bangor.ac.uk/"
     },
     {
         "id": 405,
@@ -7878,7 +7878,7 @@
             "Telecommunication Engineering",
             "Transportation Science & Technology"
         ],
-        "website": "http://www.bjtu.edu.cn/"
+        "website": "https://www.bjtu.edu.cn/"
     },
     {
         "id": 406,
@@ -7913,7 +7913,7 @@
             "Physics",
             "Political Sciences"
         ],
-        "website": "http://www.brandeis.edu/"
+        "website": "https://www.brandeis.edu/"
     },
     {
         "id": 408,
@@ -7952,7 +7952,7 @@
             "Public Health",
             "Statistics"
         ],
-        "website": "http://www.unicatt.it/"
+        "website": "https://www.unicatt.it/"
     },
     {
         "id": 410,
@@ -7976,7 +7976,7 @@
             "Sociology",
             "Veterinary Sciences"
         ],
-        "website": "http://www.cuni.cz/UKEN-1.html"
+        "website": "https://www.cuni.cz/UKEN-1.html"
     },
     {
         "id": 411,
@@ -8013,7 +8013,7 @@
             "Remote Sensing",
             "Transportation Science & Technology"
         ],
-        "website": "http://www.cumt.edu.cn/"
+        "website": "https://www.cumt.edu.cn/"
     },
     {
         "id": 413,
@@ -8032,7 +8032,7 @@
             "Remote Sensing",
             "Water Resources"
         ],
-        "website": "http://www.cup.edu.cn/"
+        "website": "https://www.cup.edu.cn/"
     },
     {
         "id": 414,
@@ -8076,7 +8076,7 @@
             "Nanoscience & Nanotechnology",
             "Textile Science & Engineering"
         ],
-        "website": "http://www.dhu.edu.cn/"
+        "website": "https://www.dhu.edu.cn/"
     },
     {
         "id": 416,
@@ -8095,7 +8095,7 @@
             "Psychology",
             "Public Health"
         ],
-        "website": "http://www.drexel.edu/"
+        "website": "https://www.drexel.edu/"
     },
     {
         "id": 417,
@@ -8113,7 +8113,7 @@
             "Sociology",
             "Water Resources"
         ],
-        "website": "http://www.flinders.edu.au/"
+        "website": "https://www.flinders.edu.au/"
     },
     {
         "id": 418,
@@ -8131,7 +8131,7 @@
             "Nanoscience & Nanotechnology",
             "Veterinary Sciences"
         ],
-        "website": "http://www.fafu.edu.cn/"
+        "website": "https://www.fafu.edu.cn/"
     },
     {
         "id": 419,
@@ -8150,7 +8150,7 @@
             "Telecommunication Engineering",
             "Transportation Science & Technology"
         ],
-        "website": "http://www.gzhu.edu.cn/"
+        "website": "https://www.gzhu.edu.cn/"
     },
     {
         "id": 420,
@@ -8168,7 +8168,7 @@
             "Oceanography",
             "Remote Sensing"
         ],
-        "website": "http://www.hrbeu.edu.cn/"
+        "website": "https://www.hrbeu.edu.cn/"
     },
     {
         "id": 421,
@@ -8192,7 +8192,7 @@
             "Telecommunication Engineering",
             "Transportation Science & Technology"
         ],
-        "website": "http://www.hfut.edu.cn/"
+        "website": "https://www.hfut.edu.cn/"
     },
     {
         "id": 422,
@@ -8251,7 +8251,7 @@
             "Statistics",
             "Veterinary Sciences"
         ],
-        "website": "http://www.iastate.edu/"
+        "website": "https://www.iastate.edu/"
     },
     {
         "id": 425,
@@ -8294,7 +8294,7 @@
             "Remote Sensing",
             "Transportation Science & Technology"
         ],
-        "website": "http://www.kmust.edu.cn/"
+        "website": "https://www.kmust.edu.cn/"
     },
     {
         "id": 427,
@@ -8316,7 +8316,7 @@
             "Veterinary Sciences",
             "Water Resources"
         ],
-        "website": "http://www.knu.ac.kr/"
+        "website": "https://www.knu.ac.kr/"
     },
     {
         "id": 428,
@@ -8341,7 +8341,7 @@
             "Telecommunication Engineering",
             "Veterinary Sciences"
         ],
-        "website": "http://www.latrobe.edu.au/"
+        "website": "https://www.latrobe.edu.au/"
     },
     {
         "id": 429,
@@ -8361,7 +8361,7 @@
             "Statistics",
             "Water Resources"
         ],
-        "website": "http://www.uni-hannover.de/"
+        "website": "https://www.uni-hannover.de/"
     },
     {
         "id": 430,
@@ -8385,7 +8385,7 @@
             "Veterinary Sciences",
             "Water Resources"
         ],
-        "website": "http://www.lsu.edu/"
+        "website": "https://www.lsu.edu/"
     },
     {
         "id": 431,
@@ -8407,7 +8407,7 @@
             "Public Health",
             "Veterinary Sciences"
         ],
-        "website": "http://www.muni.cz/"
+        "website": "https://www.muni.cz/"
     },
     {
         "id": 432,
@@ -8429,7 +8429,7 @@
             "Remote Sensing",
             "Textile Science & Engineering"
         ],
-        "website": "http://www.njfu.edu.cn/"
+        "website": "https://www.njfu.edu.cn/"
     },
     {
         "id": 433,
@@ -8446,7 +8446,7 @@
             "Nursing",
             "Pharmacy & Pharmaceutical Sciences"
         ],
-        "website": "http://www.njucm.edu.cn/"
+        "website": "https://www.njucm.edu.cn/"
     },
     {
         "id": 434,
@@ -8467,7 +8467,7 @@
             "Pharmacy & Pharmaceutical Sciences",
             "Telecommunication Engineering"
         ],
-        "website": "http://www.ntu.edu.cn/"
+        "website": "https://www.ntu.edu.cn/"
     },
     {
         "id": 435,
@@ -8506,7 +8506,7 @@
             "Materials Science & Engineering",
             "Nanoscience & Nanotechnology"
         ],
-        "website": "http://www.nthu.edu.tw/"
+        "website": "https://www.nthu.edu.tw/"
     },
     {
         "id": 437,
@@ -8545,7 +8545,7 @@
             "Marine/Ocean Engineering",
             "Mechanical Engineering"
         ],
-        "website": "http://www.ncepu.edu.cn/"
+        "website": "https://www.ncepu.edu.cn/"
     },
     {
         "id": 439,
@@ -8565,7 +8565,7 @@
             "Materials Science & Engineering",
             "Nanoscience & Nanotechnology"
         ],
-        "website": "http://www.nefu.edu.cn/"
+        "website": "https://www.nefu.edu.cn/"
     },
     {
         "id": 440,
@@ -8585,7 +8585,7 @@
             "Nanoscience & Nanotechnology",
             "Water Resources"
         ],
-        "website": "http://www.nwu.edu.cn/"
+        "website": "https://www.nwu.edu.cn/"
     },
     {
         "id": 441,
@@ -8620,7 +8620,7 @@
             "Remote Sensing",
             "Water Resources"
         ],
-        "website": "http://www.upv.es/"
+        "website": "https://www.upv.es/"
     },
     {
         "id": 443,
@@ -8641,7 +8641,7 @@
             "Sociology",
             "Statistics"
         ],
-        "website": "http://www.upf.edu/"
+        "website": "https://www.upf.edu/"
     },
     {
         "id": 444,
@@ -8664,7 +8664,7 @@
             "Metallurgical Engineering",
             "Nanoscience & Nanotechnology"
         ],
-        "website": "http://www.pusan.ac.kr/"
+        "website": "https://www.pusan.ac.kr/"
     },
     {
         "id": 445,
@@ -8682,7 +8682,7 @@
             "Pharmacy & Pharmaceutical Sciences",
             "Psychology"
         ],
-        "website": "http://www.uni-saarland.de/"
+        "website": "https://www.uni-saarland.de/"
     },
     {
         "id": 446,
@@ -8700,7 +8700,7 @@
             "Materials Science & Engineering",
             "Nanoscience & Nanotechnology"
         ],
-        "website": "http://www.snnu.edu.cn/"
+        "website": "https://www.snnu.edu.cn/"
     },
     {
         "id": 447,
@@ -8738,7 +8738,7 @@
             "Nanoscience & Nanotechnology",
             "Physics"
         ],
-        "website": "http://www.sxu.edu.cn/"
+        "website": "https://www.sxu.edu.cn/"
     },
     {
         "id": 449,
@@ -8756,7 +8756,7 @@
             "Public Health",
             "Statistics"
         ],
-        "website": "http://www.sfu.ca/"
+        "website": "https://www.sfu.ca/"
     },
     {
         "id": 450,
@@ -8776,7 +8776,7 @@
             "Nanoscience & Nanotechnology",
             "Veterinary Sciences"
         ],
-        "website": "http://english.scau.edu.cn/"
+        "website": "https://english.scau.edu.cn/"
     },
     {
         "id": 451,
@@ -8795,7 +8795,7 @@
             "Physics",
             "Psychology"
         ],
-        "website": "http://www.scnu.edu.cn/"
+        "website": "https://www.scnu.edu.cn/"
     },
     {
         "id": 452,
@@ -8814,7 +8814,7 @@
             "Political Sciences",
             "Public Health"
         ],
-        "website": "http://www.sun.ac.za/"
+        "website": "https://www.sun.ac.za/"
     },
     {
         "id": 453,
@@ -8832,7 +8832,7 @@
             "Oceanography",
             "Veterinary Sciences"
         ],
-        "website": "http://www.slu.se/"
+        "website": "https://www.slu.se/"
     },
     {
         "id": 454,
@@ -8871,7 +8871,7 @@
             "Mining & Mineral Engineering",
             "Nanoscience & Nanotechnology"
         ],
-        "website": "http://www.tyut.edu.cn/"
+        "website": "https://www.tyut.edu.cn/"
     },
     {
         "id": 456,
@@ -8892,7 +8892,7 @@
             "Psychology",
             "Statistics"
         ],
-        "website": "http://www.temple.edu/"
+        "website": "https://www.temple.edu/"
     },
     {
         "id": 457,
@@ -8913,7 +8913,7 @@
             "Statistics",
             "Telecommunication Engineering"
         ],
-        "website": "http://www.cuhk.edu.cn/"
+        "website": "https://www.cuhk.edu.cn/"
     },
     {
         "id": 458,
@@ -8931,7 +8931,7 @@
             "Public Health",
             "Water Resources"
         ],
-        "website": "http://www.newcastle.edu.au/"
+        "website": "https://www.newcastle.edu.au/"
     },
     {
         "id": 459,
@@ -8953,7 +8953,7 @@
             "Sociology",
             "Telecommunication Engineering"
         ],
-        "website": "http://www.utsa.edu/"
+        "website": "https://www.utsa.edu/"
     },
     {
         "id": 460,
@@ -8972,7 +8972,7 @@
             "Nursing",
             "Pharmacy & Pharmaceutical Sciences"
         ],
-        "website": "http://www.tmu.edu.cn/"
+        "website": "https://www.tmu.edu.cn/"
     },
     {
         "id": 461,
@@ -9004,7 +9004,7 @@
             "Political Sciences",
             "Psychology"
         ],
-        "website": "http://www.buffalo.edu/"
+        "website": "https://www.buffalo.edu/"
     },
     {
         "id": 463,
@@ -9026,7 +9026,7 @@
             "Nursing",
             "Political Sciences"
         ],
-        "website": "http://www.ucc.ie/"
+        "website": "https://www.ucc.ie/"
     },
     {
         "id": 464,
@@ -9045,7 +9045,7 @@
             "Public Health",
             "Sociology"
         ],
-        "website": "http://www.uab.edu/"
+        "website": "https://www.uab.edu/"
     },
     {
         "id": 465,
@@ -9064,7 +9064,7 @@
             "Physics",
             "Veterinary Sciences"
         ],
-        "website": "http://www.uniba.it/"
+        "website": "https://www.uniba.it/"
     },
     {
         "id": 466,
@@ -9083,7 +9083,7 @@
             "Materials Science & Engineering",
             "Nanoscience & Nanotechnology"
         ],
-        "website": "http://www.uni-bayreuth.de/en"
+        "website": "https://www.uni-bayreuth.de/en"
     },
     {
         "id": 467,
@@ -9101,7 +9101,7 @@
             "Statistics",
             "Telecommunication Engineering"
         ],
-        "website": "http://www.unicamp.br/"
+        "website": "https://www.unicamp.br/"
     },
     {
         "id": 468,
@@ -9121,7 +9121,7 @@
             "Physics",
             "Public Health"
         ],
-        "website": "http://www.unict.it/"
+        "website": "https://www.unict.it/"
     },
     {
         "id": 469,
@@ -9144,7 +9144,7 @@
             "Mechanical Engineering",
             "Pharmacy & Pharmaceutical Sciences"
         ],
-        "website": "http://www.uc.pt/"
+        "website": "https://www.uc.pt/"
     },
     {
         "id": 470,
@@ -9161,7 +9161,7 @@
             "Pharmacy & Pharmaceutical Sciences",
             "Psychology"
         ],
-        "website": "http://www.dundee.ac.uk/"
+        "website": "https://www.dundee.ac.uk/"
     },
     {
         "id": 471,
@@ -9183,7 +9183,7 @@
             "Public Health",
             "Robotic Science & Engineering"
         ],
-        "website": "http://www.unige.it/"
+        "website": "https://www.unige.it/"
     },
     {
         "id": 472,
@@ -9202,7 +9202,7 @@
             "Political Sciences",
             "Veterinary Sciences"
         ],
-        "website": "http://www.uni-giessen.de/"
+        "website": "https://www.uni-giessen.de/"
     },
     {
         "id": 473,
@@ -9222,7 +9222,7 @@
             "Management",
             "Psychology"
         ],
-        "website": "http://www.uni-graz.at/"
+        "website": "https://www.uni-graz.at/"
     },
     {
         "id": 474,
@@ -9237,7 +9237,7 @@
             "Pharmacy & Pharmaceutical Sciences",
             "Psychology"
         ],
-        "website": "http://www.uni-halle.de/"
+        "website": "https://www.uni-halle.de/"
     },
     {
         "id": 475,
@@ -9256,7 +9256,7 @@
             "Oceanography",
             "Public Administration"
         ],
-        "website": "http://www.manoa.hawaii.edu/"
+        "website": "https://www.manoa.hawaii.edu/"
     },
     {
         "id": 476,
@@ -9276,7 +9276,7 @@
             "Physics",
             "Psychology"
         ],
-        "website": "http://www.uni-jena.de/"
+        "website": "https://www.uni-jena.de/"
     },
     {
         "id": 477,
@@ -9294,7 +9294,7 @@
             "Sociology",
             "Telecommunication Engineering"
         ],
-        "website": "http://www.kent.ac.uk/"
+        "website": "https://www.kent.ac.uk/"
     },
     {
         "id": 478,
@@ -9312,7 +9312,7 @@
             "Public Administration",
             "Sociology"
         ],
-        "website": "http://www.uni-konstanz.de/"
+        "website": "https://www.uni-konstanz.de/"
     },
     {
         "id": 479,
@@ -9381,7 +9381,7 @@
             "Telecommunication Engineering",
             "Water Resources"
         ],
-        "website": "http://www.umanitoba.ca/"
+        "website": "https://www.umanitoba.ca/"
     },
     {
         "id": 482,
@@ -9400,7 +9400,7 @@
             "Nursing",
             "Public Health"
         ],
-        "website": "http://www.unav.edu/"
+        "website": "https://www.unav.edu/"
     },
     {
         "id": 483,
@@ -9420,7 +9420,7 @@
             "Remote Sensing",
             "Sociology"
         ],
-        "website": "http://www.ou.edu/"
+        "website": "https://www.ou.edu/"
     },
     {
         "id": 484,
@@ -9443,7 +9443,7 @@
             "Psychology",
             "Public Health"
         ],
-        "website": "http://www.otago.ac.nz/"
+        "website": "https://www.otago.ac.nz/"
     },
     {
         "id": 485,
@@ -9462,7 +9462,7 @@
             "Telecommunication Engineering",
             "Water Resources"
         ],
-        "website": "http://www.oulu.fi/university/"
+        "website": "https://www.oulu.fi/university/"
     },
     {
         "id": 486,
@@ -9501,7 +9501,7 @@
             "Mathematics",
             "Pharmacy & Pharmaceutical Sciences"
         ],
-        "website": "http://www.uni-regensburg.de/"
+        "website": "https://www.uni-regensburg.de/"
     },
     {
         "id": 488,
@@ -9520,7 +9520,7 @@
             "Telecommunication Engineering",
             "Water Resources"
         ],
-        "website": "http://www.univ-rennes1.fr/"
+        "website": "https://www.univ-rennes1.fr/"
     },
     {
         "id": 489,
@@ -9538,7 +9538,7 @@
             "Physics",
             "Statistics"
         ],
-        "website": "http://web.uniroma2.it/"
+        "website": "https://web.uniroma2.it/"
     },
     {
         "id": 490,
@@ -9557,7 +9557,7 @@
             "Veterinary Sciences",
             "Water Resources"
         ],
-        "website": "http://www.usask.ca/"
+        "website": "https://www.usask.ca/"
     },
     {
         "id": 491,
@@ -9580,7 +9580,7 @@
             "Mechanical Engineering",
             "Nursing"
         ],
-        "website": "http://www.us.es/"
+        "website": "https://www.us.es/"
     },
     {
         "id": 492,
@@ -9602,7 +9602,7 @@
             "Oceanography",
             "Sociology"
         ],
-        "website": "http://www.sc.edu/"
+        "website": "https://www.sc.edu/"
     },
     {
         "id": 493,
@@ -9621,7 +9621,7 @@
             "Oceanography",
             "Transportation Science & Technology"
         ],
-        "website": "http://www.usf.edu/"
+        "website": "https://www.usf.edu/"
     },
     {
         "id": 494,
@@ -9639,7 +9639,7 @@
             "Telecommunication Engineering",
             "Transportation Science & Technology"
         ],
-        "website": "http://www.surrey.ac.uk/"
+        "website": "https://www.surrey.ac.uk/"
     },
     {
         "id": 495,
@@ -9661,7 +9661,7 @@
             "Public Health",
             "Statistics"
         ],
-        "website": "http://www.uni-ulm.de/"
+        "website": "https://www.uni-ulm.de/"
     },
     {
         "id": 496,
@@ -9678,7 +9678,7 @@
             "Psychology",
             "Sociology"
         ],
-        "website": "http://en.uw.edu.pl/"
+        "website": "https://en.uw.edu.pl/"
     },
     {
         "id": 497,
@@ -9699,7 +9699,7 @@
             "Robotic Science & Engineering",
             "Veterinary Sciences"
         ],
-        "website": "http://www.unizar.es/"
+        "website": "https://www.unizar.es/"
     },
     {
         "id": 498,
@@ -9713,7 +9713,7 @@
             "Mathematics",
             "Physics"
         ],
-        "website": "http://www.vu.lt/en/"
+        "website": "https://www.vu.lt/en/"
     },
     {
         "id": 499,
@@ -9752,7 +9752,7 @@
             "Metallurgical Engineering",
             "Nanoscience & Nanotechnology"
         ],
-        "website": "http://www.ysu.edu.cn/"
+        "website": "https://www.ysu.edu.cn/"
     },
     {
         "id": 501,
@@ -9772,7 +9772,7 @@
             "Nursing",
             "Pharmacy & Pharmaceutical Sciences"
         ],
-        "website": "http://www.tmmu.edu.cn/"
+        "website": "https://www.tmmu.edu.cn/"
     },
     {
         "id": 502,
@@ -9807,7 +9807,7 @@
             "Public Health",
             "Sociology"
         ],
-        "website": "http://www1.biu.ac.il/indexE.php"
+        "website": "https://www1.biu.ac.il/indexE.php"
     },
     {
         "id": 504,
@@ -9821,7 +9821,7 @@
             "Political Sciences",
             "Psychology"
         ],
-        "website": "http://www.binghamton.edu/"
+        "website": "https://www.binghamton.edu/"
     },
     {
         "id": 505,
@@ -9841,7 +9841,7 @@
             "Psychology",
             "Sociology"
         ],
-        "website": "http://www.bc.edu/"
+        "website": "https://www.bc.edu/"
     },
     {
         "id": 506,
@@ -9861,7 +9861,7 @@
             "Telecommunication Engineering",
             "Transportation Science & Technology"
         ],
-        "website": "http://www.carleton.ca/"
+        "website": "https://www.carleton.ca/"
     },
     {
         "id": 507,
@@ -9879,7 +9879,7 @@
             "Statistics",
             "Water Resources"
         ],
-        "website": "http://www.ccnu.edu.cn/"
+        "website": "https://www.ccnu.edu.cn/"
     },
     {
         "id": 508,
@@ -9902,7 +9902,7 @@
             "Transportation Science & Technology",
             "Water Resources"
         ],
-        "website": "http://www.chd.edu.cn/"
+        "website": "https://www.chd.edu.cn/"
     },
     {
         "id": 509,
@@ -9937,7 +9937,7 @@
             "Mechanical Engineering",
             "Mining & Mineral Engineering"
         ],
-        "website": "http://www.cumtb.edu.cn/"
+        "website": "https://www.cumtb.edu.cn/"
     },
     {
         "id": 511,
@@ -9963,7 +9963,7 @@
             "Veterinary Sciences",
             "Water Resources"
         ],
-        "website": "http://www.clemson.edu/"
+        "website": "https://www.clemson.edu/"
     },
     {
         "id": 512,
@@ -9982,7 +9982,7 @@
             "Sociology",
             "Veterinary Sciences"
         ],
-        "website": "http://www.elte.hu/"
+        "website": "https://www.elte.hu/"
     },
     {
         "id": 513,
@@ -10000,7 +10000,7 @@
             "Statistics",
             "Veterinary Sciences"
         ],
-        "website": "http://www.ufmg.br/"
+        "website": "https://www.ufmg.br/"
     },
     {
         "id": 514,
@@ -10023,7 +10023,7 @@
             "Physics",
             "Water Resources"
         ],
-        "website": "http://www.ufrj.br/"
+        "website": "https://www.ufrj.br/"
     },
     {
         "id": 515,
@@ -10043,7 +10043,7 @@
             "Veterinary Sciences",
             "Water Resources"
         ],
-        "website": "http://www.ufrgs.br/"
+        "website": "https://www.ufrgs.br/"
     },
     {
         "id": 516,
@@ -10064,7 +10064,7 @@
             "Telecommunication Engineering",
             "Water Resources"
         ],
-        "website": "http://www.fjnu.edu.cn/"
+        "website": "https://www.fjnu.edu.cn/"
     },
     {
         "id": 517,
@@ -10084,7 +10084,7 @@
             "Telecommunication Engineering",
             "Transportation Science & Technology"
         ],
-        "website": "http://www.hdu.edu.cn/"
+        "website": "https://www.hdu.edu.cn/"
     },
     {
         "id": 518,
@@ -10100,7 +10100,7 @@
             "Medical Technology",
             "Pharmacy & Pharmaceutical Sciences"
         ],
-        "website": "http://www.mh-hannover.de/"
+        "website": "https://www.mh-hannover.de/"
     },
     {
         "id": 519,
@@ -10120,7 +10120,7 @@
             "Materials Science & Engineering",
             "Nanoscience & Nanotechnology"
         ],
-        "website": "http://www.hbu.edu.cn/"
+        "website": "https://www.hbu.edu.cn/"
     },
     {
         "id": 520,
@@ -10138,7 +10138,7 @@
             "Mining & Mineral Engineering",
             "Nanoscience & Nanotechnology"
         ],
-        "website": "http://www.hebut.edu.cn/"
+        "website": "https://www.hebut.edu.cn/"
     },
     {
         "id": 521,
@@ -10175,7 +10175,7 @@
             "Psychology",
             "Public Health"
         ],
-        "website": "http://www.uj.edu.pl/"
+        "website": "https://www.uj.edu.pl/"
     },
     {
         "id": 523,
@@ -10196,7 +10196,7 @@
             "Nanoscience & Nanotechnology",
             "Oceanography"
         ],
-        "website": "http://www.just.edu.cn/"
+        "website": "https://www.just.edu.cn/"
     },
     {
         "id": 524,
@@ -10216,7 +10216,7 @@
             "Textile Science & Engineering",
             "Transportation Science & Technology"
         ],
-        "website": "http://www.kau.edu.sa/"
+        "website": "https://www.kau.edu.sa/"
     },
     {
         "id": 525,
@@ -10233,7 +10233,7 @@
             "Medical Technology",
             "Physics"
         ],
-        "website": "http://www.kobe-u.ac.jp/en/"
+        "website": "https://www.kobe-u.ac.jp/en/"
     },
     {
         "id": 526,
@@ -10259,7 +10259,7 @@
             "Veterinary Sciences",
             "Water Resources"
         ],
-        "website": "http://www.ulaval.ca/"
+        "website": "https://www.ulaval.ca/"
     },
     {
         "id": 527,
@@ -10277,7 +10277,7 @@
             "Public Health",
             "Transportation Science & Technology"
         ],
-        "website": "http://www.ljmu.ac.uk/"
+        "website": "https://www.ljmu.ac.uk/"
     },
     {
         "id": 528,
@@ -10297,7 +10297,7 @@
             "Public Health",
             "Veterinary Sciences"
         ],
-        "website": "http://www.mahidol.ac.th/"
+        "website": "https://www.mahidol.ac.th/"
     },
     {
         "id": 529,
@@ -10311,7 +10311,7 @@
             "Human Biological Sciences",
             "Medical Technology"
         ],
-        "website": "http://www.mcw.edu/"
+        "website": "https://www.mcw.edu/"
     },
     {
         "id": 530,
@@ -10325,7 +10325,7 @@
             "Medical Technology",
             "Pharmacy & Pharmaceutical Sciences"
         ],
-        "website": "http://www.medunigraz.at/"
+        "website": "https://www.medunigraz.at/"
     },
     {
         "id": 531,
@@ -10341,7 +10341,7 @@
             "Pharmacy & Pharmaceutical Sciences",
             "Public Health"
         ],
-        "website": "http://www.i-med.ac.at/"
+        "website": "https://www.i-med.ac.at/"
     },
     {
         "id": 532,
@@ -10357,7 +10357,7 @@
             "Pharmacy & Pharmaceutical Sciences",
             "Psychology"
         ],
-        "website": "http://www.musc.edu/"
+        "website": "https://www.musc.edu/"
     },
     {
         "id": 533,
@@ -10375,7 +10375,7 @@
             "Veterinary Sciences",
             "Water Resources"
         ],
-        "website": "http://www.neau.edu.cn/"
+        "website": "https://www.neau.edu.cn/"
     },
     {
         "id": 534,
@@ -10394,7 +10394,7 @@
             "Statistics",
             "Water Resources"
         ],
-        "website": "http://www.nenu.edu.cn/"
+        "website": "https://www.nenu.edu.cn/"
     },
     {
         "id": 535,
@@ -10424,7 +10424,7 @@
             "Dentistry & Oral Sciences",
             "Earth Sciences"
         ],
-        "website": "http://www.okayama-u.ac.jp/index_e.html"
+        "website": "https://www.okayama-u.ac.jp/index_e.html"
     },
     {
         "id": 537,
@@ -10457,7 +10457,7 @@
             "Metallurgical Engineering",
             "Telecommunication Engineering"
         ],
-        "website": "http://www.upm.es/"
+        "website": "https://www.upm.es/"
     },
     {
         "id": 539,
@@ -10479,7 +10479,7 @@
             "Statistics",
             "Veterinary Sciences"
         ],
-        "website": "http://www.uc.cl/"
+        "website": "https://www.uc.cl/"
     },
     {
         "id": 540,
@@ -10497,7 +10497,7 @@
             "Materials Science & Engineering",
             "Nanoscience & Nanotechnology"
         ],
-        "website": "http://www.qust.edu.cn/"
+        "website": "https://www.qust.edu.cn/"
     },
     {
         "id": 541,
@@ -10513,7 +10513,7 @@
             "Materials Science & Engineering",
             "Mechanical Engineering"
         ],
-        "website": "http://www.rpi.edu/"
+        "website": "https://www.rpi.edu/"
     },
     {
         "id": 542,
@@ -10529,7 +10529,7 @@
             "Psychology",
             "Public Health"
         ],
-        "website": "http://www.rushu.rush.edu/"
+        "website": "https://www.rushu.rush.edu/"
     },
     {
         "id": 543,
@@ -10571,7 +10571,7 @@
             "Telecommunication Engineering",
             "Water Resources"
         ],
-        "website": "http://www.sejong.ac.kr/"
+        "website": "https://www.sejong.ac.kr/"
     },
     {
         "id": 545,
@@ -10588,7 +10588,7 @@
             "Food Science & Technology",
             "Veterinary Sciences"
         ],
-        "website": "http://english.sicau.edu.cn/"
+        "website": "https://english.sicau.edu.cn/"
     },
     {
         "id": 546,
@@ -10601,7 +10601,7 @@
             "Mathematics",
             "Pharmacy & Pharmaceutical Sciences"
         ],
-        "website": "http://english.spbu.ru/"
+        "website": "https://english.spbu.ru/"
     },
     {
         "id": 547,
@@ -10621,7 +10621,7 @@
             "Sociology",
             "Telecommunication Engineering"
         ],
-        "website": "http://www.uta.fi/"
+        "website": "https://www.uta.fi/"
     },
     {
         "id": 548,
@@ -10640,7 +10640,7 @@
             "Physics",
             "Robotic Science & Engineering"
         ],
-        "website": "http://www.tu-darmstadt.de/"
+        "website": "https://www.tu-darmstadt.de/"
     },
     {
         "id": 549,
@@ -10659,7 +10659,7 @@
             "Pharmacy & Pharmaceutical Sciences",
             "Public Health"
         ],
-        "website": "http://tums.ac.ir/"
+        "website": "https://tums.ac.ir/"
     },
     {
         "id": 550,
@@ -10680,7 +10680,7 @@
             "Sociology",
             "Veterinary Sciences"
         ],
-        "website": "http://www.texastech.edu/"
+        "website": "https://www.texastech.edu/"
     },
     {
         "id": 551,
@@ -10691,7 +10691,7 @@
         "subjects": [
             "Atmospheric Science"
         ],
-        "website": "http://www.ccny.cuny.edu/"
+        "website": "https://www.ccny.cuny.edu/"
     },
     {
         "id": 552,
@@ -10711,7 +10711,7 @@
             "Physics",
             "Psychology"
         ],
-        "website": "http://www.unm.edu/"
+        "website": "https://www.unm.edu/"
     },
     {
         "id": 553,
@@ -10729,7 +10729,7 @@
             "Remote Sensing",
             "Water Resources"
         ],
-        "website": "http://www.reading.ac.uk/"
+        "website": "https://www.reading.ac.uk/"
     },
     {
         "id": 554,
@@ -10744,7 +10744,7 @@
             "Pharmacy & Pharmaceutical Sciences",
             "Public Health"
         ],
-        "website": "http://www.utmb.edu/"
+        "website": "https://www.utmb.edu/"
     },
     {
         "id": 555,
@@ -10764,7 +10764,7 @@
             "Public Health",
             "Sociology"
         ],
-        "website": "http://tulane.edu/"
+        "website": "https://tulane.edu/"
     },
     {
         "id": 556,
@@ -10783,7 +10783,7 @@
             "Public Health",
             "Veterinary Sciences"
         ],
-        "website": "http://www.uit.no/"
+        "website": "https://www.uit.no/"
     },
     {
         "id": 557,
@@ -10802,7 +10802,7 @@
             "Public Health",
             "Sociology"
         ],
-        "website": "http://www.albany.edu/"
+        "website": "https://www.albany.edu/"
     },
     {
         "id": 558,
@@ -10821,7 +10821,7 @@
             "Telecommunication Engineering",
             "Veterinary Sciences"
         ],
-        "website": "http://www.ua.pt/"
+        "website": "https://www.ua.pt/"
     },
     {
         "id": 559,
@@ -10840,7 +10840,7 @@
             "Sociology",
             "Statistics"
         ],
-        "website": "http://www.bath.ac.uk/"
+        "website": "https://www.bath.ac.uk/"
     },
     {
         "id": 560,
@@ -10861,7 +10861,7 @@
             "Public Health",
             "Veterinary Sciences"
         ],
-        "website": "http://www.bg.ac.rs/"
+        "website": "https://www.bg.ac.rs/"
     },
     {
         "id": 561,
@@ -10881,7 +10881,7 @@
             "Psychology",
             "Statistics"
         ],
-        "website": "http://www.uni-bremen.de/en.html"
+        "website": "https://www.uni-bremen.de/en.html"
     },
     {
         "id": 562,
@@ -10900,7 +10900,7 @@
             "Psychology",
             "Sociology"
         ],
-        "website": "http://www.ucmerced.edu/"
+        "website": "https://www.ucmerced.edu/"
     },
     {
         "id": 563,
@@ -10934,7 +10934,7 @@
             "Mechanical Engineering",
             "Transportation Science & Technology"
         ],
-        "website": "http://www.canterbury.ac.nz/"
+        "website": "https://www.canterbury.ac.nz/"
     },
     {
         "id": 565,
@@ -10952,7 +10952,7 @@
             "Public Administration",
             "Transportation Science & Technology"
         ],
-        "website": "http://www.ucf.edu/"
+        "website": "https://www.ucf.edu/"
     },
     {
         "id": 566,
@@ -10972,7 +10972,7 @@
             "Veterinary Sciences",
             "Water Resources"
         ],
-        "website": "http://www.uchile.cl/"
+        "website": "https://www.uchile.cl/"
     },
     {
         "id": 567,
@@ -11009,7 +11009,7 @@
             "Nursing",
             "Public Health"
         ],
-        "website": "http://www.uef.fi/"
+        "website": "https://www.uef.fi/"
     },
     {
         "id": 569,
@@ -11027,7 +11027,7 @@
             "Statistics",
             "Telecommunication Engineering"
         ],
-        "website": "http://www.essex.ac.uk/"
+        "website": "https://www.essex.ac.uk/"
     },
     {
         "id": 570,
@@ -11041,7 +11041,7 @@
             "Human Biological Sciences",
             "Medical Technology"
         ],
-        "website": "http://www.uni-luebeck.de/"
+        "website": "https://www.uni-luebeck.de/"
     },
     {
         "id": 571,
@@ -11057,7 +11057,7 @@
             "Environmental Science & Engineering",
             "Oceanography"
         ],
-        "website": "http://www.umaine.edu/"
+        "website": "https://www.umaine.edu/"
     },
     {
         "id": 572,
@@ -11079,7 +11079,7 @@
             "Public Health",
             "Sociology"
         ],
-        "website": "http://www.umaryland.edu/"
+        "website": "https://www.umaryland.edu/"
     },
     {
         "id": 573,
@@ -11097,7 +11097,7 @@
             "Food Science & Technology",
             "Water Resources"
         ],
-        "website": "http://www.boku.ac.at/"
+        "website": "https://www.boku.ac.at/"
     },
     {
         "id": 574,
@@ -11113,7 +11113,7 @@
             "Metallurgical Engineering",
             "Public Health"
         ],
-        "website": "http://www.unr.edu/"
+        "website": "https://www.unr.edu/"
     },
     {
         "id": 575,
@@ -11132,7 +11132,7 @@
             "Metallurgical Engineering",
             "Sociology"
         ],
-        "website": "http://www.unt.edu/"
+        "website": "https://www.unt.edu/"
     },
     {
         "id": 576,
@@ -11167,7 +11167,7 @@
             "Psychology",
             "Sociology"
         ],
-        "website": "http://uoregon.edu/"
+        "website": "https://uoregon.edu/"
     },
     {
         "id": 578,
@@ -11187,7 +11187,7 @@
             "Pharmacy & Pharmaceutical Sciences",
             "Water Resources"
         ],
-        "website": "http://www.unipa.it/"
+        "website": "https://www.unipa.it/"
     },
     {
         "id": 579,
@@ -11205,7 +11205,7 @@
             "Physics",
             "Veterinary Sciences"
         ],
-        "website": "http://www.unipg.it/"
+        "website": "https://www.unipg.it/"
     },
     {
         "id": 580,
@@ -11243,7 +11243,7 @@
             "Medical Technology",
             "Physics"
         ],
-        "website": "http://www.uni-rostock.de/"
+        "website": "https://www.uni-rostock.de/"
     },
     {
         "id": 582,
@@ -11261,7 +11261,7 @@
             "Statistics",
             "Veterinary Sciences"
         ],
-        "website": "http://www.usc.es/"
+        "website": "https://www.usc.es/"
     },
     {
         "id": 583,
@@ -11297,7 +11297,7 @@
             "Materials Science & Engineering",
             "Nanoscience & Nanotechnology"
         ],
-        "website": "http://www.usc.edu.cn/"
+        "website": "https://www.usc.edu.cn/"
     },
     {
         "id": 585,
@@ -11312,7 +11312,7 @@
             "Human Biological Sciences",
             "Pharmacy & Pharmaceutical Sciences"
         ],
-        "website": "http://www.u-szeged.hu/"
+        "website": "https://www.u-szeged.hu/"
     },
     {
         "id": 586,
@@ -11365,7 +11365,7 @@
             "Pharmacy & Pharmaceutical Sciences",
             "Psychology"
         ],
-        "website": "http://www.utoledo.edu/"
+        "website": "https://www.utoledo.edu/"
     },
     {
         "id": 589,
@@ -11385,7 +11385,7 @@
             "Robotic Science & Engineering",
             "Water Resources"
         ],
-        "website": "http://www.utwente.nl/"
+        "website": "https://www.utwente.nl/"
     },
     {
         "id": 590,
@@ -11403,7 +11403,7 @@
             "Psychology",
             "Sociology"
         ],
-        "website": "http://www.usu.edu/"
+        "website": "https://www.usu.edu/"
     },
     {
         "id": 591,
@@ -11456,7 +11456,7 @@
             "Sociology",
             "Statistics"
         ],
-        "website": "http://www.wfu.edu/"
+        "website": "https://www.wfu.edu/"
     },
     {
         "id": 594,
@@ -11475,7 +11475,7 @@
             "Metallurgical Engineering",
             "Nanoscience & Nanotechnology"
         ],
-        "website": "http://www.wzu.edu.cn/"
+        "website": "https://www.wzu.edu.cn/"
     },
     {
         "id": 595,
@@ -11493,7 +11493,7 @@
             "Remote Sensing",
             "Water Resources"
         ],
-        "website": "http://www.xaut.edu.cn/"
+        "website": "https://www.xaut.edu.cn/"
     },
     {
         "id": 596,
@@ -11517,7 +11517,7 @@
             "Pharmacy & Pharmaceutical Sciences",
             "Telecommunication Engineering"
         ],
-        "website": "http://www.yu.ac.kr/"
+        "website": "https://www.yu.ac.kr/"
     },
     {
         "id": 597,
@@ -11536,7 +11536,7 @@
             "Sociology",
             "Telecommunication Engineering"
         ],
-        "website": "http://www.yorku.ca/"
+        "website": "https://www.yorku.ca/"
     },
     {
         "id": 598,
@@ -11550,7 +11550,7 @@
             "Nursing",
             "Pharmacy & Pharmaceutical Sciences"
         ],
-        "website": "http://www.zcmu.edu.cn/"
+        "website": "https://www.zcmu.edu.cn/"
     },
     {
         "id": 599,
@@ -11572,7 +11572,7 @@
             "Nanoscience & Nanotechnology",
             "Water Resources"
         ],
-        "website": "http://www.zjnu.edu.cn/"
+        "website": "https://www.zjnu.edu.cn/"
     },
     {
         "id": 600,
@@ -11591,7 +11591,7 @@
             "Nanoscience & Nanotechnology",
             "Textile Science & Engineering"
         ],
-        "website": "http://www.zstu.edu.cn/"
+        "website": "https://www.zstu.edu.cn/"
     },
     {
         "id": 601,
@@ -11626,7 +11626,7 @@
             "Pharmacy & Pharmaceutical Sciences",
             "Veterinary Sciences"
         ],
-        "website": "http://www.alexu.edu.eg/"
+        "website": "https://www.alexu.edu.eg/"
     },
     {
         "id": 603,
@@ -11654,7 +11654,7 @@
             "Instruments Science & Technology",
             "Veterinary Sciences"
         ],
-        "website": "http://eng.ahau.edu.cn/"
+        "website": "https://eng.ahau.edu.cn/"
     },
     {
         "id": 605,
@@ -11675,7 +11675,7 @@
             "Telecommunication Engineering",
             "Veterinary Sciences"
         ],
-        "website": "http://www.auth.gr/"
+        "website": "https://www.auth.gr/"
     },
     {
         "id": 606,
@@ -11694,7 +11694,7 @@
             "Psychology",
             "Sociology"
         ],
-        "website": "http://www.baylor.edu/"
+        "website": "https://www.baylor.edu/"
     },
     {
         "id": 607,
@@ -11713,7 +11713,7 @@
             "Remote Sensing",
             "Water Resources"
         ],
-        "website": "http://www.bjfu.edu.cn/"
+        "website": "https://www.bjfu.edu.cn/"
     },
     {
         "id": 608,
@@ -11731,7 +11731,7 @@
             "Telecommunication Engineering",
             "Transportation Science & Technology"
         ],
-        "website": "http://www.bupt.edu.cn/"
+        "website": "https://www.bupt.edu.cn/"
     },
     {
         "id": 609,
@@ -11765,7 +11765,7 @@
             "Psychology",
             "Sociology"
         ],
-        "website": "http://www.byu.edu/"
+        "website": "https://www.byu.edu/"
     },
     {
         "id": 611,
@@ -11783,7 +11783,7 @@
             "Remote Sensing",
             "Water Resources"
         ],
-        "website": "http://www.cdut.edu.cn/"
+        "website": "https://www.cdut.edu.cn/"
     },
     {
         "id": 612,
@@ -11795,7 +11795,7 @@
             "Atmospheric Science",
             "Earth Sciences"
         ],
-        "website": "http://www.chiba-u.ac.jp/e/"
+        "website": "https://www.chiba-u.ac.jp/e/"
     },
     {
         "id": 613,
@@ -11814,7 +11814,7 @@
             "Public Health",
             "Telecommunication Engineering"
         ],
-        "website": "http://english.cmu.edu.tw/"
+        "website": "https://english.cmu.edu.tw/"
     },
     {
         "id": 614,
@@ -11831,7 +11831,7 @@
             "Nanoscience & Nanotechnology",
             "Pharmacy & Pharmaceutical Sciences"
         ],
-        "website": "http://www.cpu.edu.cn/"
+        "website": "https://www.cpu.edu.cn/"
     },
     {
         "id": 615,
@@ -11870,7 +11870,7 @@
             "Metallurgical Engineering",
             "Veterinary Sciences"
         ],
-        "website": "http://www.chula.ac.th/"
+        "website": "https://www.chula.ac.th/"
     },
     {
         "id": 617,
@@ -11890,7 +11890,7 @@
             "Pharmacy & Pharmaceutical Sciences",
             "Veterinary Sciences"
         ],
-        "website": "http://neweng.cau.ac.kr/"
+        "website": "https://neweng.cau.ac.kr/"
     },
     {
         "id": 618,
@@ -11904,7 +11904,7 @@
             "Human Biological Sciences",
             "Veterinary Sciences"
         ],
-        "website": "http://www.cbnu.ac.kr/site/english/main.do"
+        "website": "https://www.cbnu.ac.kr/site/english/main.do"
     },
     {
         "id": 619,
@@ -11943,7 +11943,7 @@
             "Mining & Mineral Engineering",
             "Water Resources"
         ],
-        "website": "http://www.mines.edu/"
+        "website": "https://www.mines.edu/"
     },
     {
         "id": 621,
@@ -11961,7 +11961,7 @@
             "Energy Science & Engineering",
             "Telecommunication Engineering"
         ],
-        "website": "http://www.concordia.ca/"
+        "website": "https://www.concordia.ca/"
     },
     {
         "id": 622,
@@ -11992,7 +11992,7 @@
             "Public Administration",
             "Sociology"
         ],
-        "website": "http://www.georgetown.edu/"
+        "website": "https://www.georgetown.edu/"
     },
     {
         "id": 624,
@@ -12011,7 +12011,7 @@
             "Public Administration",
             "Sociology"
         ],
-        "website": "http://www.gsu.edu/"
+        "website": "https://www.gsu.edu/"
     },
     {
         "id": 625,
@@ -12029,7 +12029,7 @@
             "Mechanical Engineering",
             "Metallurgical Engineering"
         ],
-        "website": "http://www.tugraz.at/"
+        "website": "https://www.tugraz.at/"
     },
     {
         "id": 626,
@@ -12044,7 +12044,7 @@
             "Instruments Science & Technology",
             "Nursing"
         ],
-        "website": "http://www.hacettepe.edu.tr/"
+        "website": "https://www.hacettepe.edu.tr/"
     },
     {
         "id": 627,
@@ -12063,7 +12063,7 @@
             "Nanoscience & Nanotechnology",
             "Nursing"
         ],
-        "website": "http://www.hznu.edu.cn/"
+        "website": "https://www.hznu.edu.cn/"
     },
     {
         "id": 628,
@@ -12077,7 +12077,7 @@
             "Nanoscience & Nanotechnology",
             "Pharmacy & Pharmaceutical Sciences"
         ],
-        "website": "http://www.hrbmu.edu.cn/"
+        "website": "https://www.hrbmu.edu.cn/"
     },
     {
         "id": 629,
@@ -12092,7 +12092,7 @@
             "Materials Science & Engineering",
             "Nanoscience & Nanotechnology"
         ],
-        "website": "http://www.hlju.edu.cn/"
+        "website": "https://www.hlju.edu.cn/"
     },
     {
         "id": 630,
@@ -12106,7 +12106,7 @@
             "Metallurgical Engineering",
             "Veterinary Sciences"
         ],
-        "website": "http://www.haust.edu.cn/"
+        "website": "https://www.haust.edu.cn/"
     },
     {
         "id": 631,
@@ -12121,7 +12121,7 @@
             "Food Science & Technology",
             "Instruments Science & Technology"
         ],
-        "website": "http://www.haut.edu.cn/"
+        "website": "https://www.haut.edu.cn/"
     },
     {
         "id": 632,
@@ -12147,7 +12147,7 @@
             "Telecommunication Engineering",
             "Transportation Science & Technology"
         ],
-        "website": "http://www.hkbu.edu.hk/"
+        "website": "https://www.hkbu.edu.hk/"
     },
     {
         "id": 633,
@@ -12167,7 +12167,7 @@
             "Physics",
             "Veterinary Sciences"
         ],
-        "website": "http://www.hunnu.edu.cn/"
+        "website": "https://www.hunnu.edu.cn/"
     },
     {
         "id": 634,
@@ -12178,7 +12178,7 @@
         "subjects": [
             "Physics"
         ],
-        "website": "http://www.istanbul.edu.tr/"
+        "website": "https://www.istanbul.edu.tr/"
     },
     {
         "id": 635,
@@ -12196,7 +12196,7 @@
             "Veterinary Sciences",
             "Water Resources"
         ],
-        "website": "http://www.ksu.edu/"
+        "website": "https://www.ksu.edu/"
     },
     {
         "id": 636,
@@ -12234,7 +12234,7 @@
             "Telecommunication Engineering",
             "Water Resources"
         ],
-        "website": "http://www.kfupm.edu.sa/"
+        "website": "https://www.kfupm.edu.sa/"
     },
     {
         "id": 638,
@@ -12252,7 +12252,7 @@
             "Management",
             "Sociology"
         ],
-        "website": "http://www.ln.edu.hk/"
+        "website": "https://www.ln.edu.hk/"
     },
     {
         "id": 639,
@@ -12272,7 +12272,7 @@
             "Telecommunication Engineering",
             "Transportation Science & Technology"
         ],
-        "website": "http://www.lboro.ac.uk/"
+        "website": "https://www.lboro.ac.uk/"
     },
     {
         "id": 640,
@@ -12291,7 +12291,7 @@
             "Metallurgical Engineering",
             "Mining & Mineral Engineering"
         ],
-        "website": "http://www.ltu.se/"
+        "website": "https://www.ltu.se/"
     },
     {
         "id": 641,
@@ -12310,7 +12310,7 @@
             "Telecommunication Engineering",
             "Transportation Science & Technology"
         ],
-        "website": "http://www.must.edu.mo/"
+        "website": "https://www.must.edu.mo/"
     },
     {
         "id": 642,
@@ -12328,7 +12328,7 @@
             "Veterinary Sciences",
             "Water Resources"
         ],
-        "website": "http://www.mans.edu.eg/"
+        "website": "https://www.mans.edu.eg/"
     },
     {
         "id": 643,
@@ -12366,7 +12366,7 @@
             "Medical Technology",
             "Oceanography"
         ],
-        "website": "http://www.univ-nantes.fr/"
+        "website": "https://www.univ-nantes.fr/"
     },
     {
         "id": 645,
@@ -12378,7 +12378,7 @@
             "Food Science & Technology",
             "Physics"
         ],
-        "website": "http://www.ipn.mx/"
+        "website": "https://www.ipn.mx/"
     },
     {
         "id": 646,
@@ -12472,7 +12472,7 @@
             "Psychology",
             "Public Health"
         ],
-        "website": "http://www.slu.edu/"
+        "website": "https://www.slu.edu/"
     },
     {
         "id": 651,
@@ -12491,7 +12491,7 @@
             "Electrical & Electronic Engineering",
             "Psychology"
         ],
-        "website": "http://www.sdsu.edu/"
+        "website": "https://www.sdsu.edu/"
     },
     {
         "id": 652,
@@ -12510,7 +12510,7 @@
             "Telecommunication Engineering",
             "Veterinary Sciences"
         ],
-        "website": "http://www.sdnu.edu.cn/"
+        "website": "https://www.sdnu.edu.cn/"
     },
     {
         "id": 653,
@@ -12531,7 +12531,7 @@
             "Mining & Mineral Engineering",
             "Remote Sensing"
         ],
-        "website": "http://www.sdust.edu.cn/"
+        "website": "https://www.sdust.edu.cn/"
     },
     {
         "id": 654,
@@ -12547,7 +12547,7 @@
             "Nanoscience & Nanotechnology",
             "Psychology"
         ],
-        "website": "http://www.shnu.edu.cn/"
+        "website": "https://www.shnu.edu.cn/"
     },
     {
         "id": 655,
@@ -12564,7 +12564,7 @@
             "Oceanography",
             "Veterinary Sciences"
         ],
-        "website": "http://www.shou.edu.cn/"
+        "website": "https://www.shou.edu.cn/"
     },
     {
         "id": 656,
@@ -12592,7 +12592,7 @@
             "Nursing",
             "Pharmacy & Pharmaceutical Sciences"
         ],
-        "website": "http://www.sxmu.edu.cn/"
+        "website": "https://www.sxmu.edu.cn/"
     },
     {
         "id": 658,
@@ -12605,7 +12605,7 @@
             "Nursing",
             "Pharmacy & Pharmaceutical Sciences"
         ],
-        "website": "http://www.scmu.edu.cn/"
+        "website": "https://www.scmu.edu.cn/"
     },
     {
         "id": 659,
@@ -12623,7 +12623,7 @@
             "Nanoscience & Nanotechnology",
             "Water Resources"
         ],
-        "website": "http://www.usts.edu.cn/"
+        "website": "https://www.usts.edu.cn/"
     },
     {
         "id": 660,
@@ -12643,7 +12643,7 @@
             "Psychology",
             "Statistics"
         ],
-        "website": "http://www.uni-dortmund.de/"
+        "website": "https://www.uni-dortmund.de/"
     },
     {
         "id": 661,
@@ -12679,7 +12679,7 @@
             "Medical Technology",
             "Pharmacy & Pharmaceutical Sciences"
         ],
-        "website": "http://www.tju.edu/"
+        "website": "https://www.tju.edu/"
     },
     {
         "id": 663,
@@ -12716,7 +12716,7 @@
             "Materials Science & Engineering",
             "Nanoscience & Nanotechnology"
         ],
-        "website": "http://www.tjut.edu.cn/"
+        "website": "https://www.tjut.edu.cn/"
     },
     {
         "id": 665,
@@ -12727,7 +12727,7 @@
         "subjects": [
             "Chemistry"
         ],
-        "website": "http://www.tus.ac.jp/en/"
+        "website": "https://www.tus.ac.jp/en/"
     },
     {
         "id": 666,
@@ -12746,7 +12746,7 @@
             "Public Health",
             "Statistics"
         ],
-        "website": "http://www.umu.se/"
+        "website": "https://www.umu.se/"
     },
     {
         "id": 667,
@@ -12786,7 +12786,7 @@
             "Medical Technology",
             "Statistics"
         ],
-        "website": "http://www.usi.ch/en"
+        "website": "https://www.usi.ch/en"
     },
     {
         "id": 669,
@@ -12804,7 +12804,7 @@
             "Remote Sensing",
             "Veterinary Sciences"
         ],
-        "website": "http://www.uark.edu/"
+        "website": "https://www.uark.edu/"
     },
     {
         "id": 670,
@@ -12846,7 +12846,7 @@
             "Physics",
             "Public Health"
         ],
-        "website": "http://du.ac.in/"
+        "website": "https://du.ac.in/"
     },
     {
         "id": 673,
@@ -12862,7 +12862,7 @@
             "Pharmacy & Pharmaceutical Sciences",
             "Physics"
         ],
-        "website": "http://www.unife.it/"
+        "website": "https://www.unife.it/"
     },
     {
         "id": 674,
@@ -12880,7 +12880,7 @@
             "Mechanical Engineering",
             "Nursing"
         ],
-        "website": "http://www.nuigalway.ie/"
+        "website": "https://www.nuigalway.ie/"
     },
     {
         "id": 675,
@@ -12898,7 +12898,7 @@
             "Public Administration",
             "Sociology"
         ],
-        "website": "http://www.haifa.ac.il/"
+        "website": "https://www.haifa.ac.il/"
     },
     {
         "id": 676,
@@ -12909,7 +12909,7 @@
         "subjects": [
             "Nursing"
         ],
-        "website": "http://www.sbu.edu.tr/"
+        "website": "https://www.sbu.edu.tr/"
     },
     {
         "id": 677,
@@ -12925,7 +12925,7 @@
             "Public Health",
             "Remote Sensing"
         ],
-        "website": "http://www.hi.is/en/introduction"
+        "website": "https://www.hi.is/en/introduction"
     },
     {
         "id": 678,
@@ -12960,7 +12960,7 @@
             "Physics",
             "Psychology"
         ],
-        "website": "http://www.jyu.fi/"
+        "website": "https://www.jyu.fi/"
     },
     {
         "id": 680,
@@ -12978,7 +12978,7 @@
             "Mathematics",
             "Public Health"
         ],
-        "website": "http://www.ukzn.ac.za/"
+        "website": "https://www.ukzn.ac.za/"
     },
     {
         "id": 681,
@@ -12998,7 +12998,7 @@
             "Sociology",
             "Veterinary Sciences"
         ],
-        "website": "http://www.uni-lj.si/"
+        "website": "https://www.uni-lj.si/"
     },
     {
         "id": 682,
@@ -13018,7 +13018,7 @@
             "Psychology",
             "Sociology"
         ],
-        "website": "http://www.louisville.edu/"
+        "website": "https://www.louisville.edu/"
     },
     {
         "id": 683,
@@ -13063,7 +13063,7 @@
             "Metallurgical Engineering",
             "Public Health"
         ],
-        "website": "http://www.um.edu.my/"
+        "website": "https://www.um.edu.my/"
     },
     {
         "id": 685,
@@ -13081,7 +13081,7 @@
             "Sociology",
             "Telecommunication Engineering"
         ],
-        "website": "http://www.umbc.edu/"
+        "website": "https://www.umbc.edu/"
     },
     {
         "id": 686,
@@ -13099,7 +13099,7 @@
             "Oceanography",
             "Sociology"
         ],
-        "website": "http://www.unh.edu/"
+        "website": "https://www.unh.edu/"
     },
     {
         "id": 687,
@@ -13138,7 +13138,7 @@
             "Nursing",
             "Oceanography"
         ],
-        "website": "http://www.plymouth.ac.uk/"
+        "website": "https://www.plymouth.ac.uk/"
     },
     {
         "id": 689,
@@ -13155,7 +13155,7 @@
             "Medical Technology",
             "Remote Sensing"
         ],
-        "website": "http://www.usherbrooke.ca/"
+        "website": "https://www.usherbrooke.ca/"
     },
     {
         "id": 690,
@@ -13170,7 +13170,7 @@
             "Mathematics",
             "Physics"
         ],
-        "website": "http://www.units.it/"
+        "website": "https://www.units.it/"
     },
     {
         "id": 691,
@@ -13188,7 +13188,7 @@
             "Pharmacy & Pharmaceutical Sciences",
             "Psychology"
         ],
-        "website": "http://www.uvm.edu/"
+        "website": "https://www.uvm.edu/"
     },
     {
         "id": 692,
@@ -13205,7 +13205,7 @@
             "Psychology",
             "Public Health"
         ],
-        "website": "http://www.univr.it/"
+        "website": "https://www.univr.it/"
     },
     {
         "id": 693,
@@ -13238,7 +13238,7 @@
             "Economics",
             "Education"
         ],
-        "website": "http://www.uwyo.edu/"
+        "website": "https://www.uwyo.edu/"
     },
     {
         "id": 695,
@@ -13256,7 +13256,7 @@
             "Medical Technology",
             "Veterinary Sciences"
         ],
-        "website": "http://www.unizg.hr/homepage/"
+        "website": "https://www.unizg.hr/homepage/"
     },
     {
         "id": 696,
@@ -13273,7 +13273,7 @@
             "Metallurgical Engineering",
             "Textile Science & Engineering"
         ],
-        "website": "http://www.vit.ac.in/"
+        "website": "https://www.vit.ac.in/"
     },
     {
         "id": 697,
@@ -13293,7 +13293,7 @@
             "Psychology",
             "Telecommunication Engineering"
         ],
-        "website": "http://www.waseda.jp/top/index-e.html"
+        "website": "https://www.waseda.jp/top/index-e.html"
     },
     {
         "id": 698,
@@ -13311,7 +13311,7 @@
             "Nanoscience & Nanotechnology",
             "Remote Sensing"
         ],
-        "website": "http://www.wit.edu.cn/"
+        "website": "https://www.wit.edu.cn/"
     },
     {
         "id": 699,
@@ -13332,7 +13332,7 @@
             "Textile Science & Engineering",
             "Water Resources"
         ],
-        "website": "http://www.xju.edu.cn/"
+        "website": "https://www.xju.edu.cn/"
     },
     {
         "id": 700,
@@ -13359,7 +13359,7 @@
             "Public Health",
             "Veterinary Sciences"
         ],
-        "website": "http://www.aau.edu.et/"
+        "website": "https://www.aau.edu.et/"
     },
     {
         "id": 702,
@@ -13393,7 +13393,7 @@
             "Pharmacy & Pharmaceutical Sciences",
             "Public Health"
         ],
-        "website": "http://www.asu.edu.eg/"
+        "website": "https://www.asu.edu.eg/"
     },
     {
         "id": 704,
@@ -13431,7 +13431,7 @@
             "Metallurgical Engineering",
             "Nanoscience & Nanotechnology"
         ],
-        "website": "http://www.ahut.edu.cn/"
+        "website": "https://www.ahut.edu.cn/"
     },
     {
         "id": 706,
@@ -13445,7 +13445,7 @@
             "Education",
             "Veterinary Sciences"
         ],
-        "website": "http://www.ankara.edu.tr/"
+        "website": "https://www.ankara.edu.tr/"
     },
     {
         "id": 707,
@@ -13458,7 +13458,7 @@
             "Dentistry & Oral Sciences",
             "Pharmacy & Pharmaceutical Sciences"
         ],
-        "website": "http://augusta.edu/"
+        "website": "https://augusta.edu/"
     },
     {
         "id": 708,
@@ -13476,7 +13476,7 @@
             "Metallurgical Engineering",
             "Telecommunication Engineering"
         ],
-        "website": "http://www.brunel.ac.uk/"
+        "website": "https://www.brunel.ac.uk/"
     },
     {
         "id": 709,
@@ -13524,7 +13524,7 @@
             "Pharmacy & Pharmaceutical Sciences",
             "Veterinary Sciences"
         ],
-        "website": "http://www.cmu.ac.th/"
+        "website": "https://www.cmu.ac.th/"
     },
     {
         "id": 712,
@@ -13542,7 +13542,7 @@
             "Telecommunication Engineering",
             "Transportation Science & Technology"
         ],
-        "website": "http://www.cqupt.edu.cn/"
+        "website": "https://www.cqupt.edu.cn/"
     },
     {
         "id": 713,
@@ -13563,7 +13563,7 @@
             "Pharmacy & Pharmaceutical Sciences",
             "Veterinary Sciences"
         ],
-        "website": "http://www.chungnam.ac.kr/"
+        "website": "https://www.chungnam.ac.kr/"
     },
     {
         "id": 714,
@@ -13582,7 +13582,7 @@
             "Public Administration",
             "Sociology"
         ],
-        "website": "http://www.cbs.dk/"
+        "website": "https://www.cbs.dk/"
     },
     {
         "id": 715,
@@ -13601,7 +13601,7 @@
             "Telecommunication Engineering",
             "Transportation Science & Technology"
         ],
-        "website": "http://www.dlmu.edu.cn/"
+        "website": "https://www.dlmu.edu.cn/"
     },
     {
         "id": 716,
@@ -13615,7 +13615,7 @@
             "Chemistry",
             "Food Science & Technology"
         ],
-        "website": "http://www.dlpu.edu.cn/"
+        "website": "https://www.dlpu.edu.cn/"
     },
     {
         "id": 717,
@@ -13634,7 +13634,7 @@
             "Pharmacy & Pharmaceutical Sciences",
             "Sociology"
         ],
-        "website": "http://www.ewha.ac.kr/ewhaen/index.do"
+        "website": "https://www.ewha.ac.kr/ewhaen/index.do"
     },
     {
         "id": 718,
@@ -13650,7 +13650,7 @@
             "Human Biological Sciences",
             "Mechanical Engineering"
         ],
-        "website": "http://www.ufsc.br/"
+        "website": "https://www.ufsc.br/"
     },
     {
         "id": 719,
@@ -13683,7 +13683,7 @@
             "Psychology",
             "Sociology"
         ],
-        "website": "http://www.fau.edu/"
+        "website": "https://www.fau.edu/"
     },
     {
         "id": 721,
@@ -13703,7 +13703,7 @@
             "Public Health",
             "Sociology"
         ],
-        "website": "http://www.fiu.edu/"
+        "website": "https://www.fiu.edu/"
     },
     {
         "id": 722,
@@ -13738,7 +13738,7 @@
             "Nanoscience & Nanotechnology",
             "Pharmacy & Pharmaceutical Sciences"
         ],
-        "website": "http://www.gxmu.edu.cn/"
+        "website": "https://www.gxmu.edu.cn/"
     },
     {
         "id": 724,
@@ -13770,7 +13770,7 @@
             "Nanoscience & Nanotechnology",
             "Veterinary Sciences"
         ],
-        "website": "http://www.gnu.ac.kr/"
+        "website": "https://www.gnu.ac.kr/"
     },
     {
         "id": 726,
@@ -13783,7 +13783,7 @@
             "Instruments Science & Technology",
             "Telecommunication Engineering"
         ],
-        "website": "http://www.zucc.edu.cn/"
+        "website": "https://www.zucc.edu.cn/"
     },
     {
         "id": 727,
@@ -13796,7 +13796,7 @@
             "Public Health",
             "Statistics"
         ],
-        "website": "http://www.uhasselt.be/en"
+        "website": "https://www.uhasselt.be/en"
     },
     {
         "id": 728,
@@ -13808,7 +13808,7 @@
             "Pharmacy & Pharmaceutical Sciences",
             "Public Health"
         ],
-        "website": "http://www.hebmu.edu.cn/"
+        "website": "https://www.hebmu.edu.cn/"
     },
     {
         "id": 729,
@@ -13848,7 +13848,7 @@
             "Statistics",
             "Telecommunication Engineering"
         ],
-        "website": "http://www.hw.ac.uk/"
+        "website": "https://www.hw.ac.uk/"
     },
     {
         "id": 731,
@@ -13859,7 +13859,7 @@
         "subjects": [
             "Physics"
         ],
-        "website": "http://www.hbni.ac.in/"
+        "website": "https://www.hbni.ac.in/"
     },
     {
         "id": 732,
@@ -13875,7 +13875,7 @@
             "Food Science & Technology",
             "Veterinary Sciences"
         ],
-        "website": "http://www.hunau.edu.cn/"
+        "website": "https://www.hunau.edu.cn/"
     },
     {
         "id": 733,
@@ -13894,7 +13894,7 @@
             "Metallurgical Engineering",
             "Physics"
         ],
-        "website": "http://www.iitm.ac.in/"
+        "website": "https://www.iitm.ac.in/"
     },
     {
         "id": 734,
@@ -13912,7 +13912,7 @@
             "Nanoscience & Nanotechnology",
             "Veterinary Sciences"
         ],
-        "website": "http://www.jbnu.ac.kr/eng/"
+        "website": "https://www.jbnu.ac.kr/eng/"
     },
     {
         "id": 735,
@@ -13925,7 +13925,7 @@
             "Food Science & Technology",
             "Veterinary Sciences"
         ],
-        "website": "http://www.jlau.edu.cn/"
+        "website": "https://www.jlau.edu.cn/"
     },
     {
         "id": 736,
@@ -13941,7 +13941,7 @@
             "Mathematics",
             "Psychology"
         ],
-        "website": "http://www.kent.edu/"
+        "website": "https://www.kent.edu/"
     },
     {
         "id": 737,
@@ -13984,7 +13984,7 @@
             "Psychology",
             "Telecommunication Engineering"
         ],
-        "website": "http://www.ku.edu.tr/en"
+        "website": "https://www.ku.edu.tr/en"
     },
     {
         "id": 740,
@@ -13997,7 +13997,7 @@
             "Dentistry & Oral Sciences",
             "Human Biological Sciences"
         ],
-        "website": "http://www.kmmc.cn/"
+        "website": "https://www.kmmc.cn/"
     },
     {
         "id": 741,
@@ -14025,7 +14025,7 @@
             "Food Science & Technology",
             "Mechanical Engineering"
         ],
-        "website": "http://www.univpm.it/"
+        "website": "https://www.univpm.it/"
     },
     {
         "id": 743,
@@ -14044,7 +14044,7 @@
             "Telecommunication Engineering",
             "Transportation Science & Technology"
         ],
-        "website": "http://www.mun.ca/"
+        "website": "https://www.mun.ca/"
     },
     {
         "id": 744,
@@ -14055,7 +14055,7 @@
         "subjects": [
             "Physics"
         ],
-        "website": "http://mipt.ru/"
+        "website": "https://mipt.ru/"
     },
     {
         "id": 745,
@@ -14071,7 +14071,7 @@
             "Pharmacy & Pharmaceutical Sciences",
             "Veterinary Sciences"
         ],
-        "website": "http://www.nchu.edu.tw/"
+        "website": "https://www.nchu.edu.tw/"
     },
     {
         "id": 746,
@@ -14120,7 +14120,7 @@
             "Nanoscience & Nanotechnology",
             "Pharmacy & Pharmaceutical Sciences"
         ],
-        "website": "http://www.smmu.edu.cn/"
+        "website": "https://www.smmu.edu.cn/"
     },
     {
         "id": 749,
@@ -14133,7 +14133,7 @@
             "Environmental Science & Engineering",
             "Water Resources"
         ],
-        "website": "http://www.ncwu.edu.cn/"
+        "website": "https://www.ncwu.edu.cn/"
     },
     {
         "id": 750,
@@ -14171,7 +14171,7 @@
             "Metallurgical Engineering",
             "Public Health"
         ],
-        "website": "http://www.unl.pt/"
+        "website": "https://www.unl.pt/"
     },
     {
         "id": 752,
@@ -14189,7 +14189,7 @@
             "Sociology",
             "Veterinary Sciences"
         ],
-        "website": "http://www.okstate.edu/"
+        "website": "https://www.okstate.edu/"
     },
     {
         "id": 753,
@@ -14206,7 +14206,7 @@
             "Oceanography",
             "Psychology"
         ],
-        "website": "http://www.odu.edu/"
+        "website": "https://www.odu.edu/"
     },
     {
         "id": 754,
@@ -14243,7 +14243,7 @@
             "Remote Sensing",
             "Telecommunication Engineering"
         ],
-        "website": "http://www.upc.edu/"
+        "website": "https://www.upc.edu/"
     },
     {
         "id": 756,
@@ -14264,7 +14264,7 @@
             "Mechanical Engineering",
             "Telecommunication Engineering"
         ],
-        "website": "http://www.polito.it/"
+        "website": "https://www.polito.it/"
     },
     {
         "id": 757,
@@ -14313,7 +14313,7 @@
             "Food Science & Technology",
             "Veterinary Sciences"
         ],
-        "website": "http://www.qau.edu.cn/"
+        "website": "https://www.qau.edu.cn/"
     },
     {
         "id": 760,
@@ -14325,7 +14325,7 @@
             "Mathematics",
             "Physics"
         ],
-        "website": "http://www.sns.it/"
+        "website": "https://www.sns.it/"
     },
     {
         "id": 761,
@@ -14342,7 +14342,7 @@
             "Pharmacy & Pharmaceutical Sciences",
             "Public Health"
         ],
-        "website": "http://semmelweis.hu/"
+        "website": "https://semmelweis.hu/"
     },
     {
         "id": 762,
@@ -14361,7 +14361,7 @@
             "Mechanical Engineering",
             "Veterinary Sciences"
         ],
-        "website": "http://www.stu.edu.cn/"
+        "website": "https://www.stu.edu.cn/"
     },
     {
         "id": 763,
@@ -14374,7 +14374,7 @@
             "Chemistry",
             "Pharmacy & Pharmaceutical Sciences"
         ],
-        "website": "http://www.syphu.edu.cn/"
+        "website": "https://www.syphu.edu.cn/"
     },
     {
         "id": 764,
@@ -14385,7 +14385,7 @@
         "subjects": [
             "Chemistry"
         ],
-        "website": "http://www.shinshu-u.ac.jp/english/"
+        "website": "https://www.shinshu-u.ac.jp/english/"
     },
     {
         "id": 765,
@@ -14403,7 +14403,7 @@
             "Metallurgical Engineering",
             "Mining & Mineral Engineering"
         ],
-        "website": "http://www.swpu.edu.cn/"
+        "website": "https://www.swpu.edu.cn/"
     },
     {
         "id": 766,
@@ -14418,7 +14418,7 @@
             "Materials Science & Engineering",
             "Nanoscience & Nanotechnology"
         ],
-        "website": "http://www.swust.edu.cn/"
+        "website": "https://www.swust.edu.cn/"
     },
     {
         "id": 767,
@@ -14436,7 +14436,7 @@
             "Mathematics",
             "Statistics"
         ],
-        "website": "http://www.swufe.edu.cn/"
+        "website": "https://www.swufe.edu.cn/"
     },
     {
         "id": 768,
@@ -14450,7 +14450,7 @@
             "Finance",
             "Management"
         ],
-        "website": "http://www.hhs.se/"
+        "website": "https://www.hhs.se/"
     },
     {
         "id": 769,
@@ -14461,7 +14461,7 @@
         "subjects": [
             "Public Health"
         ],
-        "website": "http://www.downstate.edu/"
+        "website": "https://www.downstate.edu/"
     },
     {
         "id": 770,
@@ -14494,7 +14494,7 @@
             "Electrical & Electronic Engineering",
             "Telecommunication Engineering"
         ],
-        "website": "http://www.tu-braunschweig.de/"
+        "website": "https://www.tu-braunschweig.de/"
     },
     {
         "id": 772,
@@ -14524,7 +14524,7 @@
             "Nursing",
             "Water Resources"
         ],
-        "website": "http://www.ua.edu/"
+        "website": "https://www.ua.edu/"
     },
     {
         "id": 774,
@@ -14537,7 +14537,7 @@
             "Earth Sciences",
             "Mathematics"
         ],
-        "website": "http://www.univ-angers.fr/"
+        "website": "https://www.univ-angers.fr/"
     },
     {
         "id": 775,
@@ -14553,7 +14553,7 @@
             "Medical Technology",
             "Physics"
         ],
-        "website": "http://en.u-bourgogne.fr/"
+        "website": "https://en.u-bourgogne.fr/"
     },
     {
         "id": 776,
@@ -14568,7 +14568,7 @@
             "Telecommunication Engineering",
             "Water Resources"
         ],
-        "website": "http://www.unical.it/"
+        "website": "https://www.unical.it/"
     },
     {
         "id": 777,
@@ -14584,7 +14584,7 @@
             "Remote Sensing",
             "Veterinary Sciences"
         ],
-        "website": "http://www.unex.es/"
+        "website": "https://www.unex.es/"
     },
     {
         "id": 778,
@@ -14620,7 +14620,7 @@
             "Veterinary Sciences",
             "Water Resources"
         ],
-        "website": "http://www.uoguelph.ca/"
+        "website": "https://www.uoguelph.ca/"
     },
     {
         "id": 780,
@@ -14637,7 +14637,7 @@
             "Management",
             "Public Health"
         ],
-        "website": "http://www.uni-hohenheim.de/"
+        "website": "https://www.uni-hohenheim.de/"
     },
     {
         "id": 781,
@@ -14666,7 +14666,7 @@
             "Education",
             "Physics"
         ],
-        "website": "http://www.ull.es/"
+        "website": "https://www.ull.es/"
     },
     {
         "id": 783,
@@ -14685,7 +14685,7 @@
             "Sociology",
             "Statistics"
         ],
-        "website": "http://www.uni-mannheim.de/"
+        "website": "https://www.uni-mannheim.de/"
     },
     {
         "id": 784,
@@ -14706,7 +14706,7 @@
             "Political Sciences",
             "Psychology"
         ],
-        "website": "http://www.olemiss.edu/"
+        "website": "https://www.olemiss.edu/"
     },
     {
         "id": 785,
@@ -14726,7 +14726,7 @@
             "Psychology",
             "Public Health"
         ],
-        "website": "http://www.unimore.it/"
+        "website": "https://www.unimore.it/"
     },
     {
         "id": 786,
@@ -14745,7 +14745,7 @@
             "Psychology",
             "Veterinary Sciences"
         ],
-        "website": "http://www.um.es/"
+        "website": "https://www.um.es/"
     },
     {
         "id": 787,
@@ -14764,7 +14764,7 @@
             "Psychology",
             "Public Health"
         ],
-        "website": "http://www.unlv.edu/"
+        "website": "https://www.unlv.edu/"
     },
     {
         "id": 788,
@@ -14782,7 +14782,7 @@
             "Physics",
             "Political Sciences"
         ],
-        "website": "http://www.unisi.it/"
+        "website": "https://www.unisi.it/"
     },
     {
         "id": 789,
@@ -14819,7 +14819,7 @@
             "Oceanography",
             "Public Administration"
         ],
-        "website": "http://www.strath.ac.uk/"
+        "website": "https://www.strath.ac.uk/"
     },
     {
         "id": 791,
@@ -14833,7 +14833,7 @@
             "Law",
             "Nursing"
         ],
-        "website": "http://www.usc.edu.au/"
+        "website": "https://www.usc.edu.au/"
     },
     {
         "id": 792,
@@ -14866,7 +14866,7 @@
             "Mathematics",
             "Metallurgical Engineering"
         ],
-        "website": "http://www.urfu.ru/"
+        "website": "https://www.urfu.ru/"
     },
     {
         "id": 794,
@@ -14885,7 +14885,7 @@
             "Public Health",
             "Sociology"
         ],
-        "website": "http://www.wayne.edu/"
+        "website": "https://www.wayne.edu/"
     },
     {
         "id": 795,
@@ -14903,7 +14903,7 @@
             "Political Sciences",
             "Psychology"
         ],
-        "website": "http://www.wvu.edu/"
+        "website": "https://www.wvu.edu/"
     },
     {
         "id": 796,
@@ -14921,7 +14921,7 @@
             "Mining & Mineral Engineering",
             "Remote Sensing"
         ],
-        "website": "http://www.wust.edu.cn/"
+        "website": "https://www.wust.edu.cn/"
     },
     {
         "id": 797,
@@ -14940,7 +14940,7 @@
             "Management",
             "Transportation Science & Technology"
         ],
-        "website": "http://www.xjtlu.edu.cn/"
+        "website": "https://www.xjtlu.edu.cn/"
     },
     {
         "id": 798,
@@ -14959,7 +14959,7 @@
             "Metallurgical Engineering",
             "Water Resources"
         ],
-        "website": "http://www.xauat.edu.cn/"
+        "website": "https://www.xauat.edu.cn/"
     },
     {
         "id": 799,
@@ -14978,7 +14978,7 @@
             "Nanoscience & Nanotechnology",
             "Telecommunication Engineering"
         ],
-        "website": "http://www.xtu.edu.cn/"
+        "website": "https://www.xtu.edu.cn/"
     },
     {
         "id": 800,
@@ -14995,7 +14995,7 @@
             "Food Science & Technology",
             "Veterinary Sciences"
         ],
-        "website": "http://www.zafu.edu.cn/"
+        "website": "https://www.zafu.edu.cn/"
     },
     {
         "id": 801,
@@ -15013,7 +15013,7 @@
             "Public Administration",
             "Sociology"
         ],
-        "website": "http://www.american.edu/"
+        "website": "https://www.american.edu/"
     },
     {
         "id": 802,
@@ -15027,7 +15027,7 @@
             "Pharmacy & Pharmaceutical Sciences",
             "Public Health"
         ],
-        "website": "http://aub.edu.lb/"
+        "website": "https://aub.edu.lb/"
     },
     {
         "id": 803,
@@ -15043,7 +15043,7 @@
             "Metallurgical Engineering",
             "Mining & Mineral Engineering"
         ],
-        "website": "http://ic.aut.ac.ir/"
+        "website": "https://ic.aut.ac.ir/"
     },
     {
         "id": 804,
@@ -15073,7 +15073,7 @@
             "Nursing",
             "Public Health"
         ],
-        "website": "http://www.aut.ac.nz/"
+        "website": "https://www.aut.ac.nz/"
     },
     {
         "id": 806,
@@ -15086,7 +15086,7 @@
             "Instruments Science & Technology",
             "Telecommunication Engineering"
         ],
-        "website": "http://www.bistu.edu.cn/"
+        "website": "https://www.bistu.edu.cn/"
     },
     {
         "id": 807,
@@ -15102,7 +15102,7 @@
             "Finance",
             "Food Science & Technology"
         ],
-        "website": "http://www.btbu.edu.cn/"
+        "website": "https://www.btbu.edu.cn/"
     },
     {
         "id": 808,
@@ -15121,7 +15121,7 @@
             "Sociology",
             "Statistics"
         ],
-        "website": "http://www.uni-bielefeld.de/"
+        "website": "https://www.uni-bielefeld.de/"
     },
     {
         "id": 809,
@@ -15137,7 +15137,7 @@
             "Management",
             "Psychology"
         ],
-        "website": "http://www.bbk.ac.uk/"
+        "website": "https://www.bbk.ac.uk/"
     },
     {
         "id": 810,
@@ -15157,7 +15157,7 @@
             "Remote Sensing",
             "Transportation Science & Technology"
         ],
-        "website": "http://www.csust.edu.cn/"
+        "website": "https://www.csust.edu.cn/"
     },
     {
         "id": 811,
@@ -15188,7 +15188,7 @@
             "Economics",
             "Oceanography"
         ],
-        "website": "http://www.wm.edu/"
+        "website": "https://www.wm.edu/"
     },
     {
         "id": 813,
@@ -15207,7 +15207,7 @@
             "Physics",
             "Telecommunication Engineering"
         ],
-        "website": "http://comsats.edu.pk/"
+        "website": "https://comsats.edu.pk/"
     },
     {
         "id": 814,
@@ -15224,7 +15224,7 @@
             "Robotic Science & Engineering",
             "Telecommunication Engineering"
         ],
-        "website": "http://www.cvut.cz/"
+        "website": "https://www.cvut.cz/"
     },
     {
         "id": 815,
@@ -15236,7 +15236,7 @@
             "Human Biological Sciences",
             "Pharmacy & Pharmaceutical Sciences"
         ],
-        "website": "http://www.dmu.edu.cn/"
+        "website": "https://www.dmu.edu.cn/"
     },
     {
         "id": 816,
@@ -15262,7 +15262,7 @@
             "Food Science & Technology",
             "Pharmacy & Pharmaceutical Sciences"
         ],
-        "website": "http://www.ufpr.br/"
+        "website": "https://www.ufpr.br/"
     },
     {
         "id": 818,
@@ -15275,7 +15275,7 @@
             "Materials Science & Engineering",
             "Metallurgical Engineering"
         ],
-        "website": "http://www.ufscar.br/"
+        "website": "https://www.ufscar.br/"
     },
     {
         "id": 819,
@@ -15289,7 +15289,7 @@
             "Food Science & Technology",
             "Veterinary Sciences"
         ],
-        "website": "http://www.ufv.br/"
+        "website": "https://www.ufv.br/"
     },
     {
         "id": 820,
@@ -15302,7 +15302,7 @@
             "Instruments Science & Technology",
             "Mechanical Engineering"
         ],
-        "website": "http://www.gazi.edu.tr/"
+        "website": "https://www.gazi.edu.tr/"
     },
     {
         "id": 821,
@@ -15317,7 +15317,7 @@
             "Instruments Science & Technology",
             "Physics"
         ],
-        "website": "http://www.gxnu.edu.cn/"
+        "website": "https://www.gxnu.edu.cn/"
     },
     {
         "id": 822,
@@ -15352,7 +15352,7 @@
             "Physics",
             "Water Resources"
         ],
-        "website": "http://www.iitb.ac.in/"
+        "website": "https://www.iitb.ac.in/"
     },
     {
         "id": 824,
@@ -15372,7 +15372,7 @@
             "Telecommunication Engineering",
             "Textile Science & Engineering"
         ],
-        "website": "http://www.iitd.ernet.in/"
+        "website": "https://www.iitd.ernet.in/"
     },
     {
         "id": 825,
@@ -15387,7 +15387,7 @@
             "Mechanical Engineering",
             "Telecommunication Engineering"
         ],
-        "website": "http://www.iitk.ac.in/"
+        "website": "https://www.iitk.ac.in/"
     },
     {
         "id": 826,
@@ -15407,7 +15407,7 @@
             "Telecommunication Engineering",
             "Water Resources"
         ],
-        "website": "http://www.iitkgp.ac.in/"
+        "website": "https://www.iitkgp.ac.in/"
     },
     {
         "id": 827,
@@ -15422,7 +15422,7 @@
             "Metallurgical Engineering",
             "Water Resources"
         ],
-        "website": "http://www.iitr.ac.in/"
+        "website": "https://www.iitr.ac.in/"
     },
     {
         "id": 828,
@@ -15439,7 +15439,7 @@
             "Marine/Ocean Engineering",
             "Telecommunication Engineering"
         ],
-        "website": "http://www.itu.edu.tr/"
+        "website": "https://www.itu.edu.tr/"
     },
     {
         "id": 829,
@@ -15488,7 +15488,7 @@
             "Pharmacy & Pharmaceutical Sciences",
             "Public Health"
         ],
-        "website": "http://www.keele.ac.uk/"
+        "website": "https://www.keele.ac.uk/"
     },
     {
         "id": 833,
@@ -15499,7 +15499,7 @@
         "subjects": [
             "Clinical Medicine"
         ],
-        "website": "http://www.kindai.ac.jp/english/"
+        "website": "https://www.kindai.ac.jp/english/"
     },
     {
         "id": 834,
@@ -15516,7 +15516,7 @@
             "Pharmacy & Pharmaceutical Sciences",
             "Veterinary Sciences"
         ],
-        "website": "http://www.konkuk.ac.kr/"
+        "website": "https://www.konkuk.ac.kr/"
     },
     {
         "id": 835,
@@ -15554,7 +15554,7 @@
         "subjects": [
             "Physics"
         ],
-        "website": "http://www.marmara.edu.tr/en/"
+        "website": "https://www.marmara.edu.tr/en/"
     },
     {
         "id": 838,
@@ -15600,7 +15600,7 @@
             "Public Health",
             "Veterinary Sciences"
         ],
-        "website": "http://www.murdoch.edu.au/"
+        "website": "https://www.murdoch.edu.au/"
     },
     {
         "id": 841,
@@ -15612,7 +15612,7 @@
             "Dentistry & Oral Sciences",
             "Public Health"
         ],
-        "website": "http://www.nagasaki-u.ac.jp/en/"
+        "website": "https://www.nagasaki-u.ac.jp/en/"
     },
     {
         "id": 842,
@@ -15660,7 +15660,7 @@
             "Materials Science & Engineering",
             "Telecommunication Engineering"
         ],
-        "website": "http://www.njit.edu/"
+        "website": "https://www.njit.edu/"
     },
     {
         "id": 845,
@@ -15675,7 +15675,7 @@
             "Mechanical Engineering",
             "Metallurgical Engineering"
         ],
-        "website": "http://www.nuc.edu.cn/"
+        "website": "https://www.nuc.edu.cn/"
     },
     {
         "id": 846,
@@ -15702,7 +15702,7 @@
             "Sociology",
             "Telecommunication Engineering"
         ],
-        "website": "http://www.northumbria.ac.uk/"
+        "website": "https://www.northumbria.ac.uk/"
     },
     {
         "id": 847,
@@ -15717,7 +15717,7 @@
             "Nursing",
             "Psychology"
         ],
-        "website": "http://www.nwu.ac.za/"
+        "website": "https://www.nwu.ac.za/"
     },
     {
         "id": 848,
@@ -15731,7 +15731,7 @@
             "Psychology",
             "Public Health"
         ],
-        "website": "http://www.ohio.edu/"
+        "website": "https://www.ohio.edu/"
     },
     {
         "id": 849,
@@ -15770,7 +15770,7 @@
         "subjects": [
             "Mathematics"
         ],
-        "website": "http://www.qau.edu.pk/"
+        "website": "https://www.qau.edu.pk/"
     },
     {
         "id": 852,
@@ -15788,7 +15788,7 @@
             "Psychology",
             "Sociology"
         ],
-        "website": "http://www.rhul.ac.uk/"
+        "website": "https://www.rhul.ac.uk/"
     },
     {
         "id": 853,
@@ -15804,7 +15804,7 @@
             "Food Science & Technology",
             "Veterinary Sciences"
         ],
-        "website": "http://www.sdau.edu.cn/"
+        "website": "https://www.sdau.edu.cn/"
     },
     {
         "id": 854,
@@ -15818,7 +15818,7 @@
             "Food Science & Technology",
             "Instruments Science & Technology"
         ],
-        "website": "http://www.sdut.edu.cn/"
+        "website": "https://www.sdut.edu.cn/"
     },
     {
         "id": 855,
@@ -15831,7 +15831,7 @@
             "Instruments Science & Technology",
             "Metallurgical Engineering"
         ],
-        "website": "http://www.sut.edu.cn/"
+        "website": "https://www.sut.edu.cn/"
     },
     {
         "id": 856,
@@ -15857,7 +15857,7 @@
             "Veterinary Sciences",
             "Water Resources"
         ],
-        "website": "http://www.shzu.edu.cn/"
+        "website": "https://www.shzu.edu.cn/"
     },
     {
         "id": 858,
@@ -15876,7 +15876,7 @@
             "Psychology",
             "Statistics"
         ],
-        "website": "http://www.smu.edu/"
+        "website": "https://www.smu.edu/"
     },
     {
         "id": 859,
@@ -15894,7 +15894,7 @@
             "Management",
             "Mechanical Engineering"
         ],
-        "website": "http://www.swansea.ac.uk/"
+        "website": "https://www.swansea.ac.uk/"
     },
     {
         "id": 860,
@@ -15913,7 +15913,7 @@
             "Public Administration",
             "Sociology"
         ],
-        "website": "http://www.syracuse.edu/"
+        "website": "https://www.syracuse.edu/"
     },
     {
         "id": 861,
@@ -15927,7 +15927,7 @@
             "Metallurgical Engineering",
             "Nanoscience & Nanotechnology"
         ],
-        "website": "http://www.tyust.edu.cn/"
+        "website": "https://www.tyust.edu.cn/"
     },
     {
         "id": 862,
@@ -15973,7 +15973,7 @@
             "Earth Sciences",
             "Ecology"
         ],
-        "website": "http://www.umt.edu/"
+        "website": "https://www.umt.edu/"
     },
     {
         "id": 865,
@@ -16009,7 +16009,7 @@
             "Psychology",
             "Public Administration"
         ],
-        "website": "http://www.tilburguniversity.edu/"
+        "website": "https://www.tilburguniversity.edu/"
     },
     {
         "id": 867,
@@ -16074,7 +16074,7 @@
             "Ecology",
             "Electrical & Electronic Engineering"
         ],
-        "website": "http://www.uah.es/"
+        "website": "https://www.uah.es/"
     },
     {
         "id": 871,
@@ -16089,7 +16089,7 @@
             "Human Biological Sciences",
             "Public Health"
         ],
-        "website": "http://portal.udea.edu.co/wps/portal/udea/web/inicio"
+        "website": "https://portal.udea.edu.co/wps/portal/udea/web/inicio"
     },
     {
         "id": 872,
@@ -16103,7 +16103,7 @@
             "Political Sciences",
             "Veterinary Sciences"
         ],
-        "website": "http://www.unb.br/"
+        "website": "https://www.unb.br/"
     },
     {
         "id": 873,
@@ -16117,7 +16117,7 @@
             "Pharmacy & Pharmaceutical Sciences",
             "Physics"
         ],
-        "website": "http://www.unica.it/"
+        "website": "https://www.unica.it/"
     },
     {
         "id": 874,
@@ -16131,7 +16131,7 @@
             "Medical Technology",
             "Pharmacy & Pharmaceutical Sciences"
         ],
-        "website": "http://www.unich.it/"
+        "website": "https://www.unich.it/"
     },
     {
         "id": 875,
@@ -16150,7 +16150,7 @@
             "Psychology",
             "Telecommunication Engineering"
         ],
-        "website": "http://www.ucy.ac.cy/"
+        "website": "https://www.ucy.ac.cy/"
     },
     {
         "id": 876,
@@ -16163,7 +16163,7 @@
             "Nursing",
             "Public Health"
         ],
-        "website": "http://www.hull.ac.uk/"
+        "website": "https://www.hull.ac.uk/"
     },
     {
         "id": 877,
@@ -16181,7 +16181,7 @@
             "Materials Science & Engineering",
             "Nanoscience & Nanotechnology"
         ],
-        "website": "http://www.ujn.edu.cn/"
+        "website": "https://www.ujn.edu.cn/"
     },
     {
         "id": 878,
@@ -16222,7 +16222,7 @@
             "Management",
             "Telecommunication Engineering"
         ],
-        "website": "http://www.uma.es/"
+        "website": "https://www.uma.es/"
     },
     {
         "id": 881,
@@ -16238,7 +16238,7 @@
             "Psychology",
             "Sociology"
         ],
-        "website": "http://www.umb.edu/"
+        "website": "https://www.umb.edu/"
     },
     {
         "id": 882,
@@ -16256,7 +16256,7 @@
             "Pharmacy & Pharmaceutical Sciences",
             "Veterinary Sciences"
         ],
-        "website": "http://www.unime.it/"
+        "website": "https://www.unime.it/"
     },
     {
         "id": 883,
@@ -16275,7 +16275,7 @@
             "Mechanical Engineering",
             "Psychology"
         ],
-        "website": "http://www.uminho.pt/"
+        "website": "https://www.uminho.pt/"
     },
     {
         "id": 884,
@@ -16294,7 +16294,7 @@
             "Psychology",
             "Sociology"
         ],
-        "website": "http://www.uncc.edu/"
+        "website": "https://www.uncc.edu/"
     },
     {
         "id": 885,
@@ -16323,7 +16323,7 @@
             "Physics",
             "Psychology"
         ],
-        "website": "http://www.uniovi.es/"
+        "website": "https://www.uniovi.es/"
     },
     {
         "id": 887,
@@ -16348,7 +16348,7 @@
             "Psychology",
             "Water Resources"
         ],
-        "website": "http://uregina.ca/"
+        "website": "https://uregina.ca/"
     },
     {
         "id": 889,
@@ -16363,7 +16363,7 @@
             "Environmental Science & Engineering",
             "Oceanography"
         ],
-        "website": "http://www.uri.edu/"
+        "website": "https://www.uri.edu/"
     },
     {
         "id": 890,
@@ -16413,7 +16413,7 @@
             "Physics",
             "Telecommunication Engineering"
         ],
-        "website": "http://web.unisa.it/en/home"
+        "website": "https://web.unisa.it/en/home"
     },
     {
         "id": 893,
@@ -16424,7 +16424,7 @@
         "subjects": [
             "Chemical Engineering"
         ],
-        "website": "http://www.unisa.ac.za/"
+        "website": "https://www.unisa.ac.za/"
     },
     {
         "id": 894,
@@ -16439,7 +16439,7 @@
             "Remote Sensing",
             "Sociology"
         ],
-        "website": "http://www.stir.ac.uk/"
+        "website": "https://www.stir.ac.uk/"
     },
     {
         "id": 895,
@@ -16451,7 +16451,7 @@
             "Mathematics",
             "Physics"
         ],
-        "website": "http://www.pu.edu.pk/"
+        "website": "https://www.pu.edu.pk/"
     },
     {
         "id": 896,
@@ -16485,7 +16485,7 @@
             "Textile Science & Engineering",
             "Veterinary Sciences"
         ],
-        "website": "http://www.upm.edu.my/"
+        "website": "https://www.upm.edu.my/"
     },
     {
         "id": 898,
@@ -16498,7 +16498,7 @@
             "Education",
             "Food Science & Technology"
         ],
-        "website": "http://www.urv.cat/"
+        "website": "https://www.urv.cat/"
     },
     {
         "id": 899,
@@ -16513,7 +16513,7 @@
             "Nanoscience & Nanotechnology",
             "Textile Science & Engineering"
         ],
-        "website": "http://www.wtu.edu.cn/"
+        "website": "https://www.wtu.edu.cn/"
     },
     {
         "id": 900,
@@ -16527,7 +16527,7 @@
             "Food Science & Technology",
             "Veterinary Sciences"
         ],
-        "website": "http://www.yangtzeu.edu.cn/"
+        "website": "https://www.yangtzeu.edu.cn/"
     },
     {
         "id": 901,
@@ -16540,7 +16540,7 @@
             "Education",
             "Psychology"
         ],
-        "website": "http://www.amu.edu.pl/"
+        "website": "https://www.amu.edu.pl/"
     },
     {
         "id": 902,
@@ -16553,7 +16553,7 @@
             "Nanoscience & Nanotechnology",
             "Telecommunication Engineering"
         ],
-        "website": "http://www.ajou.ac.kr/"
+        "website": "https://www.ajou.ac.kr/"
     },
     {
         "id": 903,
@@ -16576,7 +16576,7 @@
             "Sociology",
             "Statistics"
         ],
-        "website": "http://www.amherst.edu/"
+        "website": "https://www.amherst.edu/"
     },
     {
         "id": 904,
@@ -16589,7 +16589,7 @@
             "Instruments Science & Technology",
             "Mining & Mineral Engineering"
         ],
-        "website": "http://www.aust.edu.cn/"
+        "website": "https://www.aust.edu.cn/"
     },
     {
         "id": 905,
@@ -16600,7 +16600,7 @@
         "subjects": [
             "Clinical Medicine"
         ],
-        "website": "http://bhu.ac.in/"
+        "website": "https://bhu.ac.in/"
     },
     {
         "id": 906,
@@ -16611,7 +16611,7 @@
         "subjects": [
             "Pharmacy & Pharmaceutical Sciences"
         ],
-        "website": "http://www.bucm.edu.cn/"
+        "website": "https://www.bucm.edu.cn/"
     },
     {
         "id": 907,
@@ -16629,7 +16629,7 @@
             "Pharmacy & Pharmaceutical Sciences",
             "Public Health"
         ],
-        "website": "http://www.bbmc.edu.cn/"
+        "website": "https://www.bbmc.edu.cn/"
     },
     {
         "id": 908,
@@ -16641,7 +16641,7 @@
             "Clinical Medicine",
             "Public Health"
         ],
-        "website": "http://www.bond.edu.au/"
+        "website": "https://www.bond.edu.au/"
     },
     {
         "id": 909,
@@ -16667,7 +16667,7 @@
             "Chemistry",
             "Civil Engineering"
         ],
-        "website": "http://www.bme.hu/"
+        "website": "https://www.bme.hu/"
     },
     {
         "id": 911,
@@ -16680,7 +16680,7 @@
             "Finance",
             "Management"
         ],
-        "website": "http://www.cufe.edu.cn/"
+        "website": "https://www.cufe.edu.cn/"
     },
     {
         "id": 912,
@@ -16694,7 +16694,7 @@
             "Nursing",
             "Pharmacy & Pharmaceutical Sciences"
         ],
-        "website": "http://www.cdutcm.edu.cn/"
+        "website": "https://www.cdutcm.edu.cn/"
     },
     {
         "id": 913,
@@ -16709,7 +16709,7 @@
             "Materials Science & Engineering",
             "Nanoscience & Nanotechnology"
         ],
-        "website": "http://www.cjlu.edu.cn/"
+        "website": "https://www.cjlu.edu.cn/"
     },
     {
         "id": 914,
@@ -16739,7 +16739,7 @@
             "Veterinary Sciences",
             "Water Resources"
         ],
-        "website": "http://www.czu.cz/en/"
+        "website": "https://www.czu.cz/en/"
     },
     {
         "id": 916,
@@ -16756,7 +16756,7 @@
             "Nanoscience & Nanotechnology",
             "Pharmacy & Pharmaceutical Sciences"
         ],
-        "website": "http://www.dongguk.edu/main/main.jsp"
+        "website": "https://www.dongguk.edu/main/main.jsp"
     },
     {
         "id": 917,
@@ -16769,7 +16769,7 @@
             "Instruments Science & Technology",
             "Mechanical Engineering"
         ],
-        "website": "http://www.ecjtu.jx.cn/"
+        "website": "https://www.ecjtu.jx.cn/"
     },
     {
         "id": 918,
@@ -16788,7 +16788,7 @@
             "Nursing",
             "Telecommunication Engineering"
         ],
-        "website": "http://www.ecu.edu.au/"
+        "website": "https://www.ecu.edu.au/"
     },
     {
         "id": 919,
@@ -16799,7 +16799,7 @@
         "subjects": [
             "Energy Science & Engineering"
         ],
-        "website": "http://www.erciyes.edu.tr/"
+        "website": "https://www.erciyes.edu.tr/"
     },
     {
         "id": 920,
@@ -16812,7 +16812,7 @@
             "Telecommunication Engineering",
             "Water Resources"
         ],
-        "website": "http://www.ufc.br/"
+        "website": "https://www.ufc.br/"
     },
     {
         "id": 921,
@@ -16823,7 +16823,7 @@
         "subjects": [
             "Public Health"
         ],
-        "website": "http://www.ufpe.br/"
+        "website": "https://www.ufpe.br/"
     },
     {
         "id": 922,
@@ -16838,7 +16838,7 @@
             "Metallurgical Engineering",
             "Telecommunication Engineering"
         ],
-        "website": "http://www.gliet.edu.cn/"
+        "website": "https://www.gliet.edu.cn/"
     },
     {
         "id": 923,
@@ -16861,7 +16861,7 @@
             "Biomedical Engineering",
             "Pharmacy & Pharmaceutical Sciences"
         ],
-        "website": "http://www.hmc.edu.cn/"
+        "website": "https://www.hmc.edu.cn/"
     },
     {
         "id": 925,
@@ -16888,7 +16888,7 @@
             "Food Science & Technology",
             "Veterinary Sciences"
         ],
-        "website": "http://www.henau.edu.cn/"
+        "website": "https://www.henau.edu.cn/"
     },
     {
         "id": 927,
@@ -16905,7 +16905,7 @@
             "Telecommunication Engineering",
             "Transportation Science & Technology"
         ],
-        "website": "http://www.hpu.edu.cn/"
+        "website": "https://www.hpu.edu.cn/"
     },
     {
         "id": 928,
@@ -16920,7 +16920,7 @@
             "Hospitality & Tourism Management",
             "Materials Science & Engineering"
         ],
-        "website": "http://www.hqu.edu.cn/"
+        "website": "https://www.hqu.edu.cn/"
     },
     {
         "id": 929,
@@ -16937,7 +16937,7 @@
             "Nanoscience & Nanotechnology",
             "Remote Sensing"
         ],
-        "website": "http://www.hubu.edu.cn/"
+        "website": "https://www.hubu.edu.cn/"
     },
     {
         "id": 930,
@@ -16980,7 +16980,7 @@
             "Materials Science & Engineering",
             "Nanoscience & Nanotechnology"
         ],
-        "website": "http://www.inha.ac.kr/"
+        "website": "https://www.inha.ac.kr/"
     },
     {
         "id": 933,
@@ -16999,7 +16999,7 @@
             "Veterinary Sciences",
             "Water Resources"
         ],
-        "website": "http://www.imu.edu.cn/"
+        "website": "https://www.imu.edu.cn/"
     },
     {
         "id": 934,
@@ -17011,7 +17011,7 @@
             "Mathematics",
             "Physics"
         ],
-        "website": "http://www.sissa.it/"
+        "website": "https://www.sissa.it/"
     },
     {
         "id": 935,
@@ -17043,7 +17043,7 @@
             "Nanoscience & Nanotechnology",
             "Remote Sensing"
         ],
-        "website": "http://www.jxnu.edu.cn/"
+        "website": "https://www.jxnu.edu.cn/"
     },
     {
         "id": 937,
@@ -17058,7 +17058,7 @@
             "Oceanography",
             "Veterinary Sciences"
         ],
-        "website": "http://www.jmu.edu.cn/"
+        "website": "https://www.jmu.edu.cn/"
     },
     {
         "id": 938,
@@ -17072,7 +17072,7 @@
             "Management",
             "Mathematics"
         ],
-        "website": "http://www.jku.at/"
+        "website": "https://www.jku.at/"
     },
     {
         "id": 939,
@@ -17085,7 +17085,7 @@
             "Medical Technology",
             "Public Health"
         ],
-        "website": "http://www.juntendo.ac.jp/"
+        "website": "https://www.juntendo.ac.jp/"
     },
     {
         "id": 940,
@@ -17126,7 +17126,7 @@
             "Dentistry & Oral Sciences",
             "Ecology"
         ],
-        "website": "http://www.urjc.es/"
+        "website": "https://www.urjc.es/"
     },
     {
         "id": 943,
@@ -17152,7 +17152,7 @@
             "Ecology",
             "Telecommunication Engineering"
         ],
-        "website": "http://www.lakeheadu.ca/"
+        "website": "https://www.lakeheadu.ca/"
     },
     {
         "id": 945,
@@ -17167,7 +17167,7 @@
             "Electrical & Electronic Engineering",
             "Management"
         ],
-        "website": "http://www.lehigh.edu/"
+        "website": "https://www.lehigh.edu/"
     },
     {
         "id": 946,
@@ -17183,7 +17183,7 @@
             "Political Sciences",
             "Psychology"
         ],
-        "website": "http://www.luc.edu/"
+        "website": "https://www.luc.edu/"
     },
     {
         "id": 947,
@@ -17203,7 +17203,7 @@
             "Veterinary Sciences",
             "Water Resources"
         ],
-        "website": "http://www.massey.ac.nz/"
+        "website": "https://www.massey.ac.nz/"
     },
     {
         "id": 948,
@@ -17217,7 +17217,7 @@
             "Earth Sciences",
             "Environmental Science & Engineering"
         ],
-        "website": "http://www.mtu.edu/"
+        "website": "https://www.mtu.edu/"
     },
     {
         "id": 949,
@@ -17229,7 +17229,7 @@
             "Civil Engineering",
             "Education"
         ],
-        "website": "http://www.metu.edu.tr/"
+        "website": "https://www.metu.edu.tr/"
     },
     {
         "id": 950,
@@ -17259,7 +17259,7 @@
             "Energy Science & Engineering",
             "Physics"
         ],
-        "website": "http://www.ncu.edu.tw/"
+        "website": "https://www.ncu.edu.tw/"
     },
     {
         "id": 952,
@@ -17270,7 +17270,7 @@
         "subjects": [
             "Physics"
         ],
-        "website": "http://www.umk.pl/en"
+        "website": "https://www.umk.pl/en"
     },
     {
         "id": 953,
@@ -17285,7 +17285,7 @@
             "Mechanical Engineering",
             "Veterinary Sciences"
         ],
-        "website": "http://www.nxu.edu.cn/"
+        "website": "https://www.nxu.edu.cn/"
     },
     {
         "id": 954,
@@ -17358,7 +17358,7 @@
             "Veterinary Sciences",
             "Water Resources"
         ],
-        "website": "http://www.qhu.edu.cn/"
+        "website": "https://www.qhu.edu.cn/"
     },
     {
         "id": 959,
@@ -17393,7 +17393,7 @@
             "Nanoscience & Nanotechnology",
             "Textile Science & Engineering"
         ],
-        "website": "http://www.sust.edu.cn/"
+        "website": "https://www.sust.edu.cn/"
     },
     {
         "id": 961,
@@ -17406,7 +17406,7 @@
             "Food Science & Technology",
             "Pharmacy & Pharmaceutical Sciences"
         ],
-        "website": "http://www.sbmu.ac.ir/"
+        "website": "https://www.sbmu.ac.ir/"
     },
     {
         "id": 962,
@@ -17422,7 +17422,7 @@
             "Management",
             "Statistics"
         ],
-        "website": "http://www.shufe.edu.cn/"
+        "website": "https://www.shufe.edu.cn/"
     },
     {
         "id": 963,
@@ -17440,7 +17440,7 @@
             "Metallurgical Engineering",
             "Telecommunication Engineering"
         ],
-        "website": "http://www.sharif.edu/"
+        "website": "https://www.sharif.edu/"
     },
     {
         "id": 964,
@@ -17451,7 +17451,7 @@
         "subjects": [
             "Physics"
         ],
-        "website": "http://uni-sofia.bg/"
+        "website": "https://uni-sofia.bg/"
     },
     {
         "id": 965,
@@ -17495,7 +17495,7 @@
             "Medical Technology",
             "Water Resources"
         ],
-        "website": "http://www.modares.ac.ir/en"
+        "website": "https://www.modares.ac.ir/en"
     },
     {
         "id": 968,
@@ -17508,7 +17508,7 @@
             "Biological Sciences",
             "Veterinary Sciences"
         ],
-        "website": "http://www.rvc.ac.uk/"
+        "website": "https://www.rvc.ac.uk/"
     },
     {
         "id": 969,
@@ -17558,7 +17558,7 @@
             "Hospitality & Tourism Management",
             "Management"
         ],
-        "website": "http://www.ua.es/"
+        "website": "https://www.ua.es/"
     },
     {
         "id": 972,
@@ -17573,7 +17573,7 @@
             "Nursing",
             "Veterinary Sciences"
         ],
-        "website": "http://www.uclm.es/"
+        "website": "https://www.uclm.es/"
     },
     {
         "id": 973,
@@ -17589,7 +17589,7 @@
             "Medical Technology",
             "Public Health"
         ],
-        "website": "http://www.uoc.gr/"
+        "website": "https://www.uoc.gr/"
     },
     {
         "id": 974,
@@ -17619,7 +17619,7 @@
             "Physics",
             "Psychology"
         ],
-        "website": "http://www.unifr.ch/"
+        "website": "https://www.unifr.ch/"
     },
     {
         "id": 976,
@@ -17633,7 +17633,7 @@
             "Environmental Science & Engineering",
             "Veterinary Sciences"
         ],
-        "website": "http://www.udg.edu/"
+        "website": "https://www.udg.edu/"
     },
     {
         "id": 977,
@@ -17647,7 +17647,7 @@
             "Computer Science & Engineering",
             "Instruments Science & Technology"
         ],
-        "website": "http://www.univaq.it/"
+        "website": "https://www.univaq.it/"
     },
     {
         "id": 978,
@@ -17662,7 +17662,7 @@
             "Nursing",
             "Pharmacy & Pharmaceutical Sciences"
         ],
-        "website": "http://www.unmc.edu/"
+        "website": "https://www.unmc.edu/"
     },
     {
         "id": 979,
@@ -17679,7 +17679,7 @@
             "Materials Science & Engineering",
             "Telecommunication Engineering"
         ],
-        "website": "http://www.unb.ca/"
+        "website": "https://www.unb.ca/"
     },
     {
         "id": 980,
@@ -17690,7 +17690,7 @@
         "subjects": [
             "Mechanical Engineering"
         ],
-        "website": "http://www.univ-poitiers.fr/"
+        "website": "https://www.univ-poitiers.fr/"
     },
     {
         "id": 981,
@@ -17711,7 +17711,7 @@
             "Political Sciences",
             "Psychology"
         ],
-        "website": "http://www.port.ac.uk/"
+        "website": "https://www.port.ac.uk/"
     },
     {
         "id": 982,
@@ -17810,7 +17810,7 @@
             "Telecommunication Engineering",
             "Transportation Science & Technology"
         ],
-        "website": "http://www.uwindsor.ca/"
+        "website": "https://www.uwindsor.ca/"
     },
     {
         "id": 988,
@@ -17825,7 +17825,7 @@
             "Psychology",
             "Sociology"
         ],
-        "website": "http://www.uwm.edu/"
+        "website": "https://www.uwm.edu/"
     },
     {
         "id": 989,
@@ -17840,7 +17840,7 @@
             "Physics",
             "Psychology"
         ],
-        "website": "http://www.uni-wuppertal.de/"
+        "website": "https://www.uni-wuppertal.de/"
     },
     {
         "id": 990,
@@ -17856,7 +17856,7 @@
             "Physics",
             "Psychology"
         ],
-        "website": "http://www.univ-smb.fr/"
+        "website": "https://www.univ-smb.fr/"
     },
     {
         "id": 991,
@@ -17898,7 +17898,7 @@
             "Instruments Science & Technology",
             "Materials Science & Engineering"
         ],
-        "website": "http://pwr.edu.pl/"
+        "website": "https://pwr.edu.pl/"
     },
     {
         "id": 994,
@@ -17915,7 +17915,7 @@
             "Mining & Mineral Engineering",
             "Remote Sensing"
         ],
-        "website": "http://www.xust.edu.cn/"
+        "website": "https://www.xust.edu.cn/"
     },
     {
         "id": 995,
@@ -17927,7 +17927,7 @@
             "Civil Engineering",
             "Food Science & Technology"
         ],
-        "website": "http://www.xhu.edu.cn/"
+        "website": "https://www.xhu.edu.cn/"
     },
     {
         "id": 996,
@@ -17946,7 +17946,7 @@
             "Pharmacy & Pharmaceutical Sciences",
             "Public Health"
         ],
-        "website": "http://www.xjmu.edu.cn/"
+        "website": "https://www.xjmu.edu.cn/"
     },
     {
         "id": 997,
@@ -17961,7 +17961,7 @@
             "Materials Science & Engineering",
             "Metallurgical Engineering"
         ],
-        "website": "http://www.ytu.edu.cn/"
+        "website": "https://www.ytu.edu.cn/"
     },
     {
         "id": 998,
@@ -17991,7 +17991,7 @@
             "Pharmacy & Pharmaceutical Sciences",
             "Veterinary Sciences"
         ],
-        "website": "http://www.zu.edu.eg/"
+        "website": "https://www.zu.edu.eg/"
     },
     {
         "id": 1000,
@@ -18006,6 +18006,6 @@
             "Hospitality & Tourism Management",
             "Management"
         ],
-        "website": "http://www.zuel.edu.cn/"
+        "website": "https://www.zuel.edu.cn/"
     }
 ]

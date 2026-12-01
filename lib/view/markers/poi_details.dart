@@ -116,9 +116,7 @@ class _PoiDetailsState extends State<PoiDetails> {
                                   Text(
                                     AppLocalizations.of(context)!
                                         .subjectLabel(group.key),
-                                    style: const TextStyle(
-                                      fontWeight: FontWeight.bold,
-                                    ),
+                                    style: const TextStyle(fontSize: 18),
                                   ),
                                   Wrap(
                                     crossAxisAlignment:

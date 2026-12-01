@@ -17,7 +17,7 @@ class FilterSection extends StatelessWidget {
       children: [
         Text(
           AppLocalizations.of(context)!.subjectLabel(title),
-          style: const TextStyle(fontSize: 18, fontWeight: FontWeight.bold),
+          style: const TextStyle(fontSize: 18),
         ),
         const SizedBox(height: 4),
         Wrap(

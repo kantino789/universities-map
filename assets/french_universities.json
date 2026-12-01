@@ -133,7 +133,7 @@
             "Aerospace Engineering",
             "Transportation Science & Technology"
         ],
-        "website": "http://www.elisa-aerospace.fr/"
+        "website": "https://www.elisa-aerospace.fr/"
     },
     {
         "id": 10009,
@@ -243,7 +243,7 @@
             "Earth Sciences",
             "Environmental Science & Engineering"
         ],
-        "website": "http://www.ensegid.fr/"
+        "website": "https://www.ensegid.fr/"
     },
     {
         "id": 10017,
@@ -268,7 +268,7 @@
             "Chemistry",
             "Energy Science & Engineering"
         ],
-        "website": "http://ensgti.univ-pau.fr/"
+        "website": "https://ensgti.univ-pau.fr/"
     },
     {
         "id": 10019,
@@ -279,7 +279,7 @@
         "subjects": [
             "Civil Engineering"
         ],
-        "website": "http://isabtp.univ-pau.fr/"
+        "website": "https://isabtp.univ-pau.fr/"
     },
     {
         "id": 10020,
@@ -339,7 +339,7 @@
             "Mechanical Engineering",
             "Physics"
         ],
-        "website": "http://www.polytech-clermont.fr/"
+        "website": "https://www.polytech-clermont.fr/"
     },
     {
         "id": 10024,
@@ -351,7 +351,7 @@
             "Computer Science & Engineering",
             "Mathematics"
         ],
-        "website": "http://www.isima.fr/"
+        "website": "https://www.isima.fr/"
     },
     {
         "id": 10025,
@@ -392,7 +392,7 @@
             "Mechanical Engineering",
             "Transportation Science & Technology"
         ],
-        "website": "http://www.isat.fr/"
+        "website": "https://www.isat.fr/"
     },
     {
         "id": 10028,
@@ -431,7 +431,7 @@
             "Electrical & Electronic Engineering",
             "Environmental Science & Engineering"
         ],
-        "website": "http://ense3.grenoble-inp.fr/"
+        "website": "https://ense3.grenoble-inp.fr/"
     },
     {
         "id": 10031,
@@ -443,7 +443,7 @@
             "Management",
             "Mechanical Engineering"
         ],
-        "website": "http://genie-industriel.grenoble-inp.fr/"
+        "website": "https://genie-industriel.grenoble-inp.fr/"
     },
     {
         "id": 10032,
@@ -484,7 +484,7 @@
             "Electrical & Electronic Engineering",
             "Mathematics"
         ],
-        "website": "http://esisar.grenoble-inp.fr/"
+        "website": "https://esisar.grenoble-inp.fr/"
     },
     {
         "id": 10035,
@@ -559,7 +559,7 @@
             "Materials Science & Engineering",
             "Mechanical Engineering"
         ],
-        "website": "http://centralelille.fr/"
+        "website": "https://centralelille.fr/"
     },
     {
         "id": 10040,
@@ -572,7 +572,7 @@
             "Management",
             "Mechanical Engineering"
         ],
-        "website": "http://iteem.centralelille.fr/"
+        "website": "https://iteem.centralelille.fr/"
     },
     {
         "id": 10041,
@@ -586,7 +586,7 @@
             "Mathematics",
             "Mechanical Engineering"
         ],
-        "website": "http://www.ig2i.centralelille.fr/"
+        "website": "https://www.ig2i.centralelille.fr/"
     },
     {
         "id": 10042,
@@ -609,7 +609,7 @@
         "subjects": [
             "Materials Science & Engineering"
         ],
-        "website": "http://www.ensait.fr/"
+        "website": "https://www.ensait.fr/"
     },
     {
         "id": 10044,
@@ -644,7 +644,7 @@
             "Mathematics",
             "Mechanical Engineering"
         ],
-        "website": "http://www.polytech-lille.fr/"
+        "website": "https://www.polytech-lille.fr/"
     },
     {
         "id": 10046,
@@ -756,7 +756,7 @@
             "Computer Science & Engineering",
             "Mathematics"
         ],
-        "website": "http://www.3il-ingenieurs.fr/"
+        "website": "https://www.3il-ingenieurs.fr/"
     },
     {
         "id": 10053,
@@ -818,7 +818,7 @@
             "Physics",
             "Telecommunication Engineering"
         ],
-        "website": "http://www.telecom-st-etienne.fr/"
+        "website": "https://www.telecom-st-etienne.fr/"
     },
     {
         "id": 10057,
@@ -835,7 +835,7 @@
             "Mathematics",
             "Mechanical Engineering"
         ],
-        "website": "http://polytech.univ-lyon1.fr/"
+        "website": "https://polytech.univ-lyon1.fr/"
     },
     {
         "id": 10058,
@@ -882,7 +882,7 @@
             "Food Science & Technology",
             "Mathematics"
         ],
-        "website": "http://www.vetagro-sup.fr/"
+        "website": "https://www.vetagro-sup.fr/"
     },
     {
         "id": 10061,
@@ -913,7 +913,7 @@
             "Management",
             "Mechanical Engineering"
         ],
-        "website": "http://www.ecam.fr/"
+        "website": "https://www.ecam.fr/"
     },
     {
         "id": 10063,
@@ -929,7 +929,7 @@
             "Mechanical Engineering",
             "Robotic Science & Engineering"
         ],
-        "website": "http://www.ecam.fr/"
+        "website": "https://www.ecam.fr/"
     },
     {
         "id": 10064,
@@ -940,7 +940,7 @@
         "subjects": [
             "Materials Science & Engineering"
         ],
-        "website": "http://www.itech.fr/"
+        "website": "https://www.itech.fr/"
     },
     {
         "id": 10065,
@@ -952,7 +952,7 @@
             "Agricultural Sciences",
             "Food Science & Technology"
         ],
-        "website": "http://www.isara.fr/"
+        "website": "https://www.isara.fr/"
     },
     {
         "id": 10066,
@@ -1007,7 +1007,7 @@
             "Agricultural Sciences",
             "Food Science & Technology"
         ],
-        "website": "http://www.ensam.inra.fr/"
+        "website": "https://www.ensam.inra.fr/"
     },
     {
         "id": 10070,
@@ -1034,7 +1034,7 @@
             "Materials Science & Engineering",
             "Mechanical Engineering"
         ],
-        "website": "http://enim.univ-lorraine.fr/"
+        "website": "https://enim.univ-lorraine.fr/"
     },
     {
         "id": 10072,
@@ -1046,7 +1046,7 @@
             "Agricultural Sciences",
             "Food Science & Technology"
         ],
-        "website": "http://ensaia.univ-lorraine.fr/"
+        "website": "https://ensaia.univ-lorraine.fr/"
     },
     {
         "id": 10073,
@@ -1058,7 +1058,7 @@
             "Computer Science & Engineering",
             "Mathematics"
         ],
-        "website": "http://ensem.univ-lorraine.fr/"
+        "website": "https://ensem.univ-lorraine.fr/"
     },
     {
         "id": 10074,
@@ -1069,7 +1069,7 @@
         "subjects": [
             "Materials Science & Engineering"
         ],
-        "website": "http://www.eeigm.univ-lorraine.fr/"
+        "website": "https://www.eeigm.univ-lorraine.fr/"
     },
     {
         "id": 10075,
@@ -1093,7 +1093,7 @@
         "subjects": [
             "Earth Sciences"
         ],
-        "website": "http://www.ensg.univ-lorraine.fr/"
+        "website": "https://www.ensg.univ-lorraine.fr/"
     },
     {
         "id": 10077,
@@ -1117,7 +1117,7 @@
             "Chemical Engineering",
             "Chemistry"
         ],
-        "website": "http://ensic.univ-lorraine.fr/"
+        "website": "https://ensic.univ-lorraine.fr/"
     },
     {
         "id": 10079,
@@ -1128,7 +1128,7 @@
         "subjects": [
             "Materials Science & Engineering"
         ],
-        "website": "http://www.enstib.univ-lorraine.fr/"
+        "website": "https://www.enstib.univ-lorraine.fr/"
     },
     {
         "id": 10080,
@@ -1156,7 +1156,7 @@
             "Mechanical Engineering",
             "Public Health"
         ],
-        "website": "http://www.polytech-nancy.univ-lorraine.fr/"
+        "website": "https://www.polytech-nancy.univ-lorraine.fr/"
     },
     {
         "id": 10082,
@@ -1167,7 +1167,7 @@
         "subjects": [
             "Civil Engineering"
         ],
-        "website": "http://www.esitc-metz.com/"
+        "website": "https://www.esitc-metz.com/"
     },
     {
         "id": 10083,
@@ -1223,7 +1223,7 @@
             "Electrical & Electronic Engineering",
             "Mathematics"
         ],
-        "website": "http://ensim.univ-lemans.fr/"
+        "website": "https://ensim.univ-lemans.fr/"
     },
     {
         "id": 10087,
@@ -1240,7 +1240,7 @@
             "Mathematics",
             "Mechanical Engineering"
         ],
-        "website": "http://www.polytech-angers.fr/"
+        "website": "https://www.polytech-angers.fr/"
     },
     {
         "id": 10088,
@@ -1293,7 +1293,7 @@
             "Agricultural Sciences",
             "Food Science & Technology"
         ],
-        "website": "http://www.groupe-esa.com/"
+        "website": "https://www.groupe-esa.com/"
     },
     {
         "id": 10092,
@@ -1355,7 +1355,7 @@
         "subjects": [
             "Materials Science & Engineering"
         ],
-        "website": "http://www.seatech.fr/"
+        "website": "https://www.seatech.fr/"
     },
     {
         "id": 10097,
@@ -1462,7 +1462,7 @@
             "Management",
             "Physics"
         ],
-        "website": "http://esitech.univ-rouen.fr/"
+        "website": "https://esitech.univ-rouen.fr/"
     },
     {
         "id": 10104,
@@ -1599,7 +1599,7 @@
             "Management",
             "Mechanical Engineering"
         ],
-        "website": "http://www.eigsi.fr/"
+        "website": "https://www.eigsi.fr/"
     },
     {
         "id": 10114,
@@ -1790,7 +1790,7 @@
             "Electrical & Electronic Engineering",
             "Mechanical Engineering"
         ],
-        "website": "http://www.ensta-bretagne.fr/"
+        "website": "https://www.ensta-bretagne.fr/"
     },
     {
         "id": 10127,
@@ -1842,7 +1842,7 @@
             "Management",
             "Mechanical Engineering"
         ],
-        "website": "http://www.ecam-rennes.fr/"
+        "website": "https://www.ecam-rennes.fr/"
     },
     {
         "id": 10131,
@@ -1871,7 +1871,7 @@
             "Food Science & Technology",
             "Mathematics"
         ],
-        "website": "http://esiroi.univ-reunion.fr/"
+        "website": "https://esiroi.univ-reunion.fr/"
     },
     {
         "id": 10133,
@@ -1948,7 +1948,7 @@
         "subjects": [
             "Earth Sciences"
         ],
-        "website": "http://eost.unistra.fr/"
+        "website": "https://eost.unistra.fr/"
     },
     {
         "id": 10138,
@@ -2011,7 +2011,7 @@
         "subjects": [
             "Mechanical Engineering"
         ],
-        "website": "http://www.enit.fr/"
+        "website": "https://www.enit.fr/"
     },
     {
         "id": 10143,
@@ -2023,7 +2023,7 @@
             "Agricultural Sciences",
             "Food Science & Technology"
         ],
-        "website": "http://www.ensat.fr/"
+        "website": "https://www.ensat.fr/"
     },
     {
         "id": 10144,
@@ -2091,7 +2091,7 @@
             "Computer Science & Engineering",
             "Mathematics"
         ],
-        "website": "http://www.univ-jfc.fr/"
+        "website": "https://www.univ-jfc.fr/"
     },
     {
         "id": 10148,
@@ -2108,7 +2108,7 @@
             "Mathematics",
             "Mechanical Engineering"
         ],
-        "website": "http://www.univ-tlse3.fr/"
+        "website": "https://www.univ-tlse3.fr/"
     },
     {
         "id": 10149,
@@ -2172,7 +2172,7 @@
             "Agricultural Sciences",
             "Food Science & Technology"
         ],
-        "website": "http://www.purpan.fr/"
+        "website": "https://www.purpan.fr/"
     },
     {
         "id": 10154,
@@ -2200,7 +2200,7 @@
             "Public Health",
             "Telecommunication Engineering"
         ],
-        "website": "http://www.cnam.fr/"
+        "website": "https://www.cnam.fr/"
     },
     {
         "id": 10155,
@@ -2211,7 +2211,7 @@
         "subjects": [
             "Geography"
         ],
-        "website": "http://www.cnam.fr/"
+        "website": "https://www.cnam.fr/"
     },
     {
         "id": 10156,
@@ -2310,7 +2310,7 @@
         "subjects": [
             "Civil Engineering"
         ],
-        "website": "http://www.eivp-paris.fr/"
+        "website": "https://www.eivp-paris.fr/"
     },
     {
         "id": 10163,
@@ -2339,7 +2339,7 @@
             "Automation & Control",
             "Electrical & Electronic Engineering"
         ],
-        "website": "http://www.ece.fr/"
+        "website": "https://www.ece.fr/"
     },
     {
         "id": 10165,
@@ -2367,7 +2367,7 @@
             "Electrical & Electronic Engineering",
             "Mathematics"
         ],
-        "website": "http://www.isep.fr/"
+        "website": "https://www.isep.fr/"
     },
     {
         "id": 10167,
@@ -2380,7 +2380,7 @@
             "Electrical & Electronic Engineering",
             "Mechanical Engineering"
         ],
-        "website": "http://www.icam.fr/"
+        "website": "https://www.icam.fr/"
     },
     {
         "id": 10168,
@@ -2625,7 +2625,7 @@
             "Computer Science & Engineering",
             "Mathematics"
         ],
-        "website": "http://www.ensiie.fr/"
+        "website": "https://www.ensiie.fr/"
     },
     {
         "id": 10187,
@@ -2652,7 +2652,7 @@
             "Mathematics",
             "Mechanical Engineering"
         ],
-        "website": "http://www.isty.uvsq.fr/"
+        "website": "https://www.isty.uvsq.fr/"
     },
     {
         "id": 10189,
@@ -2739,7 +2739,7 @@
         "subjects": [
             "Biological Sciences"
         ],
-        "website": "http://www.ebi-edu.com/"
+        "website": "https://www.ebi-edu.com/"
     },
     {
         "id": 10195,
@@ -2767,7 +2767,7 @@
             "Management",
             "Mechanical Engineering"
         ],
-        "website": "http://www.epf.fr/"
+        "website": "https://www.epf.fr/"
     },
     {
         "id": 10197,
@@ -2778,7 +2778,7 @@
         "subjects": [
             "Energy Science & Engineering"
         ],
-        "website": "http://www.ecam-epmi.fr/"
+        "website": "https://www.ecam-epmi.fr/"
     },
     {
         "id": 10198,
@@ -2792,7 +2792,7 @@
             "Electrical & Electronic Engineering",
             "Transportation Science & Technology"
         ],
-        "website": "http://www.estaca.fr/"
+        "website": "https://www.estaca.fr/"
     },
     {
         "id": 10199,
@@ -2829,7 +2829,7 @@
         "subjects": [
             "Materials Science & Engineering"
         ],
-        "website": "http://www.esff.fr/"
+        "website": "https://www.esff.fr/"
     },
     {
         "id": 10202,
@@ -2889,7 +2889,7 @@
             "Mathematics",
             "Mechanical Engineering"
         ],
-        "website": "http://www.cesi.fr/"
+        "website": "https://www.cesi.fr/"
     },
     {
         "id": 10206,
@@ -2902,7 +2902,7 @@
             "Geography",
             "Law"
         ],
-        "website": "http://univ-avignon.fr/"
+        "website": "https://univ-avignon.fr/"
     },
     {
         "id": 10207,
@@ -3203,7 +3203,7 @@
             "Mechanical Engineering",
             "Textile Science & Engineering"
         ],
-        "website": "http://www.uha.fr/"
+        "website": "https://www.uha.fr/"
     },
     {
         "id": 10226,
@@ -3351,7 +3351,7 @@
             "Law",
             "Mining & Mineral Engineering"
         ],
-        "website": "http://unc.nc/"
+        "website": "https://unc.nc/"
     },
     {
         "id": 10235,
@@ -3402,7 +3402,7 @@
             "Law",
             "Marine/Ocean Engineering"
         ],
-        "website": "http://www.univ-ag.fr/"
+        "website": "https://www.univ-ag.fr/"
     },
     {
         "id": 10238,
@@ -3415,7 +3415,7 @@
             "Geography",
             "Law"
         ],
-        "website": "http://www.univ-ag.fr/organisation-fonctionnement/pole-martinique"
+        "website": "https://www.univ-ag.fr/organisation-fonctionnement/pole-martinique"
     },
     {
         "id": 10239,
@@ -3488,7 +3488,7 @@
             "Geography",
             "Law"
         ],
-        "website": "http://www.u-pec.fr/"
+        "website": "https://www.u-pec.fr/"
     },
     {
         "id": 10244,
@@ -3529,7 +3529,7 @@
             "Geography",
             "Law"
         ],
-        "website": "http://www.pantheonsorbonne.fr/"
+        "website": "https://www.pantheonsorbonne.fr/"
     },
     {
         "id": 10247,
@@ -3609,7 +3609,7 @@
             "Oceanography",
             "Public Health"
         ],
-        "website": "http://www.uvsq.fr/"
+        "website": "https://www.uvsq.fr/"
     },
     {
         "id": 10252,
@@ -3686,7 +3686,7 @@
             "Law",
             "Marine/Ocean Engineering"
         ],
-        "website": "http://www.upf.pf/fr"
+        "website": "https://www.upf.pf/fr"
     },
     {
         "id": 10257,
@@ -3895,7 +3895,7 @@
             "Law",
             "Management"
         ],
-        "website": "http://iut.univ-lyon3.fr"
+        "website": "https://iut.univ-lyon3.fr"
     },
     {
         "id": 10273,
@@ -3909,7 +3909,7 @@
             "Chemistry",
             "Computer Science & Engineering"
         ],
-        "website": "http://www.iut-aisne.u-picardie.fr"
+        "website": "https://www.iut-aisne.u-picardie.fr"
     },
     {
         "id": 10274,
@@ -3924,7 +3924,7 @@
             "Computer Science & Engineering",
             "Mechanical Engineering"
         ],
-        "website": "http://iut.univ-amu.fr"
+        "website": "https://iut.univ-amu.fr"
     },
     {
         "id": 10275,
@@ -3938,7 +3938,7 @@
             "Electrical & Electronic Engineering",
             "Mechanical Engineering"
         ],
-        "website": "http://www.iut-amiens.fr"
+        "website": "https://www.iut-amiens.fr"
     },
     {
         "id": 10276,
@@ -3951,7 +3951,7 @@
             "Electrical & Electronic Engineering",
             "Mechanical Engineering"
         ],
-        "website": "http://www.iut.univ-angers.fr"
+        "website": "https://www.iut.univ-angers.fr"
     },
     {
         "id": 10277,
@@ -3965,7 +3965,7 @@
             "Materials Science & Engineering",
             "Mechanical Engineering"
         ],
-        "website": "http://iut-angouleme.univ-poitiers.fr"
+        "website": "https://iut-angouleme.univ-poitiers.fr"
     },
     {
         "id": 10278,
@@ -3979,7 +3979,7 @@
             "Electrical & Electronic Engineering",
             "Mechanical Engineering"
         ],
-        "website": "http://www.iut-acy.univ-savoie.fr"
+        "website": "https://www.iut-acy.univ-savoie.fr"
     },
     {
         "id": 10279,
@@ -4007,7 +4007,7 @@
             "Computer Science & Engineering",
             "Mechanical Engineering"
         ],
-        "website": "http://www.iutbayonne.univ-pau.fr"
+        "website": "https://www.iutbayonne.univ-pau.fr"
     },
     {
         "id": 10281,
@@ -4021,7 +4021,7 @@
             "Electrical & Electronic Engineering",
             "Mechanical Engineering"
         ],
-        "website": "http://iut-bv.umlp.fr"
+        "website": "https://iut-bv.umlp.fr"
     },
     {
         "id": 10282,
@@ -4035,7 +4035,7 @@
             "Electrical & Electronic Engineering",
             "Mechanical Engineering"
         ],
-        "website": "http://iut-bethune.univ-artois.fr"
+        "website": "https://iut-bethune.univ-artois.fr"
     },
     {
         "id": 10283,
@@ -4062,7 +4062,7 @@
             "Computer Science & Engineering",
             "Mechanical Engineering"
         ],
-        "website": "http://www.iut-blagnac.fr"
+        "website": "https://www.iut-blagnac.fr"
     },
     {
         "id": 10285,
@@ -4076,7 +4076,7 @@
             "Communication",
             "Computer Science & Engineering"
         ],
-        "website": "http://iut-blois.univ-tours.fr"
+        "website": "https://iut-blois.univ-tours.fr"
     },
     {
         "id": 10286,
@@ -4090,7 +4090,7 @@
             "Nursing",
             "Public Health"
         ],
-        "website": "http://www.iut-bobigny.univ-paris13.fr"
+        "website": "https://www.iut-bobigny.univ-paris13.fr"
     },
     {
         "id": 10287,
@@ -4105,7 +4105,7 @@
             "Electrical & Electronic Engineering",
             "Mechanical Engineering"
         ],
-        "website": "http://www.iut.u-bordeaux.fr"
+        "website": "https://www.iut.u-bordeaux.fr"
     },
     {
         "id": 10288,
@@ -4117,7 +4117,7 @@
             "Communication",
             "Hospitality & Tourism Management"
         ],
-        "website": "http://www.iut.u-bordeaux-montaigne.fr"
+        "website": "https://www.iut.u-bordeaux-montaigne.fr"
     },
     {
         "id": 10289,
@@ -4145,7 +4145,7 @@
             "Electrical & Electronic Engineering",
             "Mechanical Engineering"
         ],
-        "website": "http://www.iut-brest.fr"
+        "website": "https://www.iut-brest.fr"
     },
     {
         "id": 10291,
@@ -4159,7 +4159,7 @@
             "Materials Science & Engineering",
             "Mechanical Engineering"
         ],
-        "website": "http://www.iut-cachan.universite-paris-saclay.fr"
+        "website": "https://www.iut-cachan.universite-paris-saclay.fr"
     },
     {
         "id": 10292,
@@ -4186,7 +4186,7 @@
             "Electrical & Electronic Engineering",
             "Mechanical Engineering"
         ],
-        "website": "http://iutchalon.ube.fr"
+        "website": "https://iutchalon.ube.fr"
     },
     {
         "id": 10294,
@@ -4200,7 +4200,7 @@
             "Communication",
             "Mechanical Engineering"
         ],
-        "website": "http://www.iut-chy.univ-smb.fr"
+        "website": "https://www.iut-chy.univ-smb.fr"
     },
     {
         "id": 10295,
@@ -4213,7 +4213,7 @@
             "Business Administration",
             "Chemical Engineering"
         ],
-        "website": "http://www.univ-orleans.fr/iut-chartres"
+        "website": "https://www.univ-orleans.fr/iut-chartres"
     },
     {
         "id": 10296,
@@ -4228,7 +4228,7 @@
             "Computer Science & Engineering",
             "Mechanical Engineering"
         ],
-        "website": "http://iut.uca.fr"
+        "website": "https://iut.uca.fr"
     },
     {
         "id": 10297,
@@ -4241,7 +4241,7 @@
             "Business Administration",
             "Mechanical Engineering"
         ],
-        "website": "http://www.iutcolmar.uha.fr"
+        "website": "https://www.iutcolmar.uha.fr"
     },
     {
         "id": 10298,
@@ -4254,7 +4254,7 @@
             "Business Administration",
             "Environmental Science & Engineering"
         ],
-        "website": "http://iut.univ-corse.fr"
+        "website": "https://iut.univ-corse.fr"
     },
     {
         "id": 10299,
@@ -4268,7 +4268,7 @@
             "Civil Engineering",
             "Mechanical Engineering"
         ],
-        "website": "http://iut.u-pec.fr"
+        "website": "https://iut.u-pec.fr"
     },
     {
         "id": 10300,
@@ -4282,7 +4282,7 @@
             "Electrical & Electronic Engineering",
             "Mechanical Engineering"
         ],
-        "website": "http://iutdijon.u-bourgogne.fr"
+        "website": "https://iutdijon.u-bourgogne.fr"
     },
     {
         "id": 10301,
@@ -4296,7 +4296,7 @@
             "Materials Science & Engineering",
             "Mechanical Engineering"
         ],
-        "website": "http://iut-epinal.univ-lorraine.fr"
+        "website": "https://iut-epinal.univ-lorraine.fr"
     },
     {
         "id": 10302,
@@ -4337,7 +4337,7 @@
             "Materials Science & Engineering",
             "Mechanical Engineering"
         ],
-        "website": "http://iut-figeac.univ-tlse2.fr"
+        "website": "https://iut-figeac.univ-tlse2.fr"
     },
     {
         "id": 10305,
@@ -4351,7 +4351,7 @@
             "Electrical & Electronic Engineering",
             "Mechanical Engineering"
         ],
-        "website": "http://iut-grand-ouest-normandie.unicaen.fr"
+        "website": "https://iut-grand-ouest-normandie.unicaen.fr"
     },
     {
         "id": 10306,
@@ -4365,7 +4365,7 @@
             "Materials Science & Engineering",
             "Mechanical Engineering"
         ],
-        "website": "http://iut1.univ-grenoble-alpes.fr"
+        "website": "https://iut1.univ-grenoble-alpes.fr"
     },
     {
         "id": 10307,
@@ -4379,7 +4379,7 @@
             "Economics",
             "Statistics"
         ],
-        "website": "http://www.iut2.univ-grenoble-alpes.fr"
+        "website": "https://www.iut2.univ-grenoble-alpes.fr"
     },
     {
         "id": 10308,
@@ -4405,7 +4405,7 @@
             "Electrical & Electronic Engineering",
             "Mechanical Engineering"
         ],
-        "website": "http://iuthaguenau.unistra.fr"
+        "website": "https://iuthaguenau.unistra.fr"
     },
     {
         "id": 10310,
@@ -4419,7 +4419,7 @@
             "Materials Science & Engineering",
             "Mechanical Engineering"
         ],
-        "website": "http://www.iut-longwy.univ-lorraine.fr"
+        "website": "https://www.iut-longwy.univ-lorraine.fr"
     },
     {
         "id": 10311,
@@ -4431,7 +4431,7 @@
             "Business Administration",
             "Mechanical Engineering"
         ],
-        "website": "http://www.univ-orleans.fr/iut-indre"
+        "website": "https://www.univ-orleans.fr/iut-indre"
     },
     {
         "id": 10312,
@@ -4444,7 +4444,7 @@
             "Computer Science & Engineering",
             "Environmental Science & Engineering"
         ],
-        "website": "http://www.univ-guyane.fr"
+        "website": "https://www.univ-guyane.fr"
     },
     {
         "id": 10313,
@@ -4458,7 +4458,7 @@
             "Computer Science & Engineering",
             "Mechanical Engineering"
         ],
-        "website": "http://iut.univ-reunion.fr"
+        "website": "https://iut.univ-reunion.fr"
     },
     {
         "id": 10314,
@@ -4472,7 +4472,7 @@
             "Communication",
             "Computer Science & Engineering"
         ],
-        "website": "http://www.iutlaroche.univ-nantes.fr/"
+        "website": "https://www.iutlaroche.univ-nantes.fr/"
     },
     {
         "id": 10315,
@@ -4486,7 +4486,7 @@
             "Computer Science & Engineering",
             "Environmental Science & Engineering"
         ],
-        "website": "http://www.iut-larochelle.fr"
+        "website": "https://www.iut-larochelle.fr"
     },
     {
         "id": 10316,
@@ -4527,7 +4527,7 @@
             "Materials Science & Engineering",
             "Mechanical Engineering"
         ],
-        "website": "http://iutlecreusot.u-bourgogne.fr"
+        "website": "https://iutlecreusot.u-bourgogne.fr"
     },
     {
         "id": 10319,
@@ -4540,7 +4540,7 @@
             "Chemical Engineering",
             "Computer Science & Engineering"
         ],
-        "website": "http://www-iut.univ-lehavre.fr"
+        "website": "https://www-iut.univ-lehavre.fr"
     },
     {
         "id": 10320,
@@ -4554,7 +4554,7 @@
             "Materials Science & Engineering",
             "Mechanical Engineering"
         ],
-        "website": "http://iut.univ-lemans.fr"
+        "website": "https://iut.univ-lemans.fr"
     },
     {
         "id": 10321,
@@ -4568,7 +4568,7 @@
             "Communication",
             "Computer Science & Engineering"
         ],
-        "website": "http://www.iut-lens.univ-artois.fr/"
+        "website": "https://www.iut-lens.univ-artois.fr/"
     },
     {
         "id": 10322,
@@ -4598,7 +4598,7 @@
             "Materials Science & Engineering",
             "Mechanical Engineering"
         ],
-        "website": "http://www.iut.unilim.fr"
+        "website": "https://www.iut.unilim.fr"
     },
     {
         "id": 10324,
@@ -4641,7 +4641,7 @@
             "Electrical & Electronic Engineering",
             "Mechanical Engineering"
         ],
-        "website": "http://iut.univ-lyon1.fr/"
+        "website": "https://iut.univ-lyon1.fr/"
     },
     {
         "id": 10327,
@@ -4655,7 +4655,7 @@
             "Computer Science & Engineering",
             "Statistics"
         ],
-        "website": "http://iut.univ-lyon2.fr"
+        "website": "https://iut.univ-lyon2.fr"
     },
     {
         "id": 10328,
@@ -4669,7 +4669,7 @@
             "Electrical & Electronic Engineering",
             "Mechanical Engineering"
         ],
-        "website": "http://www.iut-mantes.uvsq.fr"
+        "website": "https://www.iut-mantes.uvsq.fr"
     },
     {
         "id": 10329,
@@ -4710,7 +4710,7 @@
             "Electrical & Electronic Engineering",
             "Mechanical Engineering"
         ],
-        "website": "http://www.iut-metz.univ-lorraine.fr"
+        "website": "https://www.iut-metz.univ-lorraine.fr"
     },
     {
         "id": 10332,
@@ -4725,7 +4725,7 @@
             "Computer Science & Engineering",
             "Mechanical Engineering"
         ],
-        "website": "http://www.iut-montpellier-sete.fr"
+        "website": "https://www.iut-montpellier-sete.fr"
     },
     {
         "id": 10333,
@@ -4738,7 +4738,7 @@
             "Communication",
             "Computer Science & Engineering"
         ],
-        "website": "http://www.iut.univ-paris8.fr"
+        "website": "https://www.iut.univ-paris8.fr"
     },
     {
         "id": 10334,
@@ -4752,7 +4752,7 @@
             "Materials Science & Engineering",
             "Mechanical Engineering"
         ],
-        "website": "http://www.iut-moselle-est.univ-lorraine.fr/"
+        "website": "https://www.iut-moselle-est.univ-lorraine.fr/"
     },
     {
         "id": 10335,
@@ -4766,7 +4766,7 @@
             "Mechanical Engineering",
             "Textile Science & Engineering"
         ],
-        "website": "http://www.iutmulhouse.uha.fr"
+        "website": "https://www.iutmulhouse.uha.fr"
     },
     {
         "id": 10336,
@@ -4792,7 +4792,7 @@
             "Business Administration",
             "Communication"
         ],
-        "website": "http://iut-charlemagne.univ-lorraine.fr"
+        "website": "https://iut-charlemagne.univ-lorraine.fr"
     },
     {
         "id": 10338,
@@ -4807,7 +4807,7 @@
             "Electrical & Electronic Engineering",
             "Mechanical Engineering"
         ],
-        "website": "http://www.univ-nantes.fr/iutnantes"
+        "website": "https://www.univ-nantes.fr/iutnantes"
     },
     {
         "id": 10339,
@@ -4835,7 +4835,7 @@
             "Electrical & Electronic Engineering",
             "Mechanical Engineering"
         ],
-        "website": "http://www.iut-nimes.fr"
+        "website": "https://www.iut-nimes.fr"
     },
     {
         "id": 10341,
@@ -4849,7 +4849,7 @@
             "Electrical & Electronic Engineering",
             "Mechanical Engineering"
         ],
-        "website": "http://www.iut-nfc.univ-fcomte.fr"
+        "website": "https://www.iut-nfc.univ-fcomte.fr"
     },
     {
         "id": 10342,
@@ -4876,7 +4876,7 @@
             "Electrical & Electronic Engineering",
             "Mechanical Engineering"
         ],
-        "website": "http://www.iut-oise.u-picardie.fr/"
+        "website": "https://www.iut-oise.u-picardie.fr/"
     },
     {
         "id": 10344,
@@ -4890,7 +4890,7 @@
             "Electrical & Electronic Engineering",
             "Mechanical Engineering"
         ],
-        "website": "http://www.univ-orleans.fr/iut-orleans/"
+        "website": "https://www.univ-orleans.fr/iut-orleans/"
     },
     {
         "id": 10346,
@@ -4917,7 +4917,7 @@
             "Communication",
             "Computer Science & Engineering"
         ],
-        "website": "http://www.iut.univ-paris7.fr"
+        "website": "https://www.iut.univ-paris7.fr"
     },
     {
         "id": 10348,
@@ -4944,7 +4944,7 @@
             "Computer Science & Engineering",
             "Hospitality & Tourism Management"
         ],
-        "website": "http://iut.univ-perp.fr"
+        "website": "https://iut.univ-perp.fr"
     },
     {
         "id": 10350,
@@ -4959,7 +4959,7 @@
             "Electrical & Electronic Engineering",
             "Mechanical Engineering"
         ],
-        "website": "http://iutp.univ-poitiers.fr"
+        "website": "https://iutp.univ-poitiers.fr"
     },
     {
         "id": 10351,
@@ -4973,7 +4973,7 @@
             "Communication",
             "Food Science & Technology"
         ],
-        "website": "http://www.univ-brest.fr/iut-quimper/"
+        "website": "https://www.univ-brest.fr/iut-quimper/"
     },
     {
         "id": 10352,
@@ -4987,7 +4987,7 @@
             "Electrical & Electronic Engineering",
             "Mechanical Engineering"
         ],
-        "website": "http://www.iut-rcc.fr"
+        "website": "https://www.iut-rcc.fr"
     },
     {
         "id": 10353,
@@ -5002,7 +5002,7 @@
             "Electrical & Electronic Engineering",
             "Mechanical Engineering"
         ],
-        "website": "http://iut-rennes.univ-rennes.fr"
+        "website": "https://iut-rennes.univ-rennes.fr"
     },
     {
         "id": 10354,
@@ -5016,7 +5016,7 @@
             "Mechanical Engineering",
             "Textile Science & Engineering"
         ],
-        "website": "http://www.iut-roanne.fr"
+        "website": "https://www.iut-roanne.fr"
     },
     {
         "id": 10355,
@@ -5029,7 +5029,7 @@
             "Business Administration",
             "Computer Science & Engineering"
         ],
-        "website": "http://www.iut-rodez.fr"
+        "website": "https://www.iut-rodez.fr"
     },
     {
         "id": 10356,
@@ -5043,7 +5043,7 @@
             "Electrical & Electronic Engineering",
             "Mechanical Engineering"
         ],
-        "website": "http://iutrouen.univ-rouen.fr"
+        "website": "https://iutrouen.univ-rouen.fr"
     },
     {
         "id": 10357,
@@ -5096,7 +5096,7 @@
             "Electrical & Electronic Engineering",
             "Mechanical Engineering"
         ],
-        "website": "http://www.iut.univ-st-etienne.fr/"
+        "website": "https://www.iut.univ-st-etienne.fr/"
     },
     {
         "id": 10361,
@@ -5137,7 +5137,7 @@
             "Finance",
             "Management"
         ],
-        "website": "http://www.iut-sceaux.universite-paris-saclay.fr/"
+        "website": "https://www.iut-sceaux.universite-paris-saclay.fr/"
     },
     {
         "id": 10364,
@@ -5151,7 +5151,7 @@
             "Computer Science & Engineering",
             "Mechanical Engineering"
         ],
-        "website": "http://www.iutsf.u-pec.fr/"
+        "website": "https://www.iutsf.u-pec.fr/"
     },
     {
         "id": 10365,
@@ -5165,7 +5165,7 @@
             "Computer Science & Engineering",
             "Mechanical Engineering"
         ],
-        "website": "http://iutrs.unistra.fr"
+        "website": "https://iutrs.unistra.fr"
     },
     {
         "id": 10366,
@@ -5178,7 +5178,7 @@
             "Electrical & Electronic Engineering",
             "Mechanical Engineering"
         ],
-        "website": "http://www.iut-tarbes.fr/"
+        "website": "https://www.iut-tarbes.fr/"
     },
     {
         "id": 10367,
@@ -5192,7 +5192,7 @@
             "Civil Engineering",
             "Mechanical Engineering"
         ],
-        "website": "http://www.iut-thionville-yutz.univ-lorraine.fr/"
+        "website": "https://www.iut-thionville-yutz.univ-lorraine.fr/"
     },
     {
         "id": 10368,
@@ -5206,7 +5206,7 @@
             "Materials Science & Engineering",
             "Mechanical Engineering"
         ],
-        "website": "http://iut.univ-tln.fr"
+        "website": "https://iut.univ-tln.fr"
     },
     {
         "id": 10369,
@@ -5220,7 +5220,7 @@
             "Computer Science & Engineering",
             "Mechanical Engineering"
         ],
-        "website": "http://iut.univ-tlse3.fr"
+        "website": "https://iut.univ-tlse3.fr"
     },
     {
         "id": 10370,
@@ -5234,7 +5234,7 @@
             "Civil Engineering",
             "Computer Science & Engineering"
         ],
-        "website": "http://www.iut.univ-tours.fr"
+        "website": "https://www.iut.univ-tours.fr"
     },
     {
         "id": 10371,
@@ -5274,7 +5274,7 @@
             "Electrical & Electronic Engineering",
             "Mechanical Engineering"
         ],
-        "website": "http://www.iut-valence.fr"
+        "website": "https://www.iut-valence.fr"
     },
     {
         "id": 10374,
@@ -5288,7 +5288,7 @@
             "Electrical & Electronic Engineering",
             "Mechanical Engineering"
         ],
-        "website": "http://www.uphf.fr/IUT"
+        "website": "https://www.uphf.fr/IUT"
     },
     {
         "id": 10375,
@@ -5301,7 +5301,7 @@
             "Computer Science & Engineering",
             "Statistics"
         ],
-        "website": "http://www.iutvannes.fr"
+        "website": "https://www.iutvannes.fr"
     },
     {
         "id": 10376,
@@ -5328,7 +5328,7 @@
             "Electrical & Electronic Engineering",
             "Mechanical Engineering"
         ],
-        "website": "http://cva.parisnanterre.fr"
+        "website": "https://cva.parisnanterre.fr"
     },
     {
         "id": 10378,
@@ -5342,7 +5342,7 @@
             "Electrical & Electronic Engineering",
             "Mechanical Engineering"
         ],
-        "website": "http://iutv.univ-paris13.fr"
+        "website": "https://iutv.univ-paris13.fr"
     },
     {
         "id": 10379,
@@ -5355,6 +5355,6 @@
             "Chemical Engineering",
             "Chemistry"
         ],
-        "website": "http://iutlps.unistra.fr"
+        "website": "https://iutlps.unistra.fr"
     }
 ]
