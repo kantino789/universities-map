@@ -5,7 +5,18 @@
         "title": "École centrale de Marseille",
         "location": "43.34582, 5.43477",
         "country": "FR",
-        "subjects": [],
+        "subjects": [
+            "Aerospace Engineering",
+            "Mathematics",
+            "Chemical Engineering",
+            "Civil Engineering",
+            "Computer Science & Engineering",
+            "Electrical & Electronic Engineering",
+            "Energy Science & Engineering",
+            "Materials Science & Engineering",
+            "Mechanical Engineering",
+            "Physics"
+        ],
         "website": "https://www.centrale-mediterranee.fr/"
     },
     {
@@ -37,7 +48,13 @@
         "title": "École de l'air et de l'espace",
         "location": "43.52440, 5.01670",
         "country": "FR",
-        "subjects": [],
+        "subjects": [
+            "Aerospace Engineering",
+            "Computer Science & Engineering",
+            "Electrical & Electronic Engineering",
+            "Mechanical Engineering",
+            "Telecommunication Engineering"
+        ],
         "website": "https://www.ecole-air-espace.fr/"
     },
     {
@@ -283,7 +300,12 @@
         "title": "École supérieure des technologies industrielles avancées",
         "location": "43.47500, -1.51600",
         "country": "FR",
-        "subjects": [],
+        "subjects": [
+            "Automation & Control",
+            "Electrical & Electronic Engineering",
+            "Mechanical Engineering",
+            "Materials Science & Engineering"
+        ],
         "website": "https://www.estia.fr/"
     },
     {
@@ -528,7 +550,15 @@
         "title": "École centrale de Lille",
         "location": "50.60990, 3.13750",
         "country": "FR",
-        "subjects": [],
+        "subjects": [
+            "Automation & Control",
+            "Civil Engineering",
+            "Computer Science & Engineering",
+            "Electrical & Electronic Engineering",
+            "Energy Science & Engineering",
+            "Materials Science & Engineering",
+            "Mechanical Engineering"
+        ],
         "website": "http://centralelille.fr/"
     },
     {
@@ -657,16 +687,27 @@
     {
         "id": 10048,
         "type": "École d'ingénieur",
-        "title": "JUNIA (ex Yncréa Hauts-de-France) (ex groupe HEI-ISA-ISEN) / École des hautes études d'ingénieur",
+        "title": "JUNIA / École des hautes études d'ingénieur",
         "location": "50.63330, 3.06670",
         "country": "FR",
-        "subjects": [],
+        "subjects": [
+            "Agricultural Sciences",
+            "Artificial Intelligence",
+            "Biological Sciences",
+            "Biotechnology",
+            "Civil Engineering",
+            "Computer Science & Engineering",
+            "Electrical & Electronic Engineering",
+            "Energy Science & Engineering",
+            "Environmental Science & Engineering",
+            "Mechanical Engineering"
+        ],
         "website": "https://www.junia.com/fr/junia/programme-grande-ecole-hei/"
     },
     {
         "id": 10049,
         "type": "École d'ingénieur",
-        "title": "JUNIA (ex Yncréa Hauts-de-France) (ex groupe HEI-ISA-ISEN) / Institut supérieur de l'électronique et du numérique",
+        "title": "JUNIA / Institut supérieur de l'électronique et du numérique",
         "location": "50.63330, 3.06670",
         "country": "FR",
         "subjects": [
@@ -880,7 +921,14 @@
         "title": "ECAM LaSalle",
         "location": "48.58390, 7.74550",
         "country": "FR",
-        "subjects": [],
+        "subjects": [
+            "Automation & Control",
+            "Electrical & Electronic Engineering",
+            "Energy Science & Engineering",
+            "Materials Science & Engineering",
+            "Mechanical Engineering",
+            "Robotic Science & Engineering"
+        ],
         "website": "http://www.ecam.fr/"
     },
     {
@@ -1608,7 +1656,13 @@
         "title": "École nationale d'ingénieurs de Brest",
         "location": "48.39080, -4.48640",
         "country": "FR",
-        "subjects": [],
+        "subjects": [
+            "Computer Science & Engineering",
+            "Electrical & Electronic Engineering",
+            "Mechanical Engineering",
+            "Robotic Science & Engineering",
+            "Telecommunication Engineering"
+        ],
         "website": "https://www.enib.fr/"
     },
     {
@@ -1716,7 +1770,13 @@
         "title": "École navale",
         "location": "48.28330, -4.50000",
         "country": "FR",
-        "subjects": [],
+        "subjects": [
+            "Marine/Ocean Engineering",
+            "Mechanical Engineering",
+            "Electrical & Electronic Engineering",
+            "Computer Science & Engineering",
+            "Telecommunication Engineering"
+        ],
         "website": "https://www.ecole-navale.fr/"
     },
     {
@@ -1738,7 +1798,12 @@
         "title": "École spéciale militaire de Saint-Cyr",
         "location": "47.92500, 2.13330",
         "country": "FR",
-        "subjects": [],
+        "subjects": [
+            "Computer Science & Engineering",
+            "Electrical & Electronic Engineering",
+            "Mechanical Engineering",
+            "Political Sciences"
+        ],
         "website": "https://www.terre.defense.gouv.fr/amscc"
     },
     {
@@ -2088,7 +2153,13 @@
         "title": "École nationale supérieure des mines d'Albi-Carmaux",
         "location": "43.92970, 2.14810",
         "country": "FR",
-        "subjects": [],
+        "subjects": [
+            "Chemical Engineering",
+            "Energy Science & Engineering",
+            "Environmental Science & Engineering",
+            "Materials Science & Engineering",
+            "Mining & Mineral Engineering"
+        ],
         "website": "https://www.imt-mines-albi.fr/"
     },
     {
@@ -2247,7 +2318,15 @@
         "title": "École supérieure de physique et de chimie industrielles de la ville de Paris",
         "location": "48.84470, 2.34860",
         "country": "FR",
-        "subjects": [],
+        "subjects": [
+            "Biological Sciences",
+            "Biomedical Engineering",
+            "Chemical Engineering",
+            "Chemistry",
+            "Materials Science & Engineering",
+            "Nanoscience & Nanotechnology",
+            "Physics"
+        ],
         "website": "https://www.espci.psl.eu/"
     },
     {
@@ -2371,7 +2450,14 @@
         "title": "École nationale des ponts et chaussées",
         "location": "48.84150, 2.58540",
         "country": "FR",
-        "subjects": [],
+        "subjects": [
+            "Civil Engineering",
+            "Economics",
+            "Energy Science & Engineering",
+            "Environmental Science & Engineering",
+            "Transportation Science & Technology",
+            "Water Resources"
+        ],
         "website": "https://www.ecoledesponts.fr/"
     },
     {
@@ -2500,7 +2586,19 @@
         "title": "CentraleSupélec",
         "location": "48.70900, 2.16440",
         "country": "FR",
-        "subjects": [],
+        "subjects": [
+            "Artificial Intelligence",
+            "Automation & Control",
+            "Computer Science & Engineering",
+            "Electrical & Electronic Engineering",
+            "Energy Science & Engineering",
+            "Management",
+            "Materials Science & Engineering",
+            "Mathematics",
+            "Mechanical Engineering",
+            "Physics",
+            "Telecommunication Engineering"
+        ],
         "website": "https://www.centralesupelec.fr/"
     },
     {
@@ -2590,7 +2688,21 @@
         "title": "École polytechnique",
         "location": "48.71750, 2.21250",
         "country": "FR",
-        "subjects": [],
+        "subjects": [
+            "Artificial Intelligence",
+            "Biological Sciences",
+            "Chemical Engineering",
+            "Chemistry",
+            "Computer Science & Engineering",
+            "Earth Sciences",
+            "Economics",
+            "Electrical & Electronic Engineering",
+            "Energy Science & Engineering",
+            "Materials Science & Engineering",
+            "Mathematics",
+            "Mechanical Engineering",
+            "Physics"
+        ],
         "website": "https://www.polytechnique.edu/"
     },
     {
@@ -2700,7 +2812,12 @@
         "title": "École supérieure d'ingénieurs Léonard-de-Vinci",
         "location": "48.89170, 2.23890",
         "country": "FR",
-        "subjects": [],
+        "subjects": [
+            "Artificial Intelligence",
+            "Computer Science & Engineering",
+            "Mechanical Engineering",
+            "Robotic Science & Engineering"
+        ],
         "website": "https://www.esilv.fr/"
     },
     {
@@ -2732,7 +2849,17 @@
         "title": "École nationale supérieure de techniques avancées",
         "location": "48.71750, 2.21250",
         "country": "FR",
-        "subjects": [],
+        "subjects": [
+            "Mathematics",
+            "Automation & Control",
+            "Chemical Engineering",
+            "Computer Science & Engineering",
+            "Electrical & Electronic Engineering",
+            "Energy Science & Engineering",
+            "Marine/Ocean Engineering",
+            "Materials Science & Engineering",
+            "Mechanical Engineering"
+        ],
         "website": "https://ensta.fr/"
     },
     {
@@ -2741,7 +2868,12 @@
         "title": "Télécom Paris",
         "location": "48.71750, 2.21250",
         "country": "FR",
-        "subjects": [],
+        "subjects": [
+            "Artificial Intelligence",
+            "Computer Science & Engineering",
+            "Electrical & Electronic Engineering",
+            "Telecommunication Engineering"
+        ],
         "website": "https://www.telecom-paris.fr/"
     },
     {
@@ -2768,9 +2900,7 @@
         "subjects": [
             "Computer Science & Engineering",
             "Geography",
-            "History & Archaeology",
-            "Law",
-            "Literature & Languages"
+            "Law"
         ],
         "website": "http://univ-avignon.fr/"
     },
@@ -2806,8 +2936,7 @@
             "Agricultural Sciences",
             "Computer Science & Engineering",
             "Law",
-            "Materials Science & Engineering",
-            "Plant Sciences"
+            "Materials Science & Engineering"
         ],
         "website": "https://www.univ-angerslemans.fr/"
     },
@@ -2853,9 +2982,7 @@
         "subjects": [
             "Computer Science & Engineering",
             "Economics",
-            "History & Archaeology",
-            "Law",
-            "Literature & Languages"
+            "Law"
         ],
         "website": "https://www.univ-artois.fr/"
     },
@@ -2886,8 +3013,6 @@
         "subjects": [
             "Communication",
             "Geography",
-            "History & Archaeology",
-            "Literature & Languages",
             "Psychology"
         ],
         "website": "https://www.u-bordeaux-montaigne.fr/"
@@ -3004,8 +3129,7 @@
             "Biological Sciences",
             "Clinical Medicine",
             "Computer Science & Engineering",
-            "Law",
-            "Nuclear Physics"
+            "Law"
         ],
         "website": "https://www.unicaen.fr/"
     },
@@ -3032,10 +3156,8 @@
         "country": "FR",
         "subjects": [
             "Biological Sciences",
-            "Chronometry",
             "Clinical Medicine",
-            "Law",
-            "Optics"
+            "Law"
         ],
         "website": "https://www.umlp.fr/presentation-de-luniversite"
     },
@@ -3061,7 +3183,6 @@
         "location": "4.93260, -52.30190",
         "country": "FR",
         "subjects": [
-            "Biodiversity",
             "Environmental Science & Engineering",
             "Geography",
             "Law",
@@ -3117,10 +3238,8 @@
         "location": "45.85000, 1.25000",
         "country": "FR",
         "subjects": [
-            "Ceramics",
             "Clinical Medicine",
             "Law",
-            "Limnology",
             "Materials Science & Engineering"
         ],
         "website": "https://www.unilim.fr/"
@@ -3152,11 +3271,8 @@
         "location": "43.83670, 4.36000",
         "country": "FR",
         "subjects": [
-            "Design",
-            "History & Archaeology",
             "Nursing",
-            "Psychology",
-            "Risk Management"
+            "Psychology"
         ],
         "website": "https://www.unimes.fr/"
     },
@@ -3189,9 +3305,6 @@
         "location": "43.63330, 3.86670",
         "country": "FR",
         "subjects": [
-            "Art History",
-            "History & Archaeology",
-            "Literature & Languages",
             "Psychology",
             "Sociology"
         ],
@@ -3233,7 +3346,6 @@
         "location": "-22.26800, 166.41830",
         "country": "FR",
         "subjects": [
-            "Biodiversity",
             "Economics",
             "Environmental Science & Engineering",
             "Law",
@@ -3301,9 +3413,7 @@
         "subjects": [
             "Economics",
             "Geography",
-            "History & Archaeology",
-            "Law",
-            "Literature & Languages"
+            "Law"
         ],
         "website": "http://www.univ-ag.fr/organisation-fonctionnement/pole-martinique"
     },
@@ -3317,7 +3427,6 @@
             "Chemistry",
             "Computer Science & Engineering",
             "Law",
-            "Logistics",
             "Marine/Ocean Engineering"
         ],
         "website": "https://www.univ-lehavre.fr/"
@@ -3347,8 +3456,7 @@
             "Civil Engineering",
             "Economics",
             "Materials Science & Engineering",
-            "Transportation Science & Technology",
-            "Urban Planning"
+            "Transportation Science & Technology"
         ],
         "website": "https://www.univ-gustave-eiffel.fr/"
     },
@@ -3390,9 +3498,7 @@
         "country": "FR",
         "subjects": [
             "Economics",
-            "History & Archaeology",
             "Law",
-            "Literature & Languages",
             "Psychology"
         ],
         "website": "https://www.parisnanterre.fr/"
@@ -3421,9 +3527,7 @@
         "subjects": [
             "Economics",
             "Geography",
-            "History & Archaeology",
-            "Law",
-            "Philosophy"
+            "Law"
         ],
         "website": "http://www.pantheonsorbonne.fr/"
     },
@@ -3435,10 +3539,7 @@
         "country": "FR",
         "subjects": [
             "Communication",
-            "Education",
-            "History & Archaeology",
-            "Literature & Languages",
-            "Theatre & Cinema Studies"
+            "Education"
         ],
         "website": "https://www.sorbonne-nouvelle.fr/"
     },
@@ -3473,7 +3574,6 @@
             "Biological Sciences",
             "Computer Science & Engineering",
             "Economics",
-            "Genetics",
             "Law"
         ],
         "website": "https://www.univ-evry.fr/"
@@ -3488,7 +3588,6 @@
             "Biological Sciences",
             "Chemistry",
             "Computer Science & Engineering",
-            "Measurement Science",
             "Physics"
         ],
         "website": "https://www.iut-orsay.universite-paris-saclay.fr/"
@@ -3543,8 +3642,6 @@
         "country": "FR",
         "subjects": [
             "Computer Science & Engineering",
-            "Literature & Languages",
-            "Philosophy",
             "Political Sciences",
             "Psychology"
         ],
@@ -3598,11 +3695,9 @@
         "location": "-20.87890, 55.47640",
         "country": "FR",
         "subjects": [
-            "Biodiversity",
             "Clinical Medicine",
             "Computer Science & Engineering",
-            "Law",
-            "Renewable Energy"
+            "Law"
         ],
         "website": "https://www.univ-reunion.fr/"
     },
@@ -3616,8 +3711,7 @@
             "Chemistry",
             "Clinical Medicine",
             "Law",
-            "Materials Science & Engineering",
-            "Vine & Wine Sciences"
+            "Materials Science & Engineering"
         ],
         "website": "https://www.univ-reims.fr/"
     },
@@ -3647,11 +3741,7 @@
         "location": "48.11970, -1.70140",
         "country": "FR",
         "subjects": [
-            "Arts",
-            "History & Archaeology",
-            "Literature & Languages",
-            "Psychology",
-            "Sports Science"
+            "Psychology"
         ],
         "website": "https://www.univ-rennes2.fr/"
     },
@@ -3678,7 +3768,6 @@
         "country": "FR",
         "subjects": [
             "Computer Science & Engineering",
-            "Design",
             "Materials Science & Engineering",
             "Mechanical Engineering",
             "Transportation Science & Technology"
@@ -3724,10 +3813,8 @@
         "country": "FR",
         "subjects": [
             "Electrical & Electronic Engineering",
-            "Industrial Engineering",
             "Materials Science & Engineering",
-            "Mechanical Engineering",
-            "Sports Science"
+            "Mechanical Engineering"
         ],
         "website": "https://www.uttop.fr/"
     },
@@ -3741,8 +3828,7 @@
             "Business Administration",
             "Clinical Medicine",
             "Computer Science & Engineering",
-            "Materials Science & Engineering",
-            "Optics"
+            "Materials Science & Engineering"
         ],
         "website": "https://www.univ-st-etienne.fr/"
     },
@@ -3793,9 +3879,7 @@
         "subjects": [
             "Clinical Medicine",
             "Computer Science & Engineering",
-            "History & Archaeology",
-            "Law",
-            "Literature & Languages"
+            "Law"
         ],
         "website": "https://www.univ-tours.fr/"
     },
@@ -3865,7 +3949,6 @@
         "subjects": [
             "Business Administration",
             "Electrical & Electronic Engineering",
-            "Logistics",
             "Mechanical Engineering"
         ],
         "website": "http://www.iut.univ-angers.fr"
@@ -3963,8 +4046,7 @@
         "subjects": [
             "Business Administration",
             "Communication",
-            "Computer Science & Engineering",
-            "Networks & Telecommunications"
+            "Computer Science & Engineering"
         ],
         "website": "https://www.iutbeziers.fr"
     },
@@ -4033,9 +4115,7 @@
         "country": "FR",
         "subjects": [
             "Communication",
-            "Hospitality & Tourism Management",
-            "Information Science",
-            "Journalism"
+            "Hospitality & Tourism Management"
         ],
         "website": "http://www.iut.u-bordeaux-montaigne.fr"
     },
@@ -4104,8 +4184,7 @@
         "subjects": [
             "Computer Science & Engineering",
             "Electrical & Electronic Engineering",
-            "Mechanical Engineering",
-            "Optics"
+            "Mechanical Engineering"
         ],
         "website": "http://iutchalon.ube.fr"
     },
@@ -4160,8 +4239,7 @@
         "subjects": [
             "Biological Sciences",
             "Business Administration",
-            "Mechanical Engineering",
-            "Network Systems"
+            "Mechanical Engineering"
         ],
         "website": "http://www.iutcolmar.uha.fr"
     },
@@ -4351,7 +4429,6 @@
         "country": "FR",
         "subjects": [
             "Business Administration",
-            "Logistics",
             "Mechanical Engineering"
         ],
         "website": "http://www.univ-orleans.fr/iut-indre"
@@ -4420,7 +4497,6 @@
         "subjects": [
             "Communication",
             "Computer Science & Engineering",
-            "Optics",
             "Telecommunication Engineering"
         ],
         "website": "https://iut-lannion.univ-rennes.fr/"
@@ -4462,8 +4538,7 @@
         "subjects": [
             "Business Administration",
             "Chemical Engineering",
-            "Computer Science & Engineering",
-            "Logistics"
+            "Computer Science & Engineering"
         ],
         "website": "http://www-iut.univ-lehavre.fr"
     },
@@ -4715,8 +4790,7 @@
         "country": "FR",
         "subjects": [
             "Business Administration",
-            "Communication",
-            "Information Science"
+            "Communication"
         ],
         "website": "http://iut-charlemagne.univ-lorraine.fr"
     },
@@ -4854,8 +4928,7 @@
         "subjects": [
             "Biological Sciences",
             "Business Administration",
-            "Mechanical Engineering",
-            "Thermal Engineering"
+            "Mechanical Engineering"
         ],
         "website": "https://iutpa.univ-pau.fr"
     },
@@ -4995,7 +5068,6 @@
         "subjects": [
             "Business Administration",
             "Computer Science & Engineering",
-            "Logistics",
             "Mechanical Engineering"
         ],
         "website": "https://iutsd.univ-paris13.fr"
@@ -5008,8 +5080,7 @@
         "country": "FR",
         "subjects": [
             "Communication",
-            "Computer Science & Engineering",
-            "Digital Media"
+            "Computer Science & Engineering"
         ],
         "website": "https://iutsd.univ-lorraine.fr/"
     },
@@ -5064,8 +5135,7 @@
         "subjects": [
             "Business Administration",
             "Finance",
-            "Management",
-            "Marketing"
+            "Management"
         ],
         "website": "http://www.iut-sceaux.universite-paris-saclay.fr/"
     },
@@ -5106,8 +5176,7 @@
         "subjects": [
             "Business Administration",
             "Electrical & Electronic Engineering",
-            "Mechanical Engineering",
-            "Sports Science"
+            "Mechanical Engineering"
         ],
         "website": "http://www.iut-tarbes.fr/"
     },
@@ -5175,7 +5244,6 @@
         "country": "FR",
         "subjects": [
             "Business Administration",
-            "Logistics",
             "Management"
         ],
         "website": "https://www.iutt.univ-paris8.fr/"
@@ -5258,8 +5326,7 @@
         "subjects": [
             "Business Administration",
             "Electrical & Electronic Engineering",
-            "Mechanical Engineering",
-            "Thermal Engineering"
+            "Mechanical Engineering"
         ],
         "website": "http://cva.parisnanterre.fr"
     },

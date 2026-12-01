@@ -436,19 +436,14 @@
         "location": "41.85778, 12.48000",
         "country": "IT",
         "subjects": [
-            "Architecture",
             "Business Administration",
             "Civil Engineering",
             "Computer Science & Engineering",
             "Economics",
             "Education",
-            "Engineering",
             "Law",
-            "Literature",
             "Mathematics",
-            "Philosophy",
             "Political Sciences",
-            "Science",
             "Statistics"
         ],
         "website": "https://www.uniroma3.it/"
@@ -477,7 +472,6 @@
             "Economics",
             "Electrical & Electronic Engineering",
             "Law",
-            "Letters and Philosophy",
             "Mechanical Engineering"
         ],
         "website": "https://www.unicas.it/"
@@ -494,8 +488,7 @@
             "Ecology",
             "Economics",
             "Environmental Science & Engineering",
-            "Law",
-            "Modern Languages"
+            "Law"
         ],
         "website": "https://www.unitus.it/"
     },

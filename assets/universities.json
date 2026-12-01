@@ -8040,7 +8040,24 @@
         "title": "CUNY Graduate School and University Center",
         "location": "40.74861, -73.98389",
         "country": "US",
-        "subjects": [],
+        "subjects": [
+            "Biological Sciences",
+            "Business Administration",
+            "Chemistry",
+            "Computer Science & Engineering",
+            "Earth Sciences",
+            "Economics",
+            "Education",
+            "Human Biological Sciences",
+            "Law",
+            "Library & Information Science",
+            "Mathematics",
+            "Physics",
+            "Political Sciences",
+            "Psychology",
+            "Sociology",
+            "Statistics"
+        ],
         "website": "https://www.gc.cuny.edu/"
     },
     {
@@ -16544,7 +16561,21 @@
         "title": "Amherst College",
         "location": "42.37083, -72.51694",
         "country": "US",
-        "subjects": [],
+        "subjects": [
+            "Biological Sciences",
+            "Chemistry",
+            "Computer Science & Engineering",
+            "Earth Sciences",
+            "Ecology",
+            "Economics",
+            "Human Biological Sciences",
+            "Mathematics",
+            "Physics",
+            "Political Sciences",
+            "Psychology",
+            "Sociology",
+            "Statistics"
+        ],
         "website": "http://www.amherst.edu/"
     },
     {
@@ -16588,7 +16619,16 @@
         "title": "Bengbu Medical University",
         "location": "32.91528, 117.38889",
         "country": "CN",
-        "subjects": [],
+        "subjects": [
+            "Biological Sciences",
+            "Biomedical Engineering",
+            "Clinical Medicine",
+            "Human Biological Sciences",
+            "Medical Technology",
+            "Nursing",
+            "Pharmacy & Pharmaceutical Sciences",
+            "Public Health"
+        ],
         "website": "http://www.bbmc.edu.cn/"
     },
     {
@@ -17895,7 +17935,17 @@
         "title": "Xinjiang Medical University",
         "location": "43.83889, 87.59194",
         "country": "CN",
-        "subjects": [],
+        "subjects": [
+            "Biological Sciences",
+            "Biomedical Engineering",
+            "Clinical Medicine",
+            "Dentistry & Oral Sciences",
+            "Human Biological Sciences",
+            "Medical Technology",
+            "Nursing",
+            "Pharmacy & Pharmaceutical Sciences",
+            "Public Health"
+        ],
         "website": "http://www.xjmu.edu.cn/"
     },
     {

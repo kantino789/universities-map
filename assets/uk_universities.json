@@ -1,0 +1,6376 @@
+[
+    {
+        "id": 60000,
+        "type": "University",
+        "title": "University of Aberdeen",
+        "location": "57.16639, -2.10000",
+        "country": "UK",
+        "subjects": [
+            "Biological Sciences",
+            "Biomedical Engineering",
+            "Biotechnology",
+            "Business Administration",
+            "Chemical Engineering",
+            "Chemistry",
+            "Civil Engineering",
+            "Clinical Medicine",
+            "Communication",
+            "Computer Science & Engineering",
+            "Dentistry & Oral Sciences",
+            "Earth Sciences",
+            "Ecology",
+            "Economics",
+            "Education",
+            "Electrical & Electronic Engineering",
+            "Energy Science & Engineering",
+            "Environmental Science & Engineering",
+            "Finance",
+            "Geography",
+            "Law",
+            "Management",
+            "Marine/Ocean Engineering",
+            "Materials Science & Engineering",
+            "Mathematics",
+            "Mechanical Engineering",
+            "Medical Technology",
+            "Nursing",
+            "Pharmacy & Pharmaceutical Sciences",
+            "Physics",
+            "Political Sciences",
+            "Psychology",
+            "Public Administration",
+            "Public Health",
+            "Sociology",
+            "Statistics",
+            "Veterinary Sciences"
+        ],
+        "website": "https://abdn.ac.uk/"
+    },
+    {
+        "id": 60001,
+        "type": "University",
+        "title": "Abertay University",
+        "location": "56.46056, -2.97833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Civil Engineering",
+            "Computer Science & Engineering",
+            "Ecology",
+            "Economics",
+            "Environmental Science & Engineering",
+            "Food Science & Technology",
+            "Management",
+            "Psychology",
+            "Public Health",
+            "Sociology"
+        ],
+        "website": "https://abertay.ac.uk/"
+    },
+    {
+        "id": 60002,
+        "type": "University",
+        "title": "Aberystwyth University",
+        "location": "52.41667, -4.06667",
+        "country": "UK",
+        "subjects": [
+            "Agricultural Sciences",
+            "Biological Sciences",
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Ecology",
+            "Economics",
+            "Education",
+            "Environmental Science & Engineering",
+            "Geography",
+            "Law",
+            "Management",
+            "Marine/Ocean Engineering",
+            "Mathematics",
+            "Physics",
+            "Political Sciences",
+            "Psychology",
+            "Sociology"
+        ],
+        "website": "https://aber.ac.uk/"
+    },
+    {
+        "id": 60003,
+        "type": "University",
+        "title": "Anglia Ruskin University",
+        "location": "52.20333, 0.13833",
+        "country": "UK",
+        "subjects": [
+            "Biological Sciences",
+            "Business Administration",
+            "Clinical Medicine",
+            "Communication",
+            "Computer Science & Engineering",
+            "Education",
+            "Law",
+            "Management",
+            "Nursing",
+            "Psychology",
+            "Public Health",
+            "Sociology"
+        ],
+        "website": "https://aru.ac.uk/"
+    },
+    {
+        "id": 60004,
+        "type": "University",
+        "title": "Arden University",
+        "location": "52.37833, -1.51833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Finance",
+            "Law",
+            "Management",
+            "Psychology",
+            "Public Administration"
+        ],
+        "website": "http://arden.ac.uk/"
+    },
+    {
+        "id": 60005,
+        "type": "University",
+        "title": "University of the Arts London",
+        "location": "51.51333, -0.12167",
+        "country": "UK",
+        "subjects": [
+            "Communication"
+        ],
+        "website": "https://www.arts.ac.uk/"
+    },
+    {
+        "id": 60006,
+        "type": "University",
+        "title": "Arts University Bournemouth",
+        "location": "50.74833, -1.86833",
+        "country": "UK",
+        "subjects": [
+            "Education"
+        ],
+        "website": "https://aub.ac.uk/"
+    },
+    {
+        "id": 60007,
+        "type": "University",
+        "title": "Arts University Plymouth",
+        "location": "50.37833, -4.13833",
+        "country": "UK",
+        "subjects": [
+            "Education"
+        ],
+        "website": "https://www.aup.ac.uk/"
+    },
+    {
+        "id": 60008,
+        "type": "University",
+        "title": "Aston University",
+        "location": "52.48167, -1.88833",
+        "country": "UK",
+        "subjects": [
+            "Biomedical Engineering",
+            "Biotechnology",
+            "Business Administration",
+            "Chemical Engineering",
+            "Chemistry",
+            "Clinical Medicine",
+            "Computer Science & Engineering",
+            "Economics",
+            "Electrical & Electronic Engineering",
+            "Finance",
+            "Law",
+            "Management",
+            "Mathematics",
+            "Mechanical Engineering",
+            "Pharmacy & Pharmaceutical Sciences",
+            "Political Sciences",
+            "Psychology",
+            "Public Health",
+            "Sociology"
+        ],
+        "website": "https://aston.ac.uk/"
+    },
+    {
+        "id": 60009,
+        "type": "University",
+        "title": "Bangor University",
+        "location": "53.23333, -4.13333",
+        "country": "UK",
+        "subjects": [
+            "Biological Sciences",
+            "Business Administration",
+            "Chemistry",
+            "Clinical Medicine",
+            "Computer Science & Engineering",
+            "Ecology",
+            "Education",
+            "Environmental Science & Engineering",
+            "Law",
+            "Management",
+            "Marine/Ocean Engineering",
+            "Medical Technology",
+            "Nursing",
+            "Oceanography",
+            "Psychology",
+            "Sociology"
+        ],
+        "website": "https://bangor.ac.uk/"
+    },
+    {
+        "id": 60010,
+        "type": "University",
+        "title": "Bath Spa University",
+        "location": "51.36833, -2.39833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Education",
+            "Psychology",
+            "Sociology"
+        ],
+        "website": "https://bathspa.ac.uk/"
+    },
+    {
+        "id": 60011,
+        "type": "University",
+        "title": "University of Bath",
+        "location": "51.37833, -2.32833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Chemical Engineering",
+            "Chemistry",
+            "Civil Engineering",
+            "Computer Science & Engineering",
+            "Economics",
+            "Electrical & Electronic Engineering",
+            "Finance",
+            "Management",
+            "Mechanical Engineering",
+            "Pharmacy & Pharmaceutical Sciences",
+            "Physics",
+            "Political Sciences",
+            "Psychology",
+            "Sociology"
+        ],
+        "website": "https://bath.ac.uk/"
+    },
+    {
+        "id": 60012,
+        "type": "University",
+        "title": "University of Bedfordshire",
+        "location": "51.87833, -0.41833",
+        "country": "UK",
+        "subjects": [
+            "Biological Sciences",
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Education",
+            "Law",
+            "Management",
+            "Nursing",
+            "Psychology"
+        ],
+        "website": "https://beds.ac.uk/"
+    },
+    {
+        "id": 60013,
+        "type": "University",
+        "title": "BIMM University",
+        "location": "50.82833, -0.13833",
+        "country": "UK",
+        "subjects": [
+            "Education"
+        ],
+        "website": "https://bimm.university/"
+    },
+    {
+        "id": 60014,
+        "type": "University",
+        "title": "Birkbeck, University of London",
+        "location": "51.52333, -0.12833",
+        "country": "UK",
+        "subjects": [
+            "Biological Sciences",
+            "Business Administration",
+            "Chemistry",
+            "Computer Science & Engineering",
+            "Earth Sciences",
+            "Economics",
+            "Geography",
+            "Law",
+            "Management",
+            "Psychology",
+            "Sociology"
+        ],
+        "website": "https://bbk.ac.uk/"
+    },
+    {
+        "id": 60015,
+        "type": "University",
+        "title": "University of Birmingham",
+        "location": "52.44833, -1.93333",
+        "country": "UK",
+        "subjects": [
+            "Aerospace Engineering",
+            "Biological Sciences",
+            "Biomedical Engineering",
+            "Business Administration",
+            "Chemical Engineering",
+            "Chemistry",
+            "Civil Engineering",
+            "Clinical Medicine",
+            "Computer Science & Engineering",
+            "Dentistry & Oral Sciences",
+            "Economics",
+            "Education",
+            "Electrical & Electronic Engineering",
+            "Environmental Science & Engineering",
+            "Finance",
+            "Geography",
+            "Law",
+            "Materials Science & Engineering",
+            "Mathematics",
+            "Mechanical Engineering",
+            "Metallurgical Engineering",
+            "Nursing",
+            "Physics",
+            "Political Sciences",
+            "Psychology",
+            "Public Administration",
+            "Public Health",
+            "Sociology"
+        ],
+        "website": "https://birmingham.ac.uk/"
+    },
+    {
+        "id": 60016,
+        "type": "University",
+        "title": "Birmingham City University",
+        "location": "52.48333, -1.88833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Education",
+            "Law",
+            "Management",
+            "Nursing",
+            "Psychology",
+            "Public Health",
+            "Sociology"
+        ],
+        "website": "https://bcu.ac.uk/"
+    },
+    {
+        "id": 60017,
+        "type": "University",
+        "title": "Birmingham Newman University",
+        "location": "52.43833, -2.00833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Education",
+            "Management",
+            "Psychology",
+            "Sociology"
+        ],
+        "website": "http://newman.ac.uk/"
+    },
+    {
+        "id": 60018,
+        "type": "University",
+        "title": "Bournemouth University",
+        "location": "50.74333, -1.89833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Communication",
+            "Computer Science & Engineering",
+            "Hospitality & Tourism Management",
+            "Law",
+            "Management",
+            "Nursing",
+            "Psychology",
+            "Public Health",
+            "Sociology"
+        ],
+        "website": "https://bournemouth.ac.uk/"
+    },
+    {
+        "id": 60019,
+        "type": "University",
+        "title": "BPP University",
+        "location": "51.51833, -0.10833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Finance",
+            "Law",
+            "Management",
+            "Nursing"
+        ],
+        "website": "https://bpp.com/"
+    },
+    {
+        "id": 60020,
+        "type": "University",
+        "title": "University of Bradford",
+        "location": "53.79333, -1.75833",
+        "country": "UK",
+        "subjects": [
+            "Biological Sciences",
+            "Biomedical Engineering",
+            "Business Administration",
+            "Chemical Engineering",
+            "Chemistry",
+            "Clinical Medicine",
+            "Computer Science & Engineering",
+            "Economics",
+            "Electrical & Electronic Engineering",
+            "Law",
+            "Management",
+            "Mathematics",
+            "Mechanical Engineering",
+            "Nursing",
+            "Pharmacy & Pharmaceutical Sciences",
+            "Psychology",
+            "Public Health",
+            "Sociology"
+        ],
+        "website": "https://bradford.ac.uk/"
+    },
+    {
+        "id": 60021,
+        "type": "University",
+        "title": "University of Brighton",
+        "location": "50.82333, -0.13833",
+        "country": "UK",
+        "subjects": [
+            "Biological Sciences",
+            "Business Administration",
+            "Ecology",
+            "Education",
+            "Geography",
+            "Law",
+            "Management",
+            "Nursing",
+            "Pharmacy & Pharmaceutical Sciences",
+            "Psychology",
+            "Sociology"
+        ],
+        "website": "https://brighton.ac.uk/"
+    },
+    {
+        "id": 60022,
+        "type": "University",
+        "title": "University of Bristol",
+        "location": "51.45833, -2.60333",
+        "country": "UK",
+        "subjects": [
+            "Aerospace Engineering",
+            "Biological Sciences",
+            "Biomedical Engineering",
+            "Biotechnology",
+            "Business Administration",
+            "Chemical Engineering",
+            "Chemistry",
+            "Civil Engineering",
+            "Clinical Medicine",
+            "Computer Science & Engineering",
+            "Dentistry & Oral Sciences",
+            "Earth Sciences",
+            "Ecology",
+            "Economics",
+            "Education",
+            "Electrical & Electronic Engineering",
+            "Environmental Science & Engineering",
+            "Finance",
+            "Geography",
+            "Law",
+            "Management",
+            "Mathematics",
+            "Mechanical Engineering",
+            "Physics",
+            "Political Sciences",
+            "Psychology",
+            "Public Administration",
+            "Public Health",
+            "Sociology",
+            "Statistics",
+            "Veterinary Sciences"
+        ],
+        "website": "https://bristol.ac.uk/"
+    },
+    {
+        "id": 60023,
+        "type": "University",
+        "title": "Brunel University of London",
+        "location": "51.53333, -0.47333",
+        "country": "UK",
+        "subjects": [
+            "Aerospace Engineering",
+            "Artificial Intelligence",
+            "Biological Sciences",
+            "Biomedical Engineering",
+            "Business Administration",
+            "Civil Engineering",
+            "Computer Science & Engineering",
+            "Economics",
+            "Education",
+            "Electrical & Electronic Engineering",
+            "Environmental Science & Engineering",
+            "Finance",
+            "Law",
+            "Management",
+            "Mechanical Engineering",
+            "Nursing",
+            "Political Sciences",
+            "Psychology",
+            "Public Health",
+            "Sociology"
+        ],
+        "website": "https://www.brunel.ac.uk/"
+    },
+    {
+        "id": 60024,
+        "type": "University",
+        "title": "University of Buckingham",
+        "location": "51.99833, -0.98833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Clinical Medicine",
+            "Economics",
+            "Law",
+            "Management",
+            "Psychology"
+        ],
+        "website": "http://buckingham.ac.uk/"
+    },
+    {
+        "id": 60025,
+        "type": "University",
+        "title": "Buckinghamshire New University",
+        "location": "51.62833, -0.74833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Nursing",
+            "Psychology"
+        ],
+        "website": "https://bucks.ac.uk/"
+    },
+    {
+        "id": 60026,
+        "type": "University",
+        "title": "University of Cambridge",
+        "location": "52.20528, 0.11917",
+        "country": "UK",
+        "subjects": [
+            "Artificial Intelligence",
+            "Biological Sciences",
+            "Chemical Engineering",
+            "Chemistry",
+            "Civil Engineering",
+            "Clinical Medicine",
+            "Computer Science & Engineering",
+            "Dentistry & Oral Sciences",
+            "Earth Sciences",
+            "Economics",
+            "Education",
+            "Electrical & Electronic Engineering",
+            "Geography",
+            "Law",
+            "Management",
+            "Materials Science & Engineering",
+            "Mathematics",
+            "Mechanical Engineering",
+            "Physics",
+            "Psychology",
+            "Sociology",
+            "Veterinary Sciences"
+        ],
+        "website": "https://cam.ac.uk/"
+    },
+    {
+        "id": 60027,
+        "type": "University",
+        "title": "Canterbury Christ Church University",
+        "location": "51.27833, 1.08833",
+        "country": "UK",
+        "subjects": [
+            "Biological Sciences",
+            "Business Administration",
+            "Education",
+            "Geography",
+            "Law",
+            "Management",
+            "Nursing",
+            "Psychology",
+            "Sociology"
+        ],
+        "website": "http://canterbury.ac.uk/"
+    },
+    {
+        "id": 60028,
+        "type": "University",
+        "title": "Cardiff Metropolitan University",
+        "location": "51.48833, -3.20833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Education",
+            "Food Science & Technology",
+            "Hospitality & Tourism Management",
+            "Management",
+            "Psychology"
+        ],
+        "website": "https://cardiffmet.ac.uk/"
+    },
+    {
+        "id": 60029,
+        "type": "University",
+        "title": "Cardiff University",
+        "location": "51.48333, -3.18333",
+        "country": "UK",
+        "subjects": [
+            "Biological Sciences",
+            "Biomedical Engineering",
+            "Business Administration",
+            "Chemistry",
+            "Civil Engineering",
+            "Clinical Medicine",
+            "Communication",
+            "Computer Science & Engineering",
+            "Dentistry & Oral Sciences",
+            "Earth Sciences",
+            "Economics",
+            "Education",
+            "Electrical & Electronic Engineering",
+            "Environmental Science & Engineering",
+            "Finance",
+            "Geography",
+            "Law",
+            "Management",
+            "Marine/Ocean Engineering",
+            "Materials Science & Engineering",
+            "Mathematics",
+            "Mechanical Engineering",
+            "Nursing",
+            "Pharmacy & Pharmaceutical Sciences",
+            "Physics",
+            "Political Sciences",
+            "Psychology",
+            "Public Health",
+            "Sociology",
+            "Statistics"
+        ],
+        "website": "https://cardiff.ac.uk/"
+    },
+    {
+        "id": 60030,
+        "type": "University",
+        "title": "University of Chester",
+        "location": "53.19833, -2.88833",
+        "country": "UK",
+        "subjects": [
+            "Biological Sciences",
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Education",
+            "Law",
+            "Management",
+            "Nursing",
+            "Psychology",
+            "Public Health",
+            "Sociology"
+        ],
+        "website": "https://chester.ac.uk/"
+    },
+    {
+        "id": 60031,
+        "type": "University",
+        "title": "University of Chichester",
+        "location": "50.83833, -0.77833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Education",
+            "Management",
+            "Psychology",
+            "Sociology"
+        ],
+        "website": "https://chi.ac.uk/"
+    },
+    {
+        "id": 60032,
+        "type": "University",
+        "title": "City St George's, University of London",
+        "location": "51.52833, -0.10333",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Clinical Medicine",
+            "Communication",
+            "Computer Science & Engineering",
+            "Economics",
+            "Finance",
+            "Law",
+            "Management",
+            "Nursing",
+            "Psychology",
+            "Sociology"
+        ],
+        "website": "http://citystgeorges.ac.uk/"
+    },
+    {
+        "id": 60033,
+        "type": "University",
+        "title": "Coventry University",
+        "location": "52.40833, -1.50833",
+        "country": "UK",
+        "subjects": [
+            "Aerospace Engineering",
+            "Business Administration",
+            "Civil Engineering",
+            "Computer Science & Engineering",
+            "Economics",
+            "Education",
+            "Electrical & Electronic Engineering",
+            "Finance",
+            "Hospitality & Tourism Management",
+            "Law",
+            "Management",
+            "Mechanical Engineering",
+            "Nursing",
+            "Psychology",
+            "Public Health",
+            "Sociology"
+        ],
+        "website": "https://www.coventry.ac.uk/"
+    },
+    {
+        "id": 60034,
+        "type": "University",
+        "title": "Cranfield University",
+        "location": "52.07333, -0.63833",
+        "country": "UK",
+        "subjects": [
+            "Aerospace Engineering",
+            "Energy Science & Engineering",
+            "Environmental Science & Engineering",
+            "Management",
+            "Water Resources"
+        ],
+        "website": "https://www.cranfield.ac.uk/"
+    },
+    {
+        "id": 60035,
+        "type": "University",
+        "title": "University for the Creative Arts",
+        "location": "51.21833, -0.59833",
+        "country": "UK",
+        "subjects": [
+            "Education"
+        ],
+        "website": "http://uca.ac.uk/"
+    },
+    {
+        "id": 60036,
+        "type": "University",
+        "title": "University of Cumbria",
+        "location": "54.89333, -2.93833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Education",
+            "Environmental Science & Engineering",
+            "Law",
+            "Management",
+            "Nursing",
+            "Psychology"
+        ],
+        "website": "https://cumbria.ac.uk/"
+    },
+    {
+        "id": 60037,
+        "type": "University",
+        "title": "De Montfort University",
+        "location": "52.62833, -1.13833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Economics",
+            "Education",
+            "Law",
+            "Management",
+            "Nursing",
+            "Pharmacy & Pharmaceutical Sciences",
+            "Psychology",
+            "Sociology"
+        ],
+        "website": "http://dmu.ac.uk/"
+    },
+    {
+        "id": 60038,
+        "type": "University",
+        "title": "University of Derby",
+        "location": "52.92833, -1.48833",
+        "country": "UK",
+        "subjects": [
+            "Biological Sciences",
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Education",
+            "Law",
+            "Management",
+            "Nursing",
+            "Psychology",
+            "Sociology"
+        ],
+        "website": "https://derby.ac.uk/"
+    },
+    {
+        "id": 60039,
+        "type": "University",
+        "title": "University of Dundee",
+        "location": "56.45833, -2.97833",
+        "country": "UK",
+        "subjects": [
+            "Biological Sciences",
+            "Biomedical Engineering",
+            "Biotechnology",
+            "Business Administration",
+            "Civil Engineering",
+            "Clinical Medicine",
+            "Computer Science & Engineering",
+            "Dentistry & Oral Sciences",
+            "Economics",
+            "Education",
+            "Electrical & Electronic Engineering",
+            "Finance",
+            "Geography",
+            "Law",
+            "Management",
+            "Mathematics",
+            "Mechanical Engineering",
+            "Nursing",
+            "Pharmacy & Pharmaceutical Sciences",
+            "Physics",
+            "Psychology",
+            "Public Health"
+        ],
+        "website": "https://dundee.ac.uk/"
+    },
+    {
+        "id": 60040,
+        "type": "University",
+        "title": "Durham University",
+        "location": "54.76833, -1.57833",
+        "country": "UK",
+        "subjects": [
+            "Biological Sciences",
+            "Business Administration",
+            "Chemistry",
+            "Computer Science & Engineering",
+            "Earth Sciences",
+            "Economics",
+            "Education",
+            "Finance",
+            "Geography",
+            "Law",
+            "Management",
+            "Mathematics",
+            "Physics",
+            "Political Sciences",
+            "Psychology",
+            "Sociology"
+        ],
+        "website": "https://durham.ac.uk/"
+    },
+    {
+        "id": 60041,
+        "type": "University",
+        "title": "University of East Anglia",
+        "location": "52.62333, 1.24833",
+        "country": "UK",
+        "subjects": [
+            "Biological Sciences",
+            "Business Administration",
+            "Chemistry",
+            "Clinical Medicine",
+            "Ecology",
+            "Economics",
+            "Education",
+            "Environmental Science & Engineering",
+            "Finance",
+            "Law",
+            "Management",
+            "Mathematics",
+            "Nursing",
+            "Pharmacy & Pharmaceutical Sciences",
+            "Physics",
+            "Political Sciences",
+            "Psychology",
+            "Sociology"
+        ],
+        "website": "http://uea.ac.uk/"
+    },
+    {
+        "id": 60042,
+        "type": "University",
+        "title": "University of East London",
+        "location": "51.51333, 0.06833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Education",
+            "Law",
+            "Management",
+            "Nursing",
+            "Psychology",
+            "Public Health",
+            "Sociology"
+        ],
+        "website": "http://uel.ac.uk/"
+    },
+    {
+        "id": 60043,
+        "type": "University",
+        "title": "Edge Hill University",
+        "location": "53.55833, -2.88833",
+        "country": "UK",
+        "subjects": [
+            "Biological Sciences",
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Education",
+            "Law",
+            "Management",
+            "Nursing",
+            "Psychology",
+            "Sociology"
+        ],
+        "website": "https://edgehill.ac.uk/"
+    },
+    {
+        "id": 60044,
+        "type": "University",
+        "title": "Edinburgh Napier University",
+        "location": "55.93333, -3.22833",
+        "country": "UK",
+        "subjects": [
+            "Biological Sciences",
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Finance",
+            "Hospitality & Tourism Management",
+            "Law",
+            "Management",
+            "Nursing",
+            "Psychology",
+            "Public Health",
+            "Sociology"
+        ],
+        "website": "https://napier.ac.uk/"
+    },
+    {
+        "id": 60045,
+        "type": "University",
+        "title": "University of Edinburgh",
+        "location": "55.94833, -3.18833",
+        "country": "UK",
+        "subjects": [
+            "Artificial Intelligence",
+            "Biological Sciences",
+            "Biomedical Engineering",
+            "Business Administration",
+            "Chemical Engineering",
+            "Chemistry",
+            "Civil Engineering",
+            "Clinical Medicine",
+            "Computer Science & Engineering",
+            "Earth Sciences",
+            "Economics",
+            "Education",
+            "Electrical & Electronic Engineering",
+            "Environmental Science & Engineering",
+            "Finance",
+            "Geography",
+            "Law",
+            "Management",
+            "Materials Science & Engineering",
+            "Mathematics",
+            "Mechanical Engineering",
+            "Nursing",
+            "Physics",
+            "Political Sciences",
+            "Psychology",
+            "Public Administration",
+            "Public Health",
+            "Sociology",
+            "Statistics",
+            "Veterinary Sciences"
+        ],
+        "website": "https://www.ed.ac.uk/"
+    },
+    {
+        "id": 60046,
+        "type": "University",
+        "title": "University of Essex",
+        "location": "51.87833, 0.94833",
+        "country": "UK",
+        "subjects": [
+            "Biological Sciences",
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Economics",
+            "Education",
+            "Finance",
+            "Law",
+            "Management",
+            "Nursing",
+            "Political Sciences",
+            "Psychology",
+            "Sociology"
+        ],
+        "website": "http://essex.ac.uk/"
+    },
+    {
+        "id": 60047,
+        "type": "University",
+        "title": "University of Exeter",
+        "location": "50.73528, -3.53333",
+        "country": "UK",
+        "subjects": [
+            "Biological Sciences",
+            "Business Administration",
+            "Clinical Medicine",
+            "Computer Science & Engineering",
+            "Earth Sciences",
+            "Ecology",
+            "Economics",
+            "Education",
+            "Environmental Science & Engineering",
+            "Finance",
+            "Geography",
+            "Law",
+            "Management",
+            "Mathematics",
+            "Mining & Mineral Engineering",
+            "Physics",
+            "Political Sciences",
+            "Psychology",
+            "Public Health",
+            "Sociology"
+        ],
+        "website": "http://exeter.ac.uk/"
+    },
+    {
+        "id": 60048,
+        "type": "University",
+        "title": "Falmouth University",
+        "location": "50.15833, -5.08833",
+        "country": "UK",
+        "subjects": [
+            "Education"
+        ],
+        "website": "https://falmouth.ac.uk/"
+    },
+    {
+        "id": 60049,
+        "type": "University",
+        "title": "Glasgow Caledonian University",
+        "location": "55.86333, -4.24833",
+        "country": "UK",
+        "subjects": [
+            "Biological Sciences",
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Finance",
+            "Law",
+            "Management",
+            "Nursing",
+            "Psychology",
+            "Public Health",
+            "Sociology"
+        ],
+        "website": "https://gcu.ac.uk/"
+    },
+    {
+        "id": 60050,
+        "type": "University",
+        "title": "University of Glasgow",
+        "location": "55.87333, -4.28833",
+        "country": "UK",
+        "subjects": [
+            "Biological Sciences",
+            "Biomedical Engineering",
+            "Biotechnology",
+            "Business Administration",
+            "Chemical Engineering",
+            "Chemistry",
+            "Civil Engineering",
+            "Clinical Medicine",
+            "Computer Science & Engineering",
+            "Dentistry & Oral Sciences",
+            "Earth Sciences",
+            "Economics",
+            "Education",
+            "Electrical & Electronic Engineering",
+            "Environmental Science & Engineering",
+            "Finance",
+            "Geography",
+            "Law",
+            "Management",
+            "Mathematics",
+            "Mechanical Engineering",
+            "Nursing",
+            "Pharmacy & Pharmaceutical Sciences",
+            "Physics",
+            "Political Sciences",
+            "Psychology",
+            "Public Administration",
+            "Public Health",
+            "Sociology",
+            "Statistics",
+            "Veterinary Sciences"
+        ],
+        "website": "https://gla.ac.uk/"
+    },
+    {
+        "id": 60051,
+        "type": "University",
+        "title": "University of Gloucestershire",
+        "location": "51.89417, -2.07833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Education",
+            "Law",
+            "Management",
+            "Nursing",
+            "Psychology",
+            "Sociology"
+        ],
+        "website": "https://glos.ac.uk/"
+    },
+    {
+        "id": 60052,
+        "type": "University",
+        "title": "Goldsmiths, University of London",
+        "location": "51.47417, -0.03667",
+        "country": "UK",
+        "subjects": [
+            "Economics",
+            "Education",
+            "Psychology",
+            "Sociology"
+        ],
+        "website": "http://gold.ac.uk/"
+    },
+    {
+        "id": 60053,
+        "type": "University",
+        "title": "University of Greater Manchester",
+        "location": "53.48083, -2.24250",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Education",
+            "Law",
+            "Management"
+        ],
+        "website": "http://greatermanchester.ac.uk/"
+    },
+    {
+        "id": 60054,
+        "type": "University",
+        "title": "University of Greenwich",
+        "location": "51.48333, 0.00500",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Chemical Engineering",
+            "Civil Engineering",
+            "Computer Science & Engineering",
+            "Ecology",
+            "Economics",
+            "Education",
+            "Electrical & Electronic Engineering",
+            "Law",
+            "Management",
+            "Mathematics",
+            "Mechanical Engineering",
+            "Nursing",
+            "Pharmacy & Pharmaceutical Sciences",
+            "Psychology",
+            "Public Health",
+            "Sociology"
+        ],
+        "website": "http://gre.ac.uk/"
+    },
+    {
+        "id": 60055,
+        "type": "University",
+        "title": "Harper Adams University",
+        "location": "52.77833, -2.42833",
+        "country": "UK",
+        "subjects": [
+            "Agricultural Sciences",
+            "Business Administration",
+            "Food Science & Technology",
+            "Management",
+            "Veterinary Sciences"
+        ],
+        "website": "https://www.harper-adams.ac.uk/"
+    },
+    {
+        "id": 60056,
+        "type": "University",
+        "title": "Hartpury University",
+        "location": "51.92833, -2.30833",
+        "country": "UK",
+        "subjects": [
+            "Agricultural Sciences",
+            "Veterinary Sciences"
+        ],
+        "website": "https://hartpury.ac.uk/"
+    },
+    {
+        "id": 60057,
+        "type": "University",
+        "title": "Health Sciences University",
+        "location": "50.74833, -1.86833",
+        "country": "UK",
+        "subjects": [
+            "Clinical Medicine",
+            "Psychology",
+            "Public Health"
+        ],
+        "website": "https://www.hsu.ac.uk/"
+    },
+    {
+        "id": 60058,
+        "type": "University",
+        "title": "Heriot-Watt University",
+        "location": "55.91333, -3.31833",
+        "country": "UK",
+        "subjects": [
+            "Biological Sciences",
+            "Business Administration",
+            "Chemical Engineering",
+            "Chemistry",
+            "Civil Engineering",
+            "Computer Science & Engineering",
+            "Economics",
+            "Electrical & Electronic Engineering",
+            "Energy Science & Engineering",
+            "Finance",
+            "Food Science & Technology",
+            "Management",
+            "Marine/Ocean Engineering",
+            "Mathematics",
+            "Mechanical Engineering",
+            "Physics",
+            "Psychology",
+            "Textile Science & Engineering"
+        ],
+        "website": "https://www.hw.ac.uk/"
+    },
+    {
+        "id": 60059,
+        "type": "University",
+        "title": "University of Hertfordshire",
+        "location": "51.75167, -0.24167",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Education",
+            "Law",
+            "Management",
+            "Nursing",
+            "Pharmacy & Pharmaceutical Sciences",
+            "Psychology",
+            "Public Health",
+            "Sociology"
+        ],
+        "website": "http://herts.ac.uk/"
+    },
+    {
+        "id": 60060,
+        "type": "University",
+        "title": "University of the Highlands and Islands",
+        "location": "57.47833, -4.22833",
+        "country": "UK",
+        "subjects": [
+            "Biological Sciences",
+            "Business Administration",
+            "Ecology",
+            "Education",
+            "Environmental Science & Engineering",
+            "Marine/Ocean Engineering",
+            "Nursing",
+            "Sociology"
+        ],
+        "website": "https://www.uhi.ac.uk/en/"
+    },
+    {
+        "id": 60061,
+        "type": "University",
+        "title": "University of Huddersfield",
+        "location": "53.64833, -1.77833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Chemical Engineering",
+            "Chemistry",
+            "Civil Engineering",
+            "Clinical Medicine",
+            "Communication",
+            "Computer Science & Engineering",
+            "Economics",
+            "Education",
+            "Electrical & Electronic Engineering",
+            "Finance",
+            "Law",
+            "Management",
+            "Materials Science & Engineering",
+            "Mathematics",
+            "Mechanical Engineering",
+            "Nursing",
+            "Pharmacy & Pharmaceutical Sciences",
+            "Psychology",
+            "Public Health",
+            "Sociology",
+            "Statistics",
+            "Telecommunication Engineering"
+        ],
+        "website": "https://hud.ac.uk/"
+    },
+    {
+        "id": 60062,
+        "type": "University",
+        "title": "University of Hull",
+        "location": "53.74444, -0.36833",
+        "country": "UK",
+        "subjects": [
+            "Biological Sciences",
+            "Biomedical Engineering",
+            "Business Administration",
+            "Chemical Engineering",
+            "Chemistry",
+            "Civil Engineering",
+            "Clinical Medicine",
+            "Communication",
+            "Computer Science & Engineering",
+            "Ecology",
+            "Economics",
+            "Education",
+            "Electrical & Electronic Engineering",
+            "Energy Science & Engineering",
+            "Environmental Science & Engineering",
+            "Finance",
+            "Geography",
+            "Law",
+            "Management",
+            "Marine/Ocean Engineering",
+            "Mathematics",
+            "Mechanical Engineering",
+            "Nursing",
+            "Physics",
+            "Political Sciences",
+            "Psychology",
+            "Public Health",
+            "Sociology",
+            "Statistics"
+        ],
+        "website": "http://www.hull.ac.uk/"
+    },
+    {
+        "id": 60063,
+        "type": "University",
+        "title": "Imperial College London",
+        "location": "51.49833, -0.17833",
+        "country": "UK",
+        "subjects": [
+            "Aerospace Engineering",
+            "Artificial Intelligence",
+            "Biological Sciences",
+            "Biomedical Engineering",
+            "Biotechnology",
+            "Business Administration",
+            "Chemical Engineering",
+            "Chemistry",
+            "Civil Engineering",
+            "Clinical Medicine",
+            "Computer Science & Engineering",
+            "Earth Sciences",
+            "Electrical & Electronic Engineering",
+            "Energy Science & Engineering",
+            "Environmental Science & Engineering",
+            "Finance",
+            "Management",
+            "Materials Science & Engineering",
+            "Mathematics",
+            "Mechanical Engineering",
+            "Nanoscience & Nanotechnology",
+            "Physics",
+            "Public Health",
+            "Statistics"
+        ],
+        "website": "https://imperial.ac.uk/"
+    },
+    {
+        "id": 60064,
+        "type": "University",
+        "title": "Keele University",
+        "location": "52.99833, -2.26833",
+        "country": "UK",
+        "subjects": [
+            "Biological Sciences",
+            "Business Administration",
+            "Chemistry",
+            "Clinical Medicine",
+            "Communication",
+            "Computer Science & Engineering",
+            "Economics",
+            "Education",
+            "Environmental Science & Engineering",
+            "Finance",
+            "Geography",
+            "Law",
+            "Management",
+            "Mathematics",
+            "Nursing",
+            "Pharmacy & Pharmaceutical Sciences",
+            "Physics",
+            "Political Sciences",
+            "Psychology",
+            "Public Health",
+            "Sociology"
+        ],
+        "website": "https://keele.ac.uk/"
+    },
+    {
+        "id": 60065,
+        "type": "University",
+        "title": "University of Kent",
+        "location": "51.29833, 1.06833",
+        "country": "UK",
+        "subjects": [
+            "Biological Sciences",
+            "Business Administration",
+            "Chemistry",
+            "Clinical Medicine",
+            "Communication",
+            "Computer Science & Engineering",
+            "Economics",
+            "Education",
+            "Electrical & Electronic Engineering",
+            "Finance",
+            "Law",
+            "Management",
+            "Mathematics",
+            "Pharmacy & Pharmaceutical Sciences",
+            "Physics",
+            "Political Sciences",
+            "Psychology",
+            "Public Administration",
+            "Sociology",
+            "Statistics"
+        ],
+        "website": "http://kent.ac.uk/"
+    },
+    {
+        "id": 60066,
+        "type": "University",
+        "title": "King's College London",
+        "location": "51.51167, -0.11667",
+        "country": "UK",
+        "subjects": [
+            "Biological Sciences",
+            "Biomedical Engineering",
+            "Business Administration",
+            "Chemistry",
+            "Clinical Medicine",
+            "Communication",
+            "Computer Science & Engineering",
+            "Dentistry & Oral Sciences",
+            "Economics",
+            "Education",
+            "Electrical & Electronic Engineering",
+            "Finance",
+            "Geography",
+            "Human Biological Sciences",
+            "Law",
+            "Management",
+            "Mathematics",
+            "Medical Technology",
+            "Nursing",
+            "Pharmacy & Pharmaceutical Sciences",
+            "Physics",
+            "Political Sciences",
+            "Psychology",
+            "Public Administration",
+            "Public Health",
+            "Sociology",
+            "Statistics"
+        ],
+        "website": "https://kcl.ac.uk/"
+    },
+    {
+        "id": 60067,
+        "type": "University",
+        "title": "Kingston University",
+        "location": "51.41333, -0.30833",
+        "country": "UK",
+        "subjects": [
+            "Aerospace Engineering",
+            "Business Administration",
+            "Civil Engineering",
+            "Clinical Medicine",
+            "Communication",
+            "Computer Science & Engineering",
+            "Economics",
+            "Education",
+            "Electrical & Electronic Engineering",
+            "Finance",
+            "Law",
+            "Management",
+            "Mechanical Engineering",
+            "Nursing",
+            "Psychology",
+            "Public Health",
+            "Sociology"
+        ],
+        "website": "http://kingston.ac.uk/"
+    },
+    {
+        "id": 60068,
+        "type": "University",
+        "title": "University of Lancashire",
+        "location": "53.76333, -2.70833",
+        "country": "UK",
+        "subjects": [
+            "Aerospace Engineering",
+            "Biological Sciences",
+            "Business Administration",
+            "Chemistry",
+            "Clinical Medicine",
+            "Communication",
+            "Computer Science & Engineering",
+            "Dentistry & Oral Sciences",
+            "Economics",
+            "Education",
+            "Finance",
+            "Law",
+            "Management",
+            "Mechanical Engineering",
+            "Medical Technology",
+            "Nursing",
+            "Pharmacy & Pharmaceutical Sciences",
+            "Psychology",
+            "Public Health",
+            "Sociology"
+        ],
+        "website": "https://www.lancashire.ac.uk/"
+    },
+    {
+        "id": 60069,
+        "type": "University",
+        "title": "Lancaster University",
+        "location": "54.01333, -2.78833",
+        "country": "UK",
+        "subjects": [
+            "Biological Sciences",
+            "Business Administration",
+            "Chemistry",
+            "Computer Science & Engineering",
+            "Ecology",
+            "Economics",
+            "Education",
+            "Electrical & Electronic Engineering",
+            "Environmental Science & Engineering",
+            "Finance",
+            "Geography",
+            "Law",
+            "Management",
+            "Mathematics",
+            "Mechanical Engineering",
+            "Physics",
+            "Political Sciences",
+            "Psychology",
+            "Sociology",
+            "Statistics"
+        ],
+        "website": "http://lancaster.ac.uk/"
+    },
+    {
+        "id": 60070,
+        "type": "University",
+        "title": "University of Law",
+        "location": "51.23833, -0.57833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Law",
+            "Management"
+        ],
+        "website": "https://law.ac.uk/"
+    },
+    {
+        "id": 60071,
+        "type": "University",
+        "title": "Leeds Arts University",
+        "location": "53.80333, -1.54833",
+        "country": "UK",
+        "subjects": [
+            "Communication"
+        ],
+        "website": "https://www.leeds-art.ac.uk/"
+    },
+    {
+        "id": 60072,
+        "type": "University",
+        "title": "Leeds Beckett University",
+        "location": "53.80833, -1.55833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Economics",
+            "Education",
+            "Finance",
+            "Hospitality & Tourism Management",
+            "Law",
+            "Management",
+            "Nursing",
+            "Psychology",
+            "Public Health",
+            "Sociology"
+        ],
+        "website": "https://leedsbeckett.ac.uk/"
+    },
+    {
+        "id": 60073,
+        "type": "University",
+        "title": "Leeds Trinity University",
+        "location": "53.85833, -1.64833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Communication",
+            "Education",
+            "Management",
+            "Psychology",
+            "Sociology"
+        ],
+        "website": "http://leedstrinity.ac.uk/"
+    },
+    {
+        "id": 60074,
+        "type": "University",
+        "title": "University of Leeds",
+        "location": "53.80556, -1.55333",
+        "country": "UK",
+        "subjects": [
+            "Agricultural Sciences",
+            "Artificial Intelligence",
+            "Biological Sciences",
+            "Biomedical Engineering",
+            "Biotechnology",
+            "Business Administration",
+            "Chemical Engineering",
+            "Chemistry",
+            "Civil Engineering",
+            "Clinical Medicine",
+            "Communication",
+            "Computer Science & Engineering",
+            "Dentistry & Oral Sciences",
+            "Earth Sciences",
+            "Ecology",
+            "Economics",
+            "Education",
+            "Electrical & Electronic Engineering",
+            "Energy Science & Engineering",
+            "Environmental Science & Engineering",
+            "Finance",
+            "Food Science & Technology",
+            "Geography",
+            "Law",
+            "Management",
+            "Materials Science & Engineering",
+            "Mathematics",
+            "Mechanical Engineering",
+            "Medical Technology",
+            "Mining & Mineral Engineering",
+            "Nursing",
+            "Pharmacy & Pharmaceutical Sciences",
+            "Physics",
+            "Political Sciences",
+            "Psychology",
+            "Public Health",
+            "Sociology",
+            "Statistics",
+            "Telecommunication Engineering",
+            "Transportation Science & Technology"
+        ],
+        "website": "https://leeds.ac.uk/"
+    },
+    {
+        "id": 60075,
+        "type": "University",
+        "title": "University of Leicester",
+        "location": "52.62833, -1.12833",
+        "country": "UK",
+        "subjects": [
+            "Biological Sciences",
+            "Biomedical Engineering",
+            "Business Administration",
+            "Chemistry",
+            "Clinical Medicine",
+            "Computer Science & Engineering",
+            "Earth Sciences",
+            "Economics",
+            "Education",
+            "Electrical & Electronic Engineering",
+            "Finance",
+            "Geography",
+            "Law",
+            "Management",
+            "Mathematics",
+            "Mechanical Engineering",
+            "Nursing",
+            "Physics",
+            "Political Sciences",
+            "Psychology",
+            "Public Health",
+            "Sociology",
+            "Statistics"
+        ],
+        "website": "https://le.ac.uk/"
+    },
+    {
+        "id": 60076,
+        "type": "University",
+        "title": "Lincoln Bishop University",
+        "location": "53.23833, -0.53833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Education",
+            "Management",
+            "Psychology",
+            "Sociology"
+        ],
+        "website": "https://www.lincolnbishop.ac.uk/"
+    },
+    {
+        "id": 60077,
+        "type": "University",
+        "title": "University of Lincoln",
+        "location": "53.22833, -0.54833",
+        "country": "UK",
+        "subjects": [
+            "Agricultural Sciences",
+            "Biological Sciences",
+            "Business Administration",
+            "Chemistry",
+            "Clinical Medicine",
+            "Communication",
+            "Computer Science & Engineering",
+            "Ecology",
+            "Economics",
+            "Education",
+            "Environmental Science & Engineering",
+            "Finance",
+            "Food Science & Technology",
+            "Geography",
+            "Hospitality & Tourism Management",
+            "Law",
+            "Management",
+            "Mathematics",
+            "Mechanical Engineering",
+            "Nursing",
+            "Pharmacy & Pharmaceutical Sciences",
+            "Psychology",
+            "Public Health",
+            "Sociology"
+        ],
+        "website": "https://lincoln.ac.uk/"
+    },
+    {
+        "id": 60078,
+        "type": "University",
+        "title": "Liverpool Hope University",
+        "location": "53.38333, -2.92833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Education",
+            "Management",
+            "Psychology",
+            "Sociology"
+        ],
+        "website": "http://www.hope.ac.uk/"
+    },
+    {
+        "id": 60079,
+        "type": "University",
+        "title": "Liverpool John Moores University",
+        "location": "53.40833, -2.98833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Civil Engineering",
+            "Clinical Medicine",
+            "Communication",
+            "Computer Science & Engineering",
+            "Economics",
+            "Education",
+            "Electrical & Electronic Engineering",
+            "Finance",
+            "Law",
+            "Management",
+            "Marine/Ocean Engineering",
+            "Mechanical Engineering",
+            "Nursing",
+            "Physics",
+            "Psychology",
+            "Public Health",
+            "Sociology"
+        ],
+        "website": "https://ljmu.ac.uk/"
+    },
+    {
+        "id": 60080,
+        "type": "University",
+        "title": "University of Liverpool",
+        "location": "53.40333, -2.96833",
+        "country": "UK",
+        "subjects": [
+            "Biological Sciences",
+            "Biomedical Engineering",
+            "Biotechnology",
+            "Business Administration",
+            "Chemical Engineering",
+            "Chemistry",
+            "Civil Engineering",
+            "Clinical Medicine",
+            "Communication",
+            "Computer Science & Engineering",
+            "Dentistry & Oral Sciences",
+            "Earth Sciences",
+            "Economics",
+            "Education",
+            "Electrical & Electronic Engineering",
+            "Environmental Science & Engineering",
+            "Finance",
+            "Geography",
+            "Law",
+            "Management",
+            "Materials Science & Engineering",
+            "Mathematics",
+            "Mechanical Engineering",
+            "Medical Technology",
+            "Nursing",
+            "Pharmacy & Pharmaceutical Sciences",
+            "Physics",
+            "Political Sciences",
+            "Psychology",
+            "Public Health",
+            "Sociology",
+            "Statistics",
+            "Telecommunication Engineering",
+            "Veterinary Sciences"
+        ],
+        "website": "https://liverpool.ac.uk/"
+    },
+    {
+        "id": 60081,
+        "type": "University",
+        "title": "London Metropolitan University",
+        "location": "51.55333, -0.10833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Economics",
+            "Education",
+            "Law",
+            "Management",
+            "Psychology",
+            "Public Health",
+            "Sociology"
+        ],
+        "website": "http://londonmet.ac.uk/"
+    },
+    {
+        "id": 60082,
+        "type": "College",
+        "title": "London School of Economics",
+        "location": "51.51333, -0.11667",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Economics",
+            "Finance",
+            "Management",
+            "Political Sciences",
+            "Public Administration",
+            "Public Health",
+            "Sociology",
+            "Statistics"
+        ],
+        "website": "https://lse.ac.uk/"
+    },
+    {
+        "id": 60083,
+        "type": "University",
+        "title": "London South Bank University",
+        "location": "51.49833, -0.10333",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Civil Engineering",
+            "Computer Science & Engineering",
+            "Economics",
+            "Education",
+            "Electrical & Electronic Engineering",
+            "Finance",
+            "Law",
+            "Management",
+            "Mechanical Engineering",
+            "Nursing",
+            "Psychology",
+            "Public Health",
+            "Sociology"
+        ],
+        "website": "https://lsbu.ac.uk/"
+    },
+    {
+        "id": 60084,
+        "type": "University",
+        "title": "University of London",
+        "location": "51.52333, -0.12833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Economics",
+            "Education",
+            "Law",
+            "Management",
+            "Political Sciences",
+            "Psychology",
+            "Sociology"
+        ],
+        "website": "https://www.london.ac.uk/"
+    },
+    {
+        "id": 60085,
+        "type": "University",
+        "title": "Loughborough University",
+        "location": "52.76833, -1.23833",
+        "country": "UK",
+        "subjects": [
+            "Aerospace Engineering",
+            "Artificial Intelligence",
+            "Business Administration",
+            "Chemical Engineering",
+            "Chemistry",
+            "Civil Engineering",
+            "Communication",
+            "Computer Science & Engineering",
+            "Economics",
+            "Education",
+            "Electrical & Electronic Engineering",
+            "Energy Science & Engineering",
+            "Environmental Science & Engineering",
+            "Finance",
+            "Management",
+            "Materials Science & Engineering",
+            "Mathematics",
+            "Mechanical Engineering",
+            "Physics",
+            "Political Sciences",
+            "Psychology",
+            "Sociology",
+            "Statistics"
+        ],
+        "website": "http://www.lboro.ac.uk/"
+    },
+    {
+        "id": 60086,
+        "type": "University",
+        "title": "Manchester Metropolitan University",
+        "location": "53.47333, -2.24833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Economics",
+            "Education",
+            "Finance",
+            "Law",
+            "Management",
+            "Nursing",
+            "Psychology",
+            "Public Health",
+            "Sociology"
+        ],
+        "website": "https://mmu.ac.uk/"
+    },
+    {
+        "id": 60087,
+        "type": "University",
+        "title": "University of Manchester",
+        "location": "53.46667, -2.23333",
+        "country": "UK",
+        "subjects": [
+            "Aerospace Engineering",
+            "Artificial Intelligence",
+            "Biological Sciences",
+            "Biomedical Engineering",
+            "Biotechnology",
+            "Business Administration",
+            "Chemical Engineering",
+            "Chemistry",
+            "Civil Engineering",
+            "Clinical Medicine",
+            "Communication",
+            "Computer Science & Engineering",
+            "Dentistry & Oral Sciences",
+            "Earth Sciences",
+            "Economics",
+            "Education",
+            "Electrical & Electronic Engineering",
+            "Energy Science & Engineering",
+            "Environmental Science & Engineering",
+            "Finance",
+            "Geography",
+            "Law",
+            "Management",
+            "Materials Science & Engineering",
+            "Mathematics",
+            "Mechanical Engineering",
+            "Medical Technology",
+            "Nursing",
+            "Pharmacy & Pharmaceutical Sciences",
+            "Physics",
+            "Political Sciences",
+            "Psychology",
+            "Public Administration",
+            "Public Health",
+            "Sociology",
+            "Statistics",
+            "Telecommunication Engineering"
+        ],
+        "website": "https://manchester.ac.uk/"
+    },
+    {
+        "id": 60088,
+        "type": "University",
+        "title": "Middlesex University",
+        "location": "51.58833, -0.22833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Education",
+            "Law",
+            "Management",
+            "Nursing",
+            "Psychology",
+            "Public Health",
+            "Sociology"
+        ],
+        "website": "http://mdx.ac.uk/"
+    },
+    {
+        "id": 60089,
+        "type": "University",
+        "title": "Newcastle University",
+        "location": "54.97833, -1.61833",
+        "country": "UK",
+        "subjects": [
+            "Biological Sciences",
+            "Biomedical Engineering",
+            "Biotechnology",
+            "Business Administration",
+            "Chemical Engineering",
+            "Chemistry",
+            "Civil Engineering",
+            "Clinical Medicine",
+            "Computer Science & Engineering",
+            "Dentistry & Oral Sciences",
+            "Earth Sciences",
+            "Ecology",
+            "Economics",
+            "Education",
+            "Electrical & Electronic Engineering",
+            "Environmental Science & Engineering",
+            "Finance",
+            "Geography",
+            "Law",
+            "Management",
+            "Marine/Ocean Engineering",
+            "Materials Science & Engineering",
+            "Mathematics",
+            "Mechanical Engineering",
+            "Medical Technology",
+            "Nursing",
+            "Pharmacy & Pharmaceutical Sciences",
+            "Physics",
+            "Political Sciences",
+            "Psychology",
+            "Public Health",
+            "Sociology",
+            "Statistics"
+        ],
+        "website": "http://ncl.ac.uk/"
+    },
+    {
+        "id": 60090,
+        "type": "University",
+        "title": "Norland University of Early Childhood",
+        "location": "51.38333, -2.36833",
+        "country": "UK",
+        "subjects": [
+            "Education"
+        ],
+        "website": "https://www.norland.ac.uk/"
+    },
+    {
+        "id": 60091,
+        "type": "University",
+        "title": "University of Northampton",
+        "location": "52.23833, -0.89833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Education",
+            "Law",
+            "Management",
+            "Nursing",
+            "Psychology",
+            "Public Health",
+            "Sociology"
+        ],
+        "website": "http://northampton.ac.uk/"
+    },
+    {
+        "id": 60092,
+        "type": "University",
+        "title": "Northeastern University – London",
+        "location": "51.50333, -0.07833",
+        "country": "UK",
+        "subjects": [
+            "Artificial Intelligence",
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Economics",
+            "Finance",
+            "Law",
+            "Management",
+            "Political Sciences",
+            "Psychology"
+        ],
+        "website": "https://nulondon.ac.uk/"
+    },
+    {
+        "id": 60093,
+        "type": "University",
+        "title": "Northumbria University",
+        "location": "54.97833, -1.60833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Civil Engineering",
+            "Computer Science & Engineering",
+            "Economics",
+            "Education",
+            "Electrical & Electronic Engineering",
+            "Finance",
+            "Law",
+            "Management",
+            "Mechanical Engineering",
+            "Nursing",
+            "Psychology",
+            "Public Health",
+            "Sociology",
+            "Statistics"
+        ],
+        "website": "https://northumbria.ac.uk/"
+    },
+    {
+        "id": 60094,
+        "type": "University",
+        "title": "Norwich University of the Arts",
+        "location": "52.62833, 1.29833",
+        "country": "UK",
+        "subjects": [
+            "Communication"
+        ],
+        "website": "https://norwichuni.ac.uk/"
+    },
+    {
+        "id": 60095,
+        "type": "University",
+        "title": "Nottingham Trent University",
+        "location": "52.95333, -1.15833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Civil Engineering",
+            "Computer Science & Engineering",
+            "Economics",
+            "Education",
+            "Electrical & Electronic Engineering",
+            "Finance",
+            "Law",
+            "Management",
+            "Mechanical Engineering",
+            "Nursing",
+            "Psychology",
+            "Public Health",
+            "Sociology",
+            "Statistics"
+        ],
+        "website": "https://ntu.ac.uk/"
+    },
+    {
+        "id": 60096,
+        "type": "University",
+        "title": "University of Nottingham",
+        "location": "52.93833, -1.19833",
+        "country": "UK",
+        "subjects": [
+            "Agricultural Sciences",
+            "Biological Sciences",
+            "Biomedical Engineering",
+            "Biotechnology",
+            "Business Administration",
+            "Chemical Engineering",
+            "Chemistry",
+            "Civil Engineering",
+            "Clinical Medicine",
+            "Computer Science & Engineering",
+            "Dentistry & Oral Sciences",
+            "Economics",
+            "Education",
+            "Electrical & Electronic Engineering",
+            "Energy Science & Engineering",
+            "Environmental Science & Engineering",
+            "Finance",
+            "Geography",
+            "Law",
+            "Management",
+            "Materials Science & Engineering",
+            "Mathematics",
+            "Mechanical Engineering",
+            "Nursing",
+            "Pharmacy & Pharmaceutical Sciences",
+            "Physics",
+            "Political Sciences",
+            "Psychology",
+            "Public Health",
+            "Sociology",
+            "Statistics",
+            "Veterinary Sciences"
+        ],
+        "website": "https://nottingham.ac.uk/"
+    },
+    {
+        "id": 60097,
+        "type": "University",
+        "title": "Open University",
+        "location": "52.02333, -0.71833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Economics",
+            "Education",
+            "Law",
+            "Management",
+            "Psychology",
+            "Sociology"
+        ],
+        "website": "http://open.ac.uk/"
+    },
+    {
+        "id": 60098,
+        "type": "University",
+        "title": "Oxford Brookes University",
+        "location": "51.51333, -1.22833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Civil Engineering",
+            "Computer Science & Engineering",
+            "Economics",
+            "Education",
+            "Finance",
+            "Law",
+            "Management",
+            "Mechanical Engineering",
+            "Nursing",
+            "Psychology",
+            "Public Health",
+            "Sociology"
+        ],
+        "website": "https://brookes.ac.uk/"
+    },
+    {
+        "id": 60099,
+        "type": "University",
+        "title": "University of Oxford",
+        "location": "51.75528, -1.25528",
+        "country": "UK",
+        "subjects": [
+            "Biological Sciences",
+            "Biomedical Engineering",
+            "Biotechnology",
+            "Business Administration",
+            "Chemical Engineering",
+            "Chemistry",
+            "Civil Engineering",
+            "Clinical Medicine",
+            "Computer Science & Engineering",
+            "Earth Sciences",
+            "Economics",
+            "Education",
+            "Electrical & Electronic Engineering",
+            "Environmental Science & Engineering",
+            "Finance",
+            "Geography",
+            "Law",
+            "Management",
+            "Materials Science & Engineering",
+            "Mathematics",
+            "Mechanical Engineering",
+            "Medical Technology",
+            "Physics",
+            "Political Sciences",
+            "Psychology",
+            "Public Administration",
+            "Public Health",
+            "Sociology",
+            "Statistics"
+        ],
+        "website": "https://ox.ac.uk/"
+    },
+    {
+        "id": 60100,
+        "type": "University",
+        "title": "Plymouth Marjon University",
+        "location": "50.41833, -4.13833",
+        "country": "UK",
+        "subjects": [
+            "Education",
+            "Psychology",
+            "Sociology"
+        ],
+        "website": "http://marjon.ac.uk/"
+    },
+    {
+        "id": 60101,
+        "type": "University",
+        "title": "University of Plymouth",
+        "location": "50.37333, -4.13833",
+        "country": "UK",
+        "subjects": [
+            "Biological Sciences",
+            "Business Administration",
+            "Civil Engineering",
+            "Clinical Medicine",
+            "Communication",
+            "Computer Science & Engineering",
+            "Earth Sciences",
+            "Ecology",
+            "Economics",
+            "Education",
+            "Electrical & Electronic Engineering",
+            "Environmental Science & Engineering",
+            "Finance",
+            "Geography",
+            "Law",
+            "Management",
+            "Marine/Ocean Engineering",
+            "Mathematics",
+            "Mechanical Engineering",
+            "Nursing",
+            "Oceanography",
+            "Pharmacy & Pharmaceutical Sciences",
+            "Psychology",
+            "Public Health",
+            "Sociology",
+            "Statistics"
+        ],
+        "website": "http://www.plymouth.ac.uk/"
+    },
+    {
+        "id": 60102,
+        "type": "University",
+        "title": "University of Portsmouth",
+        "location": "50.79833, -1.09833",
+        "country": "UK",
+        "subjects": [
+            "Biological Sciences",
+            "Business Administration",
+            "Civil Engineering",
+            "Clinical Medicine",
+            "Communication",
+            "Computer Science & Engineering",
+            "Earth Sciences",
+            "Economics",
+            "Education",
+            "Electrical & Electronic Engineering",
+            "Environmental Science & Engineering",
+            "Finance",
+            "Geography",
+            "Law",
+            "Management",
+            "Marine/Ocean Engineering",
+            "Mathematics",
+            "Mechanical Engineering",
+            "Nursing",
+            "Pharmacy & Pharmaceutical Sciences",
+            "Physics",
+            "Psychology",
+            "Public Health",
+            "Sociology",
+            "Statistics"
+        ],
+        "website": "https://port.ac.uk/"
+    },
+    {
+        "id": 60103,
+        "type": "University",
+        "title": "Queen Margaret University",
+        "location": "55.93833, -3.05833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Communication",
+            "Management",
+            "Nursing",
+            "Psychology",
+            "Public Health",
+            "Sociology"
+        ],
+        "website": "https://www.qmu.ac.uk/"
+    },
+    {
+        "id": 60104,
+        "type": "University",
+        "title": "Queen Mary University of London",
+        "location": "51.52333, -0.04333",
+        "country": "UK",
+        "subjects": [
+            "Biological Sciences",
+            "Biomedical Engineering",
+            "Business Administration",
+            "Chemical Engineering",
+            "Chemistry",
+            "Clinical Medicine",
+            "Computer Science & Engineering",
+            "Dentistry & Oral Sciences",
+            "Economics",
+            "Education",
+            "Electrical & Electronic Engineering",
+            "Finance",
+            "Geography",
+            "Law",
+            "Management",
+            "Materials Science & Engineering",
+            "Mathematics",
+            "Mechanical Engineering",
+            "Medical Technology",
+            "Nursing",
+            "Pharmacy & Pharmaceutical Sciences",
+            "Physics",
+            "Political Sciences",
+            "Psychology",
+            "Public Health",
+            "Sociology",
+            "Statistics"
+        ],
+        "website": "https://qmul.ac.uk/"
+    },
+    {
+        "id": 60105,
+        "type": "University",
+        "title": "Queen's University Belfast",
+        "location": "54.58333, -5.93333",
+        "country": "UK",
+        "subjects": [
+            "Biological Sciences",
+            "Biomedical Engineering",
+            "Business Administration",
+            "Chemical Engineering",
+            "Chemistry",
+            "Civil Engineering",
+            "Clinical Medicine",
+            "Communication",
+            "Computer Science & Engineering",
+            "Dentistry & Oral Sciences",
+            "Earth Sciences",
+            "Ecology",
+            "Economics",
+            "Education",
+            "Electrical & Electronic Engineering",
+            "Environmental Science & Engineering",
+            "Finance",
+            "Geography",
+            "Law",
+            "Management",
+            "Mathematics",
+            "Mechanical Engineering",
+            "Nursing",
+            "Pharmacy & Pharmaceutical Sciences",
+            "Physics",
+            "Political Sciences",
+            "Psychology",
+            "Public Health",
+            "Sociology",
+            "Statistics"
+        ],
+        "website": "https://qub.ac.uk/"
+    },
+    {
+        "id": 60106,
+        "type": "University",
+        "title": "Ravensbourne University London",
+        "location": "51.50333, 0.00500",
+        "country": "UK",
+        "subjects": [
+            "Communication"
+        ],
+        "website": "https://ravensbourne.ac.uk/"
+    },
+    {
+        "id": 60107,
+        "type": "University",
+        "title": "University of Reading",
+        "location": "51.44333, -0.94833",
+        "country": "UK",
+        "subjects": [
+            "Agricultural Sciences",
+            "Atmospheric Science",
+            "Biological Sciences",
+            "Business Administration",
+            "Chemistry",
+            "Clinical Medicine",
+            "Computer Science & Engineering",
+            "Earth Sciences",
+            "Ecology",
+            "Economics",
+            "Education",
+            "Environmental Science & Engineering",
+            "Finance",
+            "Food Science & Technology",
+            "Geography",
+            "Law",
+            "Management",
+            "Mathematics",
+            "Pharmacy & Pharmaceutical Sciences",
+            "Physics",
+            "Political Sciences",
+            "Psychology",
+            "Sociology",
+            "Statistics"
+        ],
+        "website": "https://reading.ac.uk/"
+    },
+    {
+        "id": 60108,
+        "type": "University",
+        "title": "Regent's University London",
+        "location": "51.52333, -0.15833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Finance",
+            "Hospitality & Tourism Management",
+            "Management",
+            "Political Sciences",
+            "Psychology"
+        ],
+        "website": "http://regents.ac.uk/"
+    },
+    {
+        "id": 60109,
+        "type": "University",
+        "title": "Richmond American University London",
+        "location": "51.45833, -0.30833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Communication",
+            "Economics",
+            "Finance",
+            "Management",
+            "Political Sciences",
+            "Psychology"
+        ],
+        "website": "https://richmond.ac.uk/"
+    },
+    {
+        "id": 60110,
+        "type": "University",
+        "title": "Robert Gordon University",
+        "location": "57.11833, -2.13833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Finance",
+            "Law",
+            "Management",
+            "Nursing",
+            "Pharmacy & Pharmaceutical Sciences",
+            "Public Health"
+        ],
+        "website": "http://www.rgu.ac.uk/"
+    },
+    {
+        "id": 60111,
+        "type": "University",
+        "title": "University of Roehampton",
+        "location": "51.45333, -0.24833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Education",
+            "Human Biological Sciences",
+            "Management",
+            "Psychology",
+            "Sociology"
+        ],
+        "website": "https://roehampton.ac.uk/"
+    },
+    {
+        "id": 60112,
+        "type": "University",
+        "title": "Royal Agricultural University",
+        "location": "51.71833, -1.97833",
+        "country": "UK",
+        "subjects": [
+            "Agricultural Sciences",
+            "Business Administration",
+            "Ecology",
+            "Environmental Science & Engineering",
+            "Management"
+        ],
+        "website": "http://rau.ac.uk/"
+    },
+    {
+        "id": 60113,
+        "type": "University",
+        "title": "Royal Holloway, University of London",
+        "location": "51.42333, -0.56333",
+        "country": "UK",
+        "subjects": [
+            "Biological Sciences",
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Earth Sciences",
+            "Economics",
+            "Education",
+            "Geography",
+            "Management",
+            "Mathematics",
+            "Physics",
+            "Political Sciences",
+            "Psychology",
+            "Sociology"
+        ],
+        "website": "https://royalholloway.ac.uk/"
+    },
+    {
+        "id": 60114,
+        "type": "College",
+        "title": "Royal Veterinary College",
+        "location": "51.53833, -0.13333",
+        "country": "UK",
+        "subjects": [
+            "Biological Sciences",
+            "Veterinary Sciences"
+        ],
+        "website": "https://rvc.ac.uk/"
+    },
+    {
+        "id": 60115,
+        "type": "University",
+        "title": "University of Salford",
+        "location": "53.48333, -2.26833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Nursing",
+            "Psychology",
+            "Public Health"
+        ],
+        "website": "https://salford.ac.uk/"
+    },
+    {
+        "id": 60116,
+        "type": "University",
+        "title": "Sheffield Hallam University",
+        "location": "53.37833, -1.46833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Education",
+            "Law",
+            "Management",
+            "Nursing",
+            "Psychology",
+            "Public Health",
+            "Sociology"
+        ],
+        "website": "http://www.shu.ac.uk/"
+    },
+    {
+        "id": 60117,
+        "type": "University",
+        "title": "University of Sheffield",
+        "location": "53.38111, -1.48333",
+        "country": "UK",
+        "subjects": [
+            "Aerospace Engineering",
+            "Biological Sciences",
+            "Biomedical Engineering",
+            "Biotechnology",
+            "Business Administration",
+            "Chemical Engineering",
+            "Chemistry",
+            "Civil Engineering",
+            "Clinical Medicine",
+            "Communication",
+            "Computer Science & Engineering",
+            "Dentistry & Oral Sciences",
+            "Earth Sciences",
+            "Ecology",
+            "Economics",
+            "Education",
+            "Electrical & Electronic Engineering",
+            "Energy Science & Engineering",
+            "Environmental Science & Engineering",
+            "Finance",
+            "Geography",
+            "Law",
+            "Management",
+            "Materials Science & Engineering",
+            "Mathematics",
+            "Mechanical Engineering",
+            "Medical Technology",
+            "Mining & Mineral Engineering",
+            "Nursing",
+            "Pharmacy & Pharmaceutical Sciences",
+            "Physics",
+            "Political Sciences",
+            "Psychology",
+            "Public Health",
+            "Sociology",
+            "Statistics"
+        ],
+        "website": "https://sheffield.ac.uk/"
+    },
+    {
+        "id": 60118,
+        "type": "University",
+        "title": "SOAS University of London",
+        "location": "51.52333, -0.12833",
+        "country": "UK",
+        "subjects": [
+            "Economics",
+            "Law",
+            "Management",
+            "Political Sciences",
+            "Sociology"
+        ],
+        "website": "https://soas.ac.uk/"
+    },
+    {
+        "id": 60119,
+        "type": "University",
+        "title": "University of South Wales",
+        "location": "51.58333, -3.33333",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Law",
+            "Management",
+            "Nursing",
+            "Psychology",
+            "Public Health"
+        ],
+        "website": "https://southwales.ac.uk/"
+    },
+    {
+        "id": 60120,
+        "type": "University",
+        "title": "Southampton Solent University",
+        "location": "50.90833, -1.40833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Hospitality & Tourism Management",
+            "Marine/Ocean Engineering"
+        ],
+        "website": "http://solent.ac.uk/"
+    },
+    {
+        "id": 60121,
+        "type": "University",
+        "title": "University of Southampton",
+        "location": "50.93333, -1.39833",
+        "country": "UK",
+        "subjects": [
+            "Aerospace Engineering",
+            "Biological Sciences",
+            "Biomedical Engineering",
+            "Business Administration",
+            "Chemical Engineering",
+            "Chemistry",
+            "Civil Engineering",
+            "Clinical Medicine",
+            "Computer Science & Engineering",
+            "Earth Sciences",
+            "Economics",
+            "Education",
+            "Electrical & Electronic Engineering",
+            "Environmental Science & Engineering",
+            "Finance",
+            "Geography",
+            "Law",
+            "Management",
+            "Marine/Ocean Engineering",
+            "Materials Science & Engineering",
+            "Mathematics",
+            "Mechanical Engineering",
+            "Nursing",
+            "Oceanography",
+            "Physics",
+            "Political Sciences",
+            "Psychology",
+            "Public Health",
+            "Sociology",
+            "Statistics"
+        ],
+        "website": "https://southampton.ac.uk/"
+    },
+    {
+        "id": 60122,
+        "type": "University",
+        "title": "University of St Andrews",
+        "location": "56.34000, -2.79333",
+        "country": "UK",
+        "subjects": [
+            "Biological Sciences",
+            "Chemistry",
+            "Computer Science & Engineering",
+            "Ecology",
+            "Economics",
+            "Geography",
+            "Management",
+            "Mathematics",
+            "Physics",
+            "Psychology"
+        ],
+        "website": "https://st-andrews.ac.uk/"
+    },
+    {
+        "id": 60123,
+        "type": "University",
+        "title": "St Mary's University, Twickenham",
+        "location": "51.43833, -0.33833",
+        "country": "UK",
+        "subjects": [
+            "Education",
+            "Management",
+            "Psychology"
+        ],
+        "website": "http://stmarys.ac.uk/"
+    },
+    {
+        "id": 60124,
+        "type": "University",
+        "title": "University of Staffordshire",
+        "location": "53.01833, -2.18833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Law",
+            "Management",
+            "Nursing",
+            "Psychology",
+            "Public Health",
+            "Sociology"
+        ],
+        "website": "https://staffs.ac.uk/"
+    },
+    {
+        "id": 60125,
+        "type": "University",
+        "title": "University of Stirling",
+        "location": "56.14333, -3.91833",
+        "country": "UK",
+        "subjects": [
+            "Biological Sciences",
+            "Business Administration",
+            "Economics",
+            "Education",
+            "Management",
+            "Nursing",
+            "Psychology",
+            "Sociology"
+        ],
+        "website": "https://stir.ac.uk/"
+    },
+    {
+        "id": 60126,
+        "type": "University",
+        "title": "University of Strathclyde",
+        "location": "55.86111, -4.24333",
+        "country": "UK",
+        "subjects": [
+            "Biomedical Engineering",
+            "Business Administration",
+            "Chemical Engineering",
+            "Chemistry",
+            "Civil Engineering",
+            "Computer Science & Engineering",
+            "Economics",
+            "Education",
+            "Electrical & Electronic Engineering",
+            "Environmental Science & Engineering",
+            "Finance",
+            "Law",
+            "Management",
+            "Marine/Ocean Engineering",
+            "Materials Science & Engineering",
+            "Mathematics",
+            "Mechanical Engineering",
+            "Pharmacy & Pharmaceutical Sciences",
+            "Physics",
+            "Psychology",
+            "Public Health",
+            "Statistics"
+        ],
+        "website": "https://www.strath.ac.uk/"
+    },
+    {
+        "id": 60127,
+        "type": "University",
+        "title": "University of Suffolk",
+        "location": "52.05333, 1.15833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Education",
+            "Management",
+            "Nursing",
+            "Psychology",
+            "Sociology"
+        ],
+        "website": "https://uos.ac.uk/"
+    },
+    {
+        "id": 60128,
+        "type": "University",
+        "title": "University of Sunderland",
+        "location": "54.90833, -1.38333",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Education",
+            "Nursing",
+            "Pharmacy & Pharmaceutical Sciences",
+            "Psychology",
+            "Public Health",
+            "Sociology"
+        ],
+        "website": "http://sunderland.ac.uk/"
+    },
+    {
+        "id": 60129,
+        "type": "University",
+        "title": "University of Surrey",
+        "location": "51.24333, -0.58833",
+        "country": "UK",
+        "subjects": [
+            "Biological Sciences",
+            "Business Administration",
+            "Chemical Engineering",
+            "Chemistry",
+            "Civil Engineering",
+            "Clinical Medicine",
+            "Computer Science & Engineering",
+            "Economics",
+            "Education",
+            "Electrical & Electronic Engineering",
+            "Environmental Science & Engineering",
+            "Finance",
+            "Law",
+            "Management",
+            "Mathematics",
+            "Mechanical Engineering",
+            "Nursing",
+            "Physics",
+            "Psychology",
+            "Public Health",
+            "Sociology",
+            "Statistics",
+            "Telecommunication Engineering"
+        ],
+        "website": "http://surrey.ac.uk/"
+    },
+    {
+        "id": 60130,
+        "type": "University",
+        "title": "University of Sussex",
+        "location": "50.86833, -0.08833",
+        "country": "UK",
+        "subjects": [
+            "Biological Sciences",
+            "Business Administration",
+            "Chemistry",
+            "Clinical Medicine",
+            "Computer Science & Engineering",
+            "Ecology",
+            "Economics",
+            "Education",
+            "Environmental Science & Engineering",
+            "Finance",
+            "Geography",
+            "Law",
+            "Management",
+            "Mathematics",
+            "Physics",
+            "Political Sciences",
+            "Psychology",
+            "Public Health",
+            "Sociology"
+        ],
+        "website": "http://sussex.ac.uk/"
+    },
+    {
+        "id": 60131,
+        "type": "University",
+        "title": "Swansea University",
+        "location": "51.60833, -3.98333",
+        "country": "UK",
+        "subjects": [
+            "Biological Sciences",
+            "Business Administration",
+            "Chemical Engineering",
+            "Chemistry",
+            "Civil Engineering",
+            "Clinical Medicine",
+            "Computer Science & Engineering",
+            "Economics",
+            "Education",
+            "Electrical & Electronic Engineering",
+            "Environmental Science & Engineering",
+            "Finance",
+            "Geography",
+            "Law",
+            "Management",
+            "Materials Science & Engineering",
+            "Mathematics",
+            "Mechanical Engineering",
+            "Nursing",
+            "Physics",
+            "Political Sciences",
+            "Psychology",
+            "Public Health",
+            "Sociology",
+            "Statistics"
+        ],
+        "website": "http://swansea.ac.uk/"
+    },
+    {
+        "id": 60132,
+        "type": "University",
+        "title": "Teesside University",
+        "location": "54.57333, -1.23833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Law",
+            "Management",
+            "Nursing",
+            "Psychology",
+            "Public Health",
+            "Sociology"
+        ],
+        "website": "https://tees.ac.uk/"
+    },
+    {
+        "id": 60133,
+        "type": "University",
+        "title": "Ulster University",
+        "location": "54.93833, -7.73833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Law",
+            "Management",
+            "Nursing",
+            "Psychology",
+            "Public Health",
+            "Sociology"
+        ],
+        "website": "https://www.ulster.ac.uk/"
+    },
+    {
+        "id": 60134,
+        "type": "University",
+        "title": "University College Birmingham",
+        "location": "52.48333, -1.90833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Hospitality & Tourism Management",
+            "Management"
+        ],
+        "website": "http://ucb.ac.uk/"
+    },
+    {
+        "id": 60135,
+        "type": "University",
+        "title": "University College London",
+        "location": "51.52333, -0.13333",
+        "country": "UK",
+        "subjects": [
+            "Biological Sciences",
+            "Biomedical Engineering",
+            "Biotechnology",
+            "Business Administration",
+            "Chemical Engineering",
+            "Chemistry",
+            "Civil Engineering",
+            "Clinical Medicine",
+            "Communication",
+            "Computer Science & Engineering",
+            "Dentistry & Oral Sciences",
+            "Earth Sciences",
+            "Economics",
+            "Education",
+            "Electrical & Electronic Engineering",
+            "Environmental Science & Engineering",
+            "Geography",
+            "Law",
+            "Management",
+            "Materials Science & Engineering",
+            "Mathematics",
+            "Mechanical Engineering",
+            "Medical Technology",
+            "Nanoscience & Nanotechnology",
+            "Pharmacy & Pharmaceutical Sciences",
+            "Physics",
+            "Political Sciences",
+            "Psychology",
+            "Public Administration",
+            "Public Health",
+            "Sociology",
+            "Statistics"
+        ],
+        "website": "https://ucl.ac.uk/"
+    },
+    {
+        "id": 60136,
+        "type": "University",
+        "title": "University of Wales Trinity Saint David",
+        "location": "51.85833, -4.30833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Education",
+            "Law",
+            "Management",
+            "Psychology",
+            "Sociology"
+        ],
+        "website": "https://uwtsd.ac.uk/"
+    },
+    {
+        "id": 60137,
+        "type": "University",
+        "title": "University of Wales",
+        "location": "51.51333, -3.18833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Economics",
+            "Education",
+            "Law",
+            "Management",
+            "Political Sciences",
+            "Psychology",
+            "Sociology"
+        ],
+        "website": "https://wales.ac.uk/"
+    },
+    {
+        "id": 60138,
+        "type": "University",
+        "title": "University of Warwick",
+        "location": "52.38167, -1.56167",
+        "country": "UK",
+        "subjects": [
+            "Biological Sciences",
+            "Business Administration",
+            "Chemistry",
+            "Computer Science & Engineering",
+            "Economics",
+            "Education",
+            "Finance",
+            "Law",
+            "Management",
+            "Mathematics",
+            "Physics",
+            "Political Sciences",
+            "Psychology",
+            "Sociology",
+            "Statistics"
+        ],
+        "website": "https://warwick.ac.uk/"
+    },
+    {
+        "id": 60139,
+        "type": "University",
+        "title": "University of the West of England",
+        "location": "51.50333, -2.54833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Education",
+            "Law",
+            "Management",
+            "Nursing",
+            "Psychology",
+            "Public Health",
+            "Sociology"
+        ],
+        "website": "http://uwe.ac.uk/"
+    },
+    {
+        "id": 60140,
+        "type": "University",
+        "title": "University of the West of Scotland",
+        "location": "55.84333, -4.43833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management",
+            "Nursing",
+            "Psychology",
+            "Public Health",
+            "Sociology"
+        ],
+        "website": "http://uws.ac.uk/"
+    },
+    {
+        "id": 60141,
+        "type": "University",
+        "title": "University of West London",
+        "location": "51.50833, -0.30833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Law",
+            "Management",
+            "Nursing",
+            "Psychology",
+            "Public Health"
+        ],
+        "website": "https://uwl.ac.uk/"
+    },
+    {
+        "id": 60142,
+        "type": "University",
+        "title": "University of Westminster",
+        "location": "51.51833, -0.14333",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Law",
+            "Management",
+            "Psychology",
+            "Public Health",
+            "Sociology"
+        ],
+        "website": "https://westminster.ac.uk/"
+    },
+    {
+        "id": 60143,
+        "type": "University",
+        "title": "University of Winchester",
+        "location": "51.06333, -1.32833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Education",
+            "Management",
+            "Psychology",
+            "Sociology"
+        ],
+        "website": "https://winchester.ac.uk/"
+    },
+    {
+        "id": 60144,
+        "type": "University",
+        "title": "University of Wolverhampton",
+        "location": "52.58333, -2.12833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Education",
+            "Law",
+            "Management",
+            "Nursing",
+            "Psychology",
+            "Public Health",
+            "Sociology"
+        ],
+        "website": "https://wlv.ac.uk/"
+    },
+    {
+        "id": 60145,
+        "type": "University",
+        "title": "University of Worcester",
+        "location": "52.19333, -2.22833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Education",
+            "Management",
+            "Nursing",
+            "Psychology",
+            "Sociology"
+        ],
+        "website": "https://worcester.ac.uk/"
+    },
+    {
+        "id": 60146,
+        "type": "University",
+        "title": "Wrexham University",
+        "location": "53.04833, -2.99833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Education",
+            "Management",
+            "Nursing",
+            "Psychology"
+        ],
+        "website": "http://wrexham.ac.uk/"
+    },
+    {
+        "id": 60147,
+        "type": "University",
+        "title": "York St John University",
+        "location": "53.96333, -1.08833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Education",
+            "Management",
+            "Psychology",
+            "Sociology"
+        ],
+        "website": "http://yorksj.ac.uk/"
+    },
+    {
+        "id": 60148,
+        "type": "University",
+        "title": "University of York",
+        "location": "53.94833, -1.05333",
+        "country": "UK",
+        "subjects": [
+            "Biological Sciences",
+            "Business Administration",
+            "Chemistry",
+            "Computer Science & Engineering",
+            "Economics",
+            "Education",
+            "Environmental Science & Engineering",
+            "Law",
+            "Management",
+            "Mathematics",
+            "Physics",
+            "Political Sciences",
+            "Psychology",
+            "Sociology"
+        ],
+        "website": "https://york.ac.uk/"
+    },
+    {
+        "id": 60149,
+        "type": "College",
+        "title": "University College of Estate Management",
+        "location": "51.44833, -0.96833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Management"
+        ],
+        "website": "http://ube.ac.uk/"
+    },
+    {
+        "id": 60150,
+        "type": "College",
+        "title": "Royal Central School of Speech and Drama",
+        "location": "51.54333, -0.17833",
+        "country": "UK",
+        "subjects": [
+            "Communication"
+        ],
+        "website": "http://cssd.ac.uk/"
+    },
+    {
+        "id": 60151,
+        "type": "College",
+        "title": "Courtauld Institute of Art",
+        "location": "51.51167, -0.11667",
+        "country": "UK",
+        "subjects": [
+            "Communication"
+        ],
+        "website": "https://courtauld.ac.uk/"
+    },
+    {
+        "id": 60152,
+        "type": "College",
+        "title": "Institute of Cancer Research",
+        "location": "51.38333, -0.21833",
+        "country": "UK",
+        "subjects": [
+            "Biological Sciences",
+            "Biomedical Engineering",
+            "Clinical Medicine",
+            "Medical Technology",
+            "Pharmacy & Pharmaceutical Sciences",
+            "Public Health"
+        ],
+        "website": "https://icr.ac.uk/"
+    },
+    {
+        "id": 60153,
+        "type": "College",
+        "title": "London Business School",
+        "location": "51.52833, -0.16333",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Economics",
+            "Finance",
+            "Management"
+        ],
+        "website": "https://london.edu/"
+    },
+    {
+        "id": 60154,
+        "type": "College",
+        "title": "London School of Hygiene & Tropical Medicine",
+        "location": "51.52333, -0.12833",
+        "country": "UK",
+        "subjects": [
+            "Biological Sciences",
+            "Clinical Medicine",
+            "Public Health"
+        ],
+        "website": "https://lshtm.ac.uk/"
+    },
+    {
+        "id": 60155,
+        "type": "College",
+        "title": "Royal Academy of Music",
+        "location": "51.52333, -0.14833",
+        "country": "UK",
+        "subjects": [
+            "Communication"
+        ],
+        "website": "https://ram.ac.uk/"
+    },
+    {
+        "id": 60156,
+        "type": "College",
+        "title": "Abingdon and Witney College",
+        "location": "51.67167, -1.28333",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "http://www.abingdon-witney.ac.uk"
+    },
+    {
+        "id": 60157,
+        "type": "College",
+        "title": "Academy of Contemporary Music",
+        "location": "51.23833, -0.57833",
+        "country": "UK",
+        "subjects": [
+            "Communication"
+        ],
+        "website": "http://www.acm.ac.uk/"
+    },
+    {
+        "id": 60158,
+        "type": "College",
+        "title": "Activate Learning",
+        "location": "51.74833, -1.24833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "http://www.activatelearning.ac.uk"
+    },
+    {
+        "id": 60159,
+        "type": "College",
+        "title": "All Nations Christian College",
+        "location": "51.73833, -0.01833",
+        "country": "UK",
+        "subjects": [
+            "Education"
+        ],
+        "website": "https://www.allnations.ac.uk/"
+    },
+    {
+        "id": 60160,
+        "type": "College",
+        "title": "Anglo Skills College",
+        "location": "51.51833, -0.12833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Management"
+        ],
+        "website": "https://www.angloskillscollege.co.uk/"
+    },
+    {
+        "id": 60161,
+        "type": "College",
+        "title": "Arts Educational Schools, London",
+        "location": "51.49333, -0.25833",
+        "country": "UK",
+        "subjects": [
+            "Communication"
+        ],
+        "website": "https://artsed.co.uk/"
+    },
+    {
+        "id": 60162,
+        "type": "College",
+        "title": "Barnet & Southgate College",
+        "location": "51.62333, -0.14833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management",
+            "Nursing"
+        ],
+        "website": "https://www.barnetsouthgate.ac.uk/"
+    },
+    {
+        "id": 60163,
+        "type": "College",
+        "title": "Barnsley College",
+        "location": "53.55333, -1.48333",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Education",
+            "Management",
+            "Nursing"
+        ],
+        "website": "https://www.barnsley.ac.uk/"
+    },
+    {
+        "id": 60164,
+        "type": "College",
+        "title": "Basingstoke College of Technology",
+        "location": "51.26833, -1.08833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "https://www.bcot.ac.uk/"
+    },
+    {
+        "id": 60165,
+        "type": "College",
+        "title": "Bath College",
+        "location": "51.37833, -2.35833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "https://www.bathcollege.ac.uk/"
+    },
+    {
+        "id": 60166,
+        "type": "College",
+        "title": "Bedford College",
+        "location": "52.13833, -0.46833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "https://bedfordcollegegroup.ac.uk/"
+    },
+    {
+        "id": 60167,
+        "type": "College",
+        "title": "Birmingham Metropolitan College",
+        "location": "52.50833, -1.88833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "https://www.bmet.ac.uk/"
+    },
+    {
+        "id": 60168,
+        "type": "College",
+        "title": "Bishop Auckland College",
+        "location": "54.66833, -1.67833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "https://bacoll.ac.uk/"
+    },
+    {
+        "id": 60169,
+        "type": "College",
+        "title": "Bishop Burton College",
+        "location": "53.84833, -0.55833",
+        "country": "UK",
+        "subjects": [
+            "Agricultural Sciences",
+            "Business Administration",
+            "Management",
+            "Veterinary Sciences"
+        ],
+        "website": "https://www.bishopburton.ac.uk/"
+    },
+    {
+        "id": 60170,
+        "type": "College",
+        "title": "Blackburn College",
+        "location": "53.74833, -2.48333",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Education",
+            "Management",
+            "Nursing"
+        ],
+        "website": "https://www.blackburn.ac.uk/"
+    },
+    {
+        "id": 60171,
+        "type": "College",
+        "title": "Bloomsbury Institute",
+        "location": "51.51833, -0.12833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Management"
+        ],
+        "website": "http://www.lsbm.ac.uk/"
+    },
+    {
+        "id": 60172,
+        "type": "College",
+        "title": "Bolton College",
+        "location": "53.57833, -2.42833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "http://www.boltoncollege.ac.uk"
+    },
+    {
+        "id": 60173,
+        "type": "College",
+        "title": "Boston College",
+        "location": "52.97833, -0.02833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "https://www.boston.ac.uk/"
+    },
+    {
+        "id": 60174,
+        "type": "College",
+        "title": "Bournemouth and Poole College",
+        "location": "50.72833, -1.95833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "https://www.thecollege.co.uk/"
+    },
+    {
+        "id": 60175,
+        "type": "College",
+        "title": "Bradford College",
+        "location": "53.79333, -1.75833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Education",
+            "Management",
+            "Nursing"
+        ],
+        "website": "https://www.bradfordcollege.ac.uk/"
+    },
+    {
+        "id": 60176,
+        "type": "College",
+        "title": "Bristol Baptist College",
+        "location": "51.46833, -2.60833",
+        "country": "UK",
+        "subjects": [
+            "Education"
+        ],
+        "website": "https://bristol-baptist.ac.uk/"
+    },
+    {
+        "id": 60177,
+        "type": "College",
+        "title": "British Academy of Jewellery",
+        "location": "51.51833, -0.11833",
+        "country": "UK",
+        "subjects": [
+            "Education"
+        ],
+        "website": "https://baj.ac.uk/"
+    },
+    {
+        "id": 60178,
+        "type": "College",
+        "title": "Brockenhurst College",
+        "location": "50.81833, -1.56833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "https://www.brock.ac.uk/"
+    },
+    {
+        "id": 60179,
+        "type": "College",
+        "title": "Bromley College of Further and Higher Education",
+        "location": "51.40833, 0.01833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "https://www.lsec.ac.uk/"
+    },
+    {
+        "id": 60180,
+        "type": "College",
+        "title": "Brooklands College",
+        "location": "51.36833, -0.44833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "https://www.brooklands.ac.uk/"
+    },
+    {
+        "id": 60181,
+        "type": "College",
+        "title": "Burnley College",
+        "location": "53.78833, -2.23833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "https://www.burnley.ac.uk/"
+    },
+    {
+        "id": 60182,
+        "type": "College",
+        "title": "Bury College",
+        "location": "53.59333, -2.29833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "https://burycollege.ac.uk/"
+    },
+    {
+        "id": 60183,
+        "type": "College",
+        "title": "Calderdale College",
+        "location": "53.71833, -1.85833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "https://www.calderdale.ac.uk/"
+    },
+    {
+        "id": 60184,
+        "type": "College",
+        "title": "Cambridge Arts & Sciences",
+        "location": "52.20528, 0.11917",
+        "country": "UK",
+        "subjects": [
+            "Communication",
+            "Education"
+        ],
+        "website": "https://www.catsglobalschools.com/"
+    },
+    {
+        "id": 60185,
+        "type": "College",
+        "title": "Cambridge Regional College",
+        "location": "52.23833, 0.15833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "https://www.camre.ac.uk/"
+    },
+    {
+        "id": 60186,
+        "type": "College",
+        "title": "Cambridge Theological Federation",
+        "location": "52.20167, 0.12833",
+        "country": "UK",
+        "subjects": [
+            "Education"
+        ],
+        "website": "https://www.theofed.cam.ac.uk/"
+    },
+    {
+        "id": 60187,
+        "type": "College",
+        "title": "Capital City College Group",
+        "location": "51.52333, -0.12833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "https://www.capitalccg.ac.uk/"
+    },
+    {
+        "id": 60188,
+        "type": "College",
+        "title": "Cardinal Newman Catholic Sixth Form College",
+        "location": "50.84833, -0.15833",
+        "country": "UK",
+        "subjects": [
+            "Education"
+        ],
+        "website": "https://www.cardinalnewman.ac.uk/"
+    },
+    {
+        "id": 60189,
+        "type": "College",
+        "title": "Central Film School London",
+        "location": "51.51333, -0.12833",
+        "country": "UK",
+        "subjects": [
+            "Communication"
+        ],
+        "website": "https://centralfilmschool.com/"
+    },
+    {
+        "id": 60190,
+        "type": "College",
+        "title": "Central School of Ballet",
+        "location": "51.51833, -0.10833",
+        "country": "UK",
+        "subjects": [
+            "Communication"
+        ],
+        "website": "http://www.centralschoolofballet.co.uk/"
+    },
+    {
+        "id": 60191,
+        "type": "College",
+        "title": "Cheshire College South and West",
+        "location": "53.19833, -2.88833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "https://www.ccsw.ac.uk/"
+    },
+    {
+        "id": 60192,
+        "type": "College",
+        "title": "Chesterfield College",
+        "location": "53.23833, -1.42833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "https://www.chesterfield.ac.uk/"
+    },
+    {
+        "id": 60193,
+        "type": "College",
+        "title": "Christ the Redeemer College",
+        "location": "51.51833, -0.12833",
+        "country": "UK",
+        "subjects": [
+            "Education"
+        ],
+        "website": "https://www.crc.ac.uk/"
+    },
+    {
+        "id": 60194,
+        "type": "College",
+        "title": "Chichester College Group",
+        "location": "50.83833, -0.77833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "https://www.chichester.ac.uk/"
+    },
+    {
+        "id": 60195,
+        "type": "College",
+        "title": "City and Guilds of London Art School",
+        "location": "51.48833, -0.11833",
+        "country": "UK",
+        "subjects": [
+            "Communication"
+        ],
+        "website": "https://www.cityandguildsartschool.ac.uk/"
+    },
+    {
+        "id": 60196,
+        "type": "College",
+        "title": "City College Norwich",
+        "location": "52.62833, 1.29833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "https://www.ccn.ac.uk/"
+    },
+    {
+        "id": 60197,
+        "type": "College",
+        "title": "City College Plymouth",
+        "location": "50.37333, -4.13833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "https://www.plymouth.ac.uk/"
+    },
+    {
+        "id": 60198,
+        "type": "College",
+        "title": "City of Bristol College",
+        "location": "51.45833, -2.60333",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "https://www.cityofbristol.ac.uk/"
+    },
+    {
+        "id": 60199,
+        "type": "College",
+        "title": "City of Liverpool College",
+        "location": "53.40833, -2.98833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "https://www.liv-coll.ac.uk/"
+    },
+    {
+        "id": 60200,
+        "type": "College",
+        "title": "City of Portsmouth College",
+        "location": "50.79833, -1.09833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "https://www.copc.ac.uk/"
+    },
+    {
+        "id": 60201,
+        "type": "College",
+        "title": "City of Wolverhampton College",
+        "location": "52.58333, -2.12833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management",
+            "Nursing",
+            "Public Health"
+        ],
+        "website": "https://www.wolvcol.ac.uk/"
+    },
+    {
+        "id": 60202,
+        "type": "College",
+        "title": "Cliff College",
+        "location": "53.25833, -1.60833",
+        "country": "UK",
+        "subjects": [
+            "Education"
+        ],
+        "website": "https://www.cliffcollege.ac.uk/"
+    },
+    {
+        "id": 60203,
+        "type": "College",
+        "title": "Colchester Institute",
+        "location": "51.88833, 0.90833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "https://www.colchester.ac.uk/"
+    },
+    {
+        "id": 60204,
+        "type": "College",
+        "title": "College of Dentistry",
+        "location": "51.51333, -0.12833",
+        "country": "UK",
+        "subjects": [
+            "Clinical Medicine",
+            "Dentistry & Oral Sciences"
+        ],
+        "website": "https://collegeofdentistry.ac.uk/"
+    },
+    {
+        "id": 60205,
+        "type": "College",
+        "title": "College of Health",
+        "location": "51.51333, -0.12833",
+        "country": "UK",
+        "subjects": [
+            "Clinical Medicine",
+            "Nursing",
+            "Public Health"
+        ],
+        "website": "https://www.collegeofhealth.ac.uk/"
+    },
+    {
+        "id": 60206,
+        "type": "College",
+        "title": "College of Integrated Chinese Medicine",
+        "location": "51.45833, -0.96833",
+        "country": "UK",
+        "subjects": [
+            "Clinical Medicine"
+        ],
+        "website": "https://www.cicm.org.uk/"
+    },
+    {
+        "id": 60207,
+        "type": "College",
+        "title": "Commonwealth College of Excellence",
+        "location": "51.51333, -0.12833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Management"
+        ],
+        "website": "https://cce.ac.uk/"
+    },
+    {
+        "id": 60208,
+        "type": "College",
+        "title": "Coventry College",
+        "location": "52.40833, -1.50833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "https://www.coventrycollege.ac.uk/"
+    },
+    {
+        "id": 60209,
+        "type": "College",
+        "title": "Craven College",
+        "location": "53.96833, -2.01833",
+        "country": "UK",
+        "subjects": [
+            "Agricultural Sciences",
+            "Business Administration",
+            "Management"
+        ],
+        "website": "http://www.craven-college.ac.uk"
+    },
+    {
+        "id": 60210,
+        "type": "College",
+        "title": "Croydon College Group",
+        "location": "51.37333, -0.09833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "https://www.croydon.ac.uk/"
+    },
+    {
+        "id": 60211,
+        "type": "College",
+        "title": "DCG (Derby College Group)",
+        "location": "52.92833, -1.48833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "https://www.derby-college.ac.uk/"
+    },
+    {
+        "id": 60212,
+        "type": "College",
+        "title": "DN Colleges Group (Doncaster College and University Campus North Lincolnshire)",
+        "location": "53.52333, -1.13833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "https://www.dncolleges.ac.uk/"
+    },
+    {
+        "id": 60213,
+        "type": "College",
+        "title": "Doreen Bird College of Performing Arts",
+        "location": "51.41833, 0.04833",
+        "country": "UK",
+        "subjects": [
+            "Communication"
+        ],
+        "website": "https://www.birdcollege.co.uk/"
+    },
+    {
+        "id": 60214,
+        "type": "College",
+        "title": "Dudley College of Technology",
+        "location": "52.51333, -2.08333",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "http://www.dudleycol.ac.uk"
+    },
+    {
+        "id": 60215,
+        "type": "College",
+        "title": "East Lancashire Learning Group",
+        "location": "53.74833, -2.48333",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Education",
+            "Management"
+        ],
+        "website": "https://eastlancslearning.ac.uk/"
+    },
+    {
+        "id": 60216,
+        "type": "College",
+        "title": "East Surrey College",
+        "location": "51.24833, -0.16833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "https://www.esc.ac.uk/"
+    },
+    {
+        "id": 60217,
+        "type": "College",
+        "title": "East Sussex College Group",
+        "location": "50.76333, 0.28333",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "https://www.escg.ac.uk/"
+    },
+    {
+        "id": 60218,
+        "type": "College",
+        "title": "EKC Group (East Kent Colleges)",
+        "location": "51.35833, 1.40833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "https://www.ekcgroup.ac.uk/"
+    },
+    {
+        "id": 60219,
+        "type": "College",
+        "title": "EM Normandie UK",
+        "location": "51.51333, -0.12833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Management"
+        ],
+        "website": "https://www.em-normandie.com/"
+    },
+    {
+        "id": 60220,
+        "type": "College",
+        "title": "Emmanuel Theological College",
+        "location": "53.40333, -2.96833",
+        "country": "UK",
+        "subjects": [
+            "Education"
+        ],
+        "website": "https://emmanuel.ac.uk/"
+    },
+    {
+        "id": 60221,
+        "type": "College",
+        "title": "European School of Economics – ESE Insight",
+        "location": "51.51333, -0.14833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Economics",
+            "Finance",
+            "Management"
+        ],
+        "website": "https://www.eselondon.ac.uk/"
+    },
+    {
+        "id": 60222,
+        "type": "College",
+        "title": "Exeter and North Devon Colleges Group",
+        "location": "50.72833, -3.52833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "https://exe-coll.ac.uk/"
+    },
+    {
+        "id": 60223,
+        "type": "College",
+        "title": "Fairfield School of Business",
+        "location": "51.37333, -0.09833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Management"
+        ],
+        "website": "https://www.fsb.ac.uk/"
+    },
+    {
+        "id": 60224,
+        "type": "College",
+        "title": "Farnborough College of Technology",
+        "location": "51.29333, -0.75833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "https://www.farnborough.ac.uk/"
+    },
+    {
+        "id": 60225,
+        "type": "College",
+        "title": "Futureworks Training",
+        "location": "53.48083, -2.24250",
+        "country": "UK",
+        "subjects": [
+            "Communication",
+            "Computer Science & Engineering"
+        ],
+        "website": "https://www.futureworks.ac.uk/"
+    },
+    {
+        "id": 60226,
+        "type": "College",
+        "title": "Gloucestershire College",
+        "location": "51.89417, -2.07833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "https://www.gloscol.ac.uk/"
+    },
+    {
+        "id": 60227,
+        "type": "College",
+        "title": "Grantham College",
+        "location": "52.91833, -0.64833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "https://www.grantham.ac.uk/"
+    },
+    {
+        "id": 60228,
+        "type": "College",
+        "title": "Harlow College",
+        "location": "51.77833, 0.11833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "https://www.harlow-college.ac.uk/"
+    },
+    {
+        "id": 60229,
+        "type": "College",
+        "title": "Harrow, Richmond & Uxbridge College",
+        "location": "51.55333, -0.47833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "https://www.hrvcolleges.ac.uk/"
+    },
+    {
+        "id": 60230,
+        "type": "College",
+        "title": "Havant and South Downs College",
+        "location": "50.85333, -0.97833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "https://www.hsdc.ac.uk/"
+    },
+    {
+        "id": 60231,
+        "type": "College",
+        "title": "Heart of Worcestershire College",
+        "location": "52.19333, -2.22833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "http://www.howcollege.ac.uk"
+    },
+    {
+        "id": 60232,
+        "type": "College",
+        "title": "Heart of Yorkshire Education Group",
+        "location": "53.69333, -1.50833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Education",
+            "Management"
+        ],
+        "website": "https://www.heartofyorkshire.ac.uk/"
+    },
+    {
+        "id": 60233,
+        "type": "College",
+        "title": "Hereford College of Arts",
+        "location": "52.06333, -2.71833",
+        "country": "UK",
+        "subjects": [
+            "Communication"
+        ],
+        "website": "http://www.hca.ac.uk/"
+    },
+    {
+        "id": 60234,
+        "type": "College",
+        "title": "Herefordshire, Ludlow and North Shropshire College",
+        "location": "52.36833, -2.72833",
+        "country": "UK",
+        "subjects": [
+            "Agricultural Sciences",
+            "Business Administration",
+            "Management"
+        ],
+        "website": "http://www.hlcollege.ac.uk"
+    },
+    {
+        "id": 60235,
+        "type": "College",
+        "title": "Holy Cross College",
+        "location": "53.59333, -2.29833",
+        "country": "UK",
+        "subjects": [
+            "Education"
+        ],
+        "website": "https://www.holycross.ac.uk/"
+    },
+    {
+        "id": 60236,
+        "type": "College",
+        "title": "Hugh Baird College",
+        "location": "53.44833, -2.98833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "https://www.hughbaird.ac.uk/"
+    },
+    {
+        "id": 60237,
+        "type": "College",
+        "title": "Inchbald School of Design",
+        "location": "51.49333, -0.15833",
+        "country": "UK",
+        "subjects": [
+            "Communication"
+        ],
+        "website": "https://www.inchbald.co.uk/"
+    },
+    {
+        "id": 60238,
+        "type": "College",
+        "title": "Institute of Art - London",
+        "location": "51.51333, -0.12833",
+        "country": "UK",
+        "subjects": [
+            "Communication"
+        ],
+        "website": "https://www.ica.art/"
+    },
+    {
+        "id": 60239,
+        "type": "College",
+        "title": "International Business College Manchester",
+        "location": "53.48083, -2.24250",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Management"
+        ],
+        "website": "https://internationalbusinesscollege.ac.uk/"
+    },
+    {
+        "id": 60240,
+        "type": "College",
+        "title": "Istituto Marangoni",
+        "location": "51.51833, -0.14833",
+        "country": "UK",
+        "subjects": [
+            "Communication"
+        ],
+        "website": "https://www.istitutomarangoni.com/"
+    },
+    {
+        "id": 60241,
+        "type": "College",
+        "title": "Kendal College",
+        "location": "54.32833, -2.74833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Management"
+        ],
+        "website": "https://www.kendal.ac.uk/"
+    },
+    {
+        "id": 60242,
+        "type": "College",
+        "title": "The King's Foundation School of Traditional Arts",
+        "location": "51.52333, -0.07833",
+        "country": "UK",
+        "subjects": [
+            "Communication"
+        ],
+        "website": "https://schooloftraditionalarts.org/"
+    },
+    {
+        "id": 60243,
+        "type": "College",
+        "title": "Kirklees College",
+        "location": "53.64833, -1.77833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "https://www.kirkleescollege.ac.uk/"
+    },
+    {
+        "id": 60244,
+        "type": "College",
+        "title": "Laine Theatre Arts",
+        "location": "51.33833, -0.26833",
+        "country": "UK",
+        "subjects": [
+            "Communication"
+        ],
+        "website": "https://www.laine-theatre-arts.co.uk/"
+    },
+    {
+        "id": 60245,
+        "type": "College",
+        "title": "Lakes College West Cumbria",
+        "location": "54.64833, -3.53833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "https://www.lcwc.ac.uk/"
+    },
+    {
+        "id": 60246,
+        "type": "College",
+        "title": "Le Cordon Bleu",
+        "location": "51.51833, -0.11833",
+        "country": "UK",
+        "subjects": [
+            "Food Science & Technology",
+            "Hospitality & Tourism Management"
+        ],
+        "website": "https://www.cordonbleu.edu/london/"
+    },
+    {
+        "id": 60247,
+        "type": "College",
+        "title": "Leeds College of Building",
+        "location": "53.80333, -1.54833",
+        "country": "UK",
+        "subjects": [
+            "Civil Engineering"
+        ],
+        "website": "https://www.lcb.ac.uk/"
+    },
+    {
+        "id": 60248,
+        "type": "College",
+        "title": "Leeds Conservatoire",
+        "location": "53.80333, -1.54833",
+        "country": "UK",
+        "subjects": [
+            "Communication"
+        ],
+        "website": "https://www.leedsconservatoire.ac.uk/"
+    },
+    {
+        "id": 60249,
+        "type": "College",
+        "title": "Leicester College",
+        "location": "52.63833, -1.13833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "http://www.leicestercollege.ac.uk/"
+    },
+    {
+        "id": 60250,
+        "type": "College",
+        "title": "Lincoln College",
+        "location": "53.23833, -0.53833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "https://www.lincolncollege.ac.uk/"
+    },
+    {
+        "id": 60251,
+        "type": "College",
+        "title": "London Bridge Business Academy",
+        "location": "51.50333, -0.08833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Management"
+        ],
+        "website": "https://www.lbba.ac.uk/"
+    },
+    {
+        "id": 60252,
+        "type": "College",
+        "title": "London Churchill College",
+        "location": "51.55333, 0.06833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Management"
+        ],
+        "website": "https://lcc.ac.uk"
+    },
+    {
+        "id": 60253,
+        "type": "College",
+        "title": "London Contemporary Dance School",
+        "location": "51.52833, -0.12833",
+        "country": "UK",
+        "subjects": [
+            "Communication"
+        ],
+        "website": "http://www.theplace.org.uk/lcds"
+    },
+    {
+        "id": 60254,
+        "type": "College",
+        "title": "London Film School",
+        "location": "51.51333, -0.12833",
+        "country": "UK",
+        "subjects": [
+            "Communication"
+        ],
+        "website": "https://lfs.org.uk/"
+    },
+    {
+        "id": 60255,
+        "type": "College",
+        "title": "London School of Jewish Studies",
+        "location": "51.58833, -0.22833",
+        "country": "UK",
+        "subjects": [
+            "Education"
+        ],
+        "website": "https://www.lsjs.ac.uk/"
+    },
+    {
+        "id": 60256,
+        "type": "College",
+        "title": "London School of Academics",
+        "location": "51.54333, -0.06833",
+        "country": "UK",
+        "subjects": [
+            "Education"
+        ],
+        "website": "https://www.lsa.ac.uk/"
+    },
+    {
+        "id": 60257,
+        "type": "College",
+        "title": "London School of Commerce & IT",
+        "location": "51.51333, -0.12833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "https://www.lscit.co.uk/"
+    },
+    {
+        "id": 60258,
+        "type": "College",
+        "title": "London School of Management Education",
+        "location": "51.55833, 0.08833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Management"
+        ],
+        "website": "https://lsme.ac.uk/"
+    },
+    {
+        "id": 60259,
+        "type": "College",
+        "title": "London School of Science & Technology",
+        "location": "51.55333, -0.12833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "https://www.lsst.ac/"
+    },
+    {
+        "id": 60260,
+        "type": "College",
+        "title": "London School of Theology",
+        "location": "51.55833, -0.42833",
+        "country": "UK",
+        "subjects": [
+            "Education"
+        ],
+        "website": "https://www.lst.ac.uk/"
+    },
+    {
+        "id": 60261,
+        "type": "College",
+        "title": "London Studio Centre",
+        "location": "51.61833, -0.19833",
+        "country": "UK",
+        "subjects": [
+            "Communication"
+        ],
+        "website": "https://www.londonstudiocentre.org/"
+    },
+    {
+        "id": 60262,
+        "type": "College",
+        "title": "Loughborough College",
+        "location": "52.76833, -1.23833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Education",
+            "Management"
+        ],
+        "website": "https://www.loucoll.ac.uk/"
+    },
+    {
+        "id": 60263,
+        "type": "College",
+        "title": "Markfield Institute of Higher Education",
+        "location": "52.68833, -1.29833",
+        "country": "UK",
+        "subjects": [
+            "Education"
+        ],
+        "website": "https://www.mihe.ac.uk/"
+    },
+    {
+        "id": 60264,
+        "type": "College",
+        "title": "Matrix College of Counselling and Psychotherapy",
+        "location": "51.51333, -0.12833",
+        "country": "UK",
+        "subjects": [
+            "Psychology"
+        ],
+        "website": "https://www.matrix.ac.uk/"
+    },
+    {
+        "id": 60265,
+        "type": "College",
+        "title": "Met Film School",
+        "location": "51.50333, -0.30833",
+        "country": "UK",
+        "subjects": [
+            "Communication"
+        ],
+        "website": "https://www.metfilmschool.ac.uk/"
+    },
+    {
+        "id": 60266,
+        "type": "College",
+        "title": "Metanoia Institute",
+        "location": "51.50833, -0.30833",
+        "country": "UK",
+        "subjects": [
+            "Psychology"
+        ],
+        "website": "https://www.metanoia.ac.uk/"
+    },
+    {
+        "id": 60267,
+        "type": "College",
+        "title": "Mid-Kent College",
+        "location": "51.37833, 0.55833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "https://www.midkent.ac.uk/"
+    },
+    {
+        "id": 60268,
+        "type": "College",
+        "title": "Middlesbrough College",
+        "location": "54.57333, -1.23833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "http://www.mbro.ac.uk"
+    },
+    {
+        "id": 60269,
+        "type": "College",
+        "title": "The Minster Centre",
+        "location": "51.53833, -0.18833",
+        "country": "UK",
+        "subjects": [
+            "Psychology"
+        ],
+        "website": "https://www.minstercentre.ac.uk/"
+    },
+    {
+        "id": 60270,
+        "type": "College",
+        "title": "MLA College (Marine Learning Alliance)",
+        "location": "50.37333, -4.13833",
+        "country": "UK",
+        "subjects": [
+            "Marine/Ocean Engineering",
+            "Oceanography"
+        ],
+        "website": "https://www.mla.ac.uk/"
+    },
+    {
+        "id": 60271,
+        "type": "College",
+        "title": "Moorlands College",
+        "location": "50.73833, -1.77833",
+        "country": "UK",
+        "subjects": [
+            "Education"
+        ],
+        "website": "https://www.moorlands.ac.uk/"
+    },
+    {
+        "id": 60272,
+        "type": "College",
+        "title": "Morley College",
+        "location": "51.49833, -0.10333",
+        "country": "UK",
+        "subjects": [
+            "Education"
+        ],
+        "website": "http://www.morleycollege.ac.uk"
+    },
+    {
+        "id": 60273,
+        "type": "College",
+        "title": "Moulton College",
+        "location": "52.28833, -0.87833",
+        "country": "UK",
+        "subjects": [
+            "Agricultural Sciences"
+        ],
+        "website": "https://www.moulton.ac.uk/"
+    },
+    {
+        "id": 60274,
+        "type": "College",
+        "title": "Mountview Academy of Theatre Arts",
+        "location": "51.59333, -0.10833",
+        "country": "UK",
+        "subjects": [
+            "Communication"
+        ],
+        "website": "https://www.mountview.org.uk/"
+    },
+    {
+        "id": 60275,
+        "type": "College",
+        "title": "Myerscough College",
+        "location": "53.84333, -2.73833",
+        "country": "UK",
+        "subjects": [
+            "Agricultural Sciences"
+        ],
+        "website": "https://www.myerscough.ac.uk/"
+    },
+    {
+        "id": 60276,
+        "type": "College",
+        "title": "National Centre for Circus Arts",
+        "location": "51.53333, -0.08833",
+        "country": "UK",
+        "subjects": [
+            "Communication"
+        ],
+        "website": "https://www.nationalcircus.org.uk/"
+    },
+    {
+        "id": 60277,
+        "type": "College",
+        "title": "Nazarene Theological College",
+        "location": "53.43833, -2.23833",
+        "country": "UK",
+        "subjects": [
+            "Education"
+        ],
+        "website": "https://nazarene.ac.uk/"
+    },
+    {
+        "id": 60278,
+        "type": "College",
+        "title": "Nelson College London",
+        "location": "51.55833, 0.07833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Management"
+        ],
+        "website": "https://nelsoncollege.ac.uk/"
+    },
+    {
+        "id": 60279,
+        "type": "College",
+        "title": "New City College",
+        "location": "51.51833, -0.05833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "https://www.ncclondon.ac.uk/"
+    },
+    {
+        "id": 60280,
+        "type": "College",
+        "title": "New College Swindon",
+        "location": "51.55833, -1.78833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Education",
+            "Management"
+        ],
+        "website": "https://www.newcollege.ac.uk/"
+    },
+    {
+        "id": 60281,
+        "type": "College",
+        "title": "Newbold College",
+        "location": "51.42833, -0.78833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Education",
+            "Management"
+        ],
+        "website": "https://www.newbold.ac.uk/"
+    },
+    {
+        "id": 60282,
+        "type": "College",
+        "title": "Newbury College",
+        "location": "51.39833, -1.32833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Management"
+        ],
+        "website": "https://www.newbury-college.ac.uk/"
+    },
+    {
+        "id": 60283,
+        "type": "College",
+        "title": "Newcastle and Stafford Colleges Group",
+        "location": "53.00833, -2.22833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "https://nscg.ac.uk/"
+    },
+    {
+        "id": 60284,
+        "type": "College",
+        "title": "North East Surrey College of Technology",
+        "location": "51.34833, -0.25833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "https://www.nescot.ac.uk/"
+    },
+    {
+        "id": 60285,
+        "type": "College",
+        "title": "North Hertfordshire College",
+        "location": "51.90833, -0.20833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "https://www.nhc.ac.uk/"
+    },
+    {
+        "id": 60286,
+        "type": "College",
+        "title": "North Kent College",
+        "location": "51.44833, 0.21833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Management"
+        ],
+        "website": "http://www.northkent.ac.uk/"
+    },
+    {
+        "id": 60287,
+        "type": "College",
+        "title": "North Warwickshire and South Leicestershire College",
+        "location": "52.52833, -1.46833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "http://www.nwhc.ac.uk/"
+    },
+    {
+        "id": 60288,
+        "type": "College",
+        "title": "Northampton College",
+        "location": "52.23833, -0.89833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "http://www.northamptoncollege.ac.uk"
+    },
+    {
+        "id": 60289,
+        "type": "College",
+        "title": "Northern College of Acupuncture",
+        "location": "53.95833, -1.08833",
+        "country": "UK",
+        "subjects": [
+            "Clinical Medicine",
+            "Public Health"
+        ],
+        "website": "https://nca.ac.uk"
+    },
+    {
+        "id": 60290,
+        "type": "College",
+        "title": "Nottingham College",
+        "location": "52.95333, -1.15833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "https://www.nottinghamcollege.ac.uk"
+    },
+    {
+        "id": 60291,
+        "type": "College",
+        "title": "Oaklands College",
+        "location": "51.74833, -0.32833",
+        "country": "UK",
+        "subjects": [
+            "Agricultural Sciences",
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "https://www.oaklands.ac.uk/"
+    },
+    {
+        "id": 60292,
+        "type": "College",
+        "title": "Oldham College",
+        "location": "53.54333, -2.11833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "https://www.oldham.ac.uk/"
+    },
+    {
+        "id": 60293,
+        "type": "College",
+        "title": "Paris Dauphine International",
+        "location": "51.51833, -0.12833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Economics",
+            "Finance",
+            "Management"
+        ],
+        "website": "https://dauphine.psl.eu/en/london"
+    },
+    {
+        "id": 60294,
+        "type": "College",
+        "title": "Peter Symonds College",
+        "location": "51.06333, -1.32833",
+        "country": "UK",
+        "subjects": [
+            "Education"
+        ],
+        "website": "https://www.psc.ac.uk/"
+    },
+    {
+        "id": 60295,
+        "type": "College",
+        "title": "Plumpton College",
+        "location": "50.90833, -0.06833",
+        "country": "UK",
+        "subjects": [
+            "Agricultural Sciences"
+        ],
+        "website": "https://www.plumpton.ac.uk/"
+    },
+    {
+        "id": 60296,
+        "type": "College",
+        "title": "Preston College",
+        "location": "53.76333, -2.70833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "https://www.preston.ac.uk/"
+    },
+    {
+        "id": 60297,
+        "type": "College",
+        "title": "Queen's Foundation for Ecumenical Theological Education",
+        "location": "52.44833, -1.93833",
+        "country": "UK",
+        "subjects": [
+            "Education"
+        ],
+        "website": "https://www.queens.ac.uk/"
+    },
+    {
+        "id": 60298,
+        "type": "College",
+        "title": "Raindance Educational Services",
+        "location": "51.51333, -0.12833",
+        "country": "UK",
+        "subjects": [
+            "Communication"
+        ],
+        "website": "https://raindance.org/"
+    },
+    {
+        "id": 60299,
+        "type": "College",
+        "title": "Rambert School of Ballet and Contemporary Dance",
+        "location": "51.44833, -0.32833",
+        "country": "UK",
+        "subjects": [
+            "Communication"
+        ],
+        "website": "https://www.rambertschool.org.uk/"
+    },
+    {
+        "id": 60300,
+        "type": "College",
+        "title": "Reaseheath College",
+        "location": "53.07833, -2.52833",
+        "country": "UK",
+        "subjects": [
+            "Agricultural Sciences"
+        ],
+        "website": "https://www.reaseheath.ac.uk/"
+    },
+    {
+        "id": 60301,
+        "type": "College",
+        "title": "Riverside College Halton",
+        "location": "53.35833, -2.73833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management",
+            "Nursing",
+            "Public Health"
+        ],
+        "website": "https://www.riversidecollege.ac.uk/"
+    },
+    {
+        "id": 60302,
+        "type": "College",
+        "title": "RNN Group",
+        "location": "53.43333, -1.36667",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "https://www.rnngroup.co.uk/"
+    },
+    {
+        "id": 60303,
+        "type": "College",
+        "title": "Royal Academy of Dance",
+        "location": "51.48333, -0.22833",
+        "country": "UK",
+        "subjects": [
+            "Communication"
+        ],
+        "website": "https://www.royalacademyofdance.org/"
+    },
+    {
+        "id": 60304,
+        "type": "College",
+        "title": "Royal Academy of Dramatic Art",
+        "location": "51.51833, -0.12833",
+        "country": "UK",
+        "subjects": [
+            "Communication"
+        ],
+        "website": "https://www.rada.ac.uk/"
+    },
+    {
+        "id": 60305,
+        "type": "College",
+        "title": "RTC Education (Regent College London)",
+        "location": "51.51333, -0.12833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Management"
+        ],
+        "website": "https://www.rcl.ac.uk/"
+    },
+    {
+        "id": 60306,
+        "type": "College",
+        "title": "Salford City College",
+        "location": "53.48333, -2.26833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "http://www.salfordcitycollege.ac.uk/"
+    },
+    {
+        "id": 60307,
+        "type": "College",
+        "title": "Sheffield College",
+        "location": "53.37833, -1.46833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "https://www.sheffcol.ac.uk/"
+    },
+    {
+        "id": 60308,
+        "type": "College",
+        "title": "Sherwood Psychotherapy Training Institute",
+        "location": "52.95333, -1.15833",
+        "country": "UK",
+        "subjects": [
+            "Psychology"
+        ],
+        "website": "https://www.spti.net/"
+    },
+    {
+        "id": 60309,
+        "type": "College",
+        "title": "Shrewsbury College",
+        "location": "52.69833, -2.74833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "https://www.scg.ac.uk/"
+    },
+    {
+        "id": 60310,
+        "type": "College",
+        "title": "Solihull College and University Centre",
+        "location": "52.41833, -1.77833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "https://www.solihull.ac.uk/"
+    },
+    {
+        "id": 60311,
+        "type": "College",
+        "title": "South & City College Birmingham",
+        "location": "52.44833, -1.88833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "https://www.sccb.ac.uk/"
+    },
+    {
+        "id": 60312,
+        "type": "College",
+        "title": "South Essex College of Further and Higher Education",
+        "location": "51.54333, 0.70833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "https://www.southessex.ac.uk/"
+    },
+    {
+        "id": 60313,
+        "type": "College",
+        "title": "South Gloucestershire and Stroud College",
+        "location": "51.53833, -2.52833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "https://www.sgscol.ac.uk/"
+    },
+    {
+        "id": 60314,
+        "type": "College",
+        "title": "South Hampshire College Group",
+        "location": "50.85333, -0.97833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "https://www.shcg.ac.uk/"
+    },
+    {
+        "id": 60315,
+        "type": "College",
+        "title": "South Thames Colleges Group",
+        "location": "51.44833, -0.17833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "https://stcg.ac.uk/"
+    },
+    {
+        "id": 60316,
+        "type": "College",
+        "title": "Sparsholt College",
+        "location": "51.08833, -1.36833",
+        "country": "UK",
+        "subjects": [
+            "Agricultural Sciences"
+        ],
+        "website": "https://www.sparsholt.ac.uk/"
+    },
+    {
+        "id": 60317,
+        "type": "College",
+        "title": "St Helens College",
+        "location": "53.44833, -2.73833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "https://www.sthelens.ac.uk/"
+    },
+    {
+        "id": 60318,
+        "type": "College",
+        "title": "St Mellitus College Trust",
+        "location": "51.48833, -0.19833",
+        "country": "UK",
+        "subjects": [
+            "Education"
+        ],
+        "website": "https://www.stmellitus.ac.uk/"
+    },
+    {
+        "id": 60319,
+        "type": "College",
+        "title": "Stratford College London",
+        "location": "51.54333, 0.00500",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Management"
+        ],
+        "website": "https://www.sclondon.ac/"
+    },
+    {
+        "id": 60320,
+        "type": "College",
+        "title": "Sysco Business Skills Academy",
+        "location": "53.40833, -2.98833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Management"
+        ],
+        "website": "https://www.sysco.uk.com/"
+    },
+    {
+        "id": 60321,
+        "type": "College",
+        "title": "Tameside College",
+        "location": "53.48833, -2.09833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "https://www.tameside.ac.uk/"
+    },
+    {
+        "id": 60322,
+        "type": "College",
+        "title": "Telford College",
+        "location": "52.69833, -2.50833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "https://www.telfordcollege.ac.uk/"
+    },
+    {
+        "id": 60323,
+        "type": "College",
+        "title": "Trafford and Stockport College Group",
+        "location": "53.38833, -2.16833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "https://tscg.ac.uk/"
+    },
+    {
+        "id": 60324,
+        "type": "College",
+        "title": "Trinity College (Bristol)",
+        "location": "51.46833, -2.60833",
+        "country": "UK",
+        "subjects": [
+            "Education"
+        ],
+        "website": "https://www.trinitycollegebristol.ac.uk/"
+    },
+    {
+        "id": 60325,
+        "type": "College",
+        "title": "Truro and Penwith College",
+        "location": "50.25833, -5.05833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "http://www.truro-penwith.ac.uk/"
+    },
+    {
+        "id": 60326,
+        "type": "College",
+        "title": "Tyne Coast College",
+        "location": "54.99833, -1.41833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "http://www.stc.ac.uk"
+    },
+    {
+        "id": 60327,
+        "type": "College",
+        "title": "UCK (The London College)",
+        "location": "51.51333, -0.12833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Management"
+        ],
+        "website": "https://www.tlc.ac.uk/"
+    },
+    {
+        "id": 60328,
+        "type": "College",
+        "title": "Unified Seevic Palmer’s College",
+        "location": "51.54333, 0.55833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "https://www.uspcollege.ac.uk/"
+    },
+    {
+        "id": 60329,
+        "type": "College",
+        "title": "United Colleges Group",
+        "location": "51.55333, -0.22833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "https://www.ucg.ac.uk/"
+    },
+    {
+        "id": 60330,
+        "type": "College",
+        "title": "University Centre Peterborough",
+        "location": "52.57833, -0.24833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Management"
+        ],
+        "website": "https://www.ucp.ac.uk/"
+    },
+    {
+        "id": 60331,
+        "type": "College",
+        "title": "University Centre Quayside",
+        "location": "54.96833, -1.59833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Management"
+        ],
+        "website": "https://www.ucq.ac.uk/"
+    },
+    {
+        "id": 60332,
+        "type": "College",
+        "title": "University Centre Somerset College Group",
+        "location": "51.01833, -3.10833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Management"
+        ],
+        "website": "https://www.somerset.ac.uk/"
+    },
+    {
+        "id": 60333,
+        "type": "College",
+        "title": "Walsall College",
+        "location": "52.58333, -1.98833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "https://www.walsallcollege.ac.uk/"
+    },
+    {
+        "id": 60334,
+        "type": "College",
+        "title": "Warrington & Vale Royal College",
+        "location": "53.38833, -2.58333",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "https://wvr.ac.uk/"
+    },
+    {
+        "id": 60335,
+        "type": "College",
+        "title": "West Herts College",
+        "location": "51.65833, -0.39833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "https://www.westherts.ac.uk/"
+    },
+    {
+        "id": 60336,
+        "type": "College",
+        "title": "West Thames College",
+        "location": "51.47833, -0.34833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "https://www.west-thames.ac.uk/"
+    },
+    {
+        "id": 60337,
+        "type": "College",
+        "title": "Westminster Theological Centre",
+        "location": "51.89417, -2.07833",
+        "country": "UK",
+        "subjects": [
+            "Education"
+        ],
+        "website": "https://wtctheology.org.uk/"
+    },
+    {
+        "id": 60338,
+        "type": "College",
+        "title": "Weston College of Further and Higher Education",
+        "location": "51.34833, -2.97833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "https://www.weston.ac.uk/"
+    },
+    {
+        "id": 60339,
+        "type": "College",
+        "title": "Weymouth and Kingston Maurward College",
+        "location": "50.60833, -2.45833",
+        "country": "UK",
+        "subjects": [
+            "Agricultural Sciences",
+            "Business Administration",
+            "Management"
+        ],
+        "website": "https://www.weymouth.ac.uk/"
+    },
+    {
+        "id": 60340,
+        "type": "College",
+        "title": "Wigan and Leigh College",
+        "location": "53.54833, -2.63333",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "https://www.wigan-leigh.ac.uk/"
+    },
+    {
+        "id": 60341,
+        "type": "College",
+        "title": "Wiltshire College and University Centre",
+        "location": "51.31833, -2.20833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "https://www.wiltshire.ac.uk/"
+    },
+    {
+        "id": 60342,
+        "type": "College",
+        "title": "Windsor Forest Colleges Group",
+        "location": "51.48333, -0.60833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "https://www.windsor-forest.ac.uk/"
+    },
+    {
+        "id": 60343,
+        "type": "College",
+        "title": "Wirral Metropolitan College",
+        "location": "53.38833, -3.01833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "https://www.wmc.ac.uk/"
+    },
+    {
+        "id": 60344,
+        "type": "College",
+        "title": "Yeovil College",
+        "location": "50.94833, -2.63833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "http://www.yeovil.ac.uk/"
+    },
+    {
+        "id": 60345,
+        "type": "College",
+        "title": "York College",
+        "location": "53.94833, -1.08833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "https://www.yorkcollege.ac.uk/"
+    },
+    {
+        "id": 60346,
+        "type": "College",
+        "title": "Asanté Academy of Chinese Medicine",
+        "location": "51.56333, -0.10833",
+        "country": "UK",
+        "subjects": [
+            "Clinical Medicine"
+        ],
+        "website": "http://www.asante-academy.com/"
+    },
+    {
+        "id": 60347,
+        "type": "College",
+        "title": "Birmingham Christian College",
+        "location": "52.44833, -1.88833",
+        "country": "UK",
+        "subjects": [
+            "Education"
+        ],
+        "website": "https://www.birminghamchristiancollege.org.uk/"
+    },
+    {
+        "id": 60348,
+        "type": "College",
+        "title": "Brighton Institute of Modern Music",
+        "location": "50.82833, -0.13833",
+        "country": "UK",
+        "subjects": [
+            "Communication"
+        ],
+        "website": "https://www.bimm.ac.uk/"
+    },
+    {
+        "id": 60349,
+        "type": "College",
+        "title": "Bristol Old Vic Theatre School",
+        "location": "51.45833, -2.60333",
+        "country": "UK",
+        "subjects": [
+            "Communication"
+        ],
+        "website": "http://www.oldvic.ac.uk/"
+    },
+    {
+        "id": 60350,
+        "type": "College",
+        "title": "British College of Osteopathic Medicine",
+        "location": "51.50333, -0.17833",
+        "country": "UK",
+        "subjects": [
+            "Clinical Medicine"
+        ],
+        "website": "https://www.bcom.ac.uk/"
+    },
+    {
+        "id": 60351,
+        "type": "College",
+        "title": "British Institute of Technology, England",
+        "location": "51.51833, -0.12833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "https://www.bite.ac.uk/"
+    },
+    {
+        "id": 60352,
+        "type": "College",
+        "title": "Chaucer College",
+        "location": "51.27833, 1.08833",
+        "country": "UK",
+        "subjects": [
+            "Communication"
+        ],
+        "website": "https://www.chaucercollege.co.uk/"
+    },
+    {
+        "id": 60353,
+        "type": "College",
+        "title": "City College Brighton & Hove",
+        "location": "50.82833, -0.13833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "https://www.gbmc.ac.uk/"
+    },
+    {
+        "id": 60354,
+        "type": "College",
+        "title": "College of the Resurrection",
+        "location": "53.66833, -1.68833",
+        "country": "UK",
+        "subjects": [
+            "Education"
+        ],
+        "website": "https://www.mirfield.org.uk/college-of-the-resurrection/"
+    },
+    {
+        "id": 60355,
+        "type": "College",
+        "title": "Crawley College",
+        "location": "51.11333, -0.18833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "https://www.crawley.ac.uk/"
+    },
+    {
+        "id": 60356,
+        "type": "College",
+        "title": "Duchy College",
+        "location": "50.48833, -4.43833",
+        "country": "UK",
+        "subjects": [
+            "Agricultural Sciences",
+            "Environmental Science & Engineering"
+        ],
+        "website": "https://www.duchy.ac.uk/"
+    },
+    {
+        "id": 60357,
+        "type": "College",
+        "title": "English National Ballet School",
+        "location": "51.48833, -0.16833",
+        "country": "UK",
+        "subjects": [
+            "Communication"
+        ],
+        "website": "https://www.enbschool.org.uk/"
+    },
+    {
+        "id": 60358,
+        "type": "College",
+        "title": "European School of Osteopathy",
+        "location": "51.26833, 0.46833",
+        "country": "UK",
+        "subjects": [
+            "Clinical Medicine"
+        ],
+        "website": "https://www.eso.ac.uk/"
+    },
+    {
+        "id": 60359,
+        "type": "College",
+        "title": "Grimsby Institute of Further & Higher Education",
+        "location": "53.56333, -0.07833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "https://grimsby.ac.uk/"
+    },
+    {
+        "id": 60360,
+        "type": "College",
+        "title": "Hertford Regional College",
+        "location": "51.79833, -0.07833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "https://www.hrc.ac.uk/"
+    },
+    {
+        "id": 60361,
+        "type": "College",
+        "title": "Isle of Wight College",
+        "location": "50.70833, -1.29833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "https://www.iwcollege.ac.uk/"
+    },
+    {
+        "id": 60362,
+        "type": "College",
+        "title": "Leeds Professional College",
+        "location": "53.80333, -1.54833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Management"
+        ],
+        "website": "https://www.leedsprofessionalcollege.ac.uk/"
+    },
+    {
+        "id": 60363,
+        "type": "College",
+        "title": "London Academy of Management Sciences",
+        "location": "51.54333, 0.00500",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Management"
+        ],
+        "website": "https://www.lams.ac.uk/"
+    },
+    {
+        "id": 60364,
+        "type": "College",
+        "title": "London School of Business and Finance",
+        "location": "51.51333, -0.12833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Economics",
+            "Finance",
+            "Management"
+        ],
+        "website": "http://www.lsbf.org.uk"
+    },
+    {
+        "id": 60365,
+        "type": "College",
+        "title": "London South East Colleges",
+        "location": "51.40833, 0.01833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "http://www.lsec.ac.uk/"
+    },
+    {
+        "id": 60366,
+        "type": "College",
+        "title": "Mont Rose College",
+        "location": "51.55833, 0.08833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Management"
+        ],
+        "website": "https://mrcollege.ac.uk/"
+    },
+    {
+        "id": 60367,
+        "type": "College",
+        "title": "Northbrook College",
+        "location": "50.81833, -0.37833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Communication",
+            "Management"
+        ],
+        "website": "http://www.northbrook.ac.uk"
+    },
+    {
+        "id": 60368,
+        "type": "College",
+        "title": "Northern School of Contemporary Dance",
+        "location": "53.81833, -1.54833",
+        "country": "UK",
+        "subjects": [
+            "Communication"
+        ],
+        "website": "https://www.nscd.ac.uk/"
+    },
+    {
+        "id": 60369,
+        "type": "College",
+        "title": "Redcar & Cleveland College",
+        "location": "54.61833, -1.06833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "https://www.cleveland.ac.uk/"
+    },
+    {
+        "id": 60370,
+        "type": "College",
+        "title": "SAE Institute",
+        "location": "51.48833, -0.11833",
+        "country": "UK",
+        "subjects": [
+            "Communication",
+            "Computer Science & Engineering"
+        ],
+        "website": "https://www.sae.edu/gbr/"
+    },
+    {
+        "id": 60371,
+        "type": "College",
+        "title": "Selby College",
+        "location": "53.77833, -1.06833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "https://www.selby.ac.uk/"
+    },
+    {
+        "id": 60372,
+        "type": "College",
+        "title": "Sotheby's Institute of Art",
+        "location": "51.51333, -0.14833",
+        "country": "UK",
+        "subjects": [
+            "Communication"
+        ],
+        "website": "https://www.sothebysinstitute.com/"
+    },
+    {
+        "id": 60373,
+        "type": "College",
+        "title": "South West College",
+        "location": "54.34833, -7.63833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "https://www.swc.ac.uk/"
+    },
+    {
+        "id": 60374,
+        "type": "College",
+        "title": "Southern Regional College",
+        "location": "54.34833, -6.34833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "https://www.src.ac.uk/"
+    },
+    {
+        "id": 60375,
+        "type": "College",
+        "title": "Stockport College",
+        "location": "53.40833, -2.15833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "https://stockport.ac.uk/"
+    },
+    {
+        "id": 60376,
+        "type": "College",
+        "title": "University Campus Doncaster",
+        "location": "53.52333, -1.13833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Education",
+            "Management"
+        ],
+        "website": "https://www.ucdon.ac.uk/"
+    },
+    {
+        "id": 60377,
+        "type": "College",
+        "title": "Wakefield College",
+        "location": "53.68833, -1.49833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "https://www.wakefield.ac.uk/"
+    },
+    {
+        "id": 60378,
+        "type": "College",
+        "title": "Waltham International College",
+        "location": "51.58333, -0.01833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Management"
+        ],
+        "website": "https://www.waltham.ac.uk/"
+    },
+    {
+        "id": 60379,
+        "type": "College",
+        "title": "Westminster Kingsway College",
+        "location": "51.52333, -0.12833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Food Science & Technology",
+            "Hospitality & Tourism Management",
+            "Management"
+        ],
+        "website": "https://www.westking.ac.uk/"
+    },
+    {
+        "id": 60380,
+        "type": "College",
+        "title": "Belfast Metropolitan College",
+        "location": "54.59333, -5.93333",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "https://www.belfastmet.ac.uk/"
+    },
+    {
+        "id": 60381,
+        "type": "College",
+        "title": "Glasgow School of Art",
+        "location": "55.86333, -4.26833",
+        "country": "UK",
+        "subjects": [
+            "Communication"
+        ],
+        "website": "https://www.gsa.ac.uk/"
+    },
+    {
+        "id": 60382,
+        "type": "College",
+        "title": "City of Glasgow College",
+        "location": "55.86111, -4.24333",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management",
+            "Marine/Ocean Engineering"
+        ],
+        "website": "http://www.cityofglasgowcollege.ac.uk"
+    },
+    {
+        "id": 60383,
+        "type": "College",
+        "title": "Coleg Llandrillo Cymru",
+        "location": "53.28833, -3.73833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "https://www.gllm.ac.uk/"
+    },
+    {
+        "id": 60384,
+        "type": "College",
+        "title": "Coleg y Cymoedd",
+        "location": "51.65833, -3.23833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "http://www.cymoedd.ac.uk/"
+    },
+    {
+        "id": 60385,
+        "type": "College",
+        "title": "Gower College Swansea",
+        "location": "51.62833, -3.98833",
+        "country": "UK",
+        "subjects": [
+            "Business Administration",
+            "Computer Science & Engineering",
+            "Management"
+        ],
+        "website": "http://www.gcs.ac.uk/"
+    }
+]
