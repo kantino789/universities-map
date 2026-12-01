@@ -19,6 +19,8 @@
   "rateApp": "Avaliar o aplicativo",
   "errorOccurred": "Ocorreu um erro",
   "filterOptions": "Opções de filtro",
+  "filterArea": "Área",
+  "filterCategory": "Categoria",
   "packageWorld": "Mundo",
   "packageFrance": "França",
   "packageGermany": "Alemanha",

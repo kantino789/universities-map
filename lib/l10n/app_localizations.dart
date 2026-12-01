@@ -217,6 +217,18 @@ abstract class AppLocalizations {
   /// **'Filter Options'**
   String get filterOptions;
 
+  /// No description provided for @filterArea.
+  ///
+  /// In en, this message translates to:
+  /// **'Area'**
+  String get filterArea;
+
+  /// No description provided for @filterCategory.
+  ///
+  /// In en, this message translates to:
+  /// **'Category'**
+  String get filterCategory;
+
   /// Worldwide university dataset option in the package selector
   ///
   /// In en, this message translates to:

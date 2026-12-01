@@ -68,6 +68,12 @@ class AppLocalizationsIt extends AppLocalizations {
   String get filterOptions => 'Opzioni di filtro';
 
   @override
+  String get filterArea => 'Area';
+
+  @override
+  String get filterCategory => 'Categoria';
+
+  @override
   String get packageWorld => 'Mondo';
 
   @override

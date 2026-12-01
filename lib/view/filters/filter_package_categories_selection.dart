@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:property_change_notifier/property_change_notifier.dart';
+import 'package:universities_map/l10n/app_localizations.dart';
 import 'package:universities_map/model/editor.dart';
 import 'package:universities_map/model/universities_package_enum.dart';
 
@@ -46,18 +47,27 @@ class _FilterPackageCategoriesSelection
   @override
   Widget build(BuildContext context) {
     return categories.length > 1
-        ? DropdownButton<String>(
-            value: editor.selectedPackageCategory,
-            items: categories
-                .map((c) => DropdownMenuItem<String>(value: c, child: Text(c)))
-                .toList(),
-            onChanged: (value) {
-              if (value != null) {
-                setState(() {
-                  editor.selectedPackageCategory = value;
-                });
-              }
-            },
+        ? Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              Text(AppLocalizations.of(context)!.filterCategory),
+              DropdownButton<String>(
+                value: editor.selectedPackageCategory,
+                items: categories
+                    .map(
+                      (c) => DropdownMenuItem<String>(value: c, child: Text(c)),
+                    )
+                    .toList(),
+                onChanged: (value) {
+                  if (value != null) {
+                    setState(() {
+                      editor.selectedPackageCategory = value;
+                    });
+                  }
+                },
+              ),
+            ],
           )
         : const SizedBox.shrink();
   }

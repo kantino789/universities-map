@@ -23,6 +23,8 @@
   "rateApp": "Rate the app",
   "errorOccurred": "An error occurred",
   "filterOptions": "Filter Options",
+  "filterArea": "Area",
+  "filterCategory": "Category",
   "packageWorld": "World",
   "@packageWorld": {
     "description": "Worldwide university dataset option in the package selector"

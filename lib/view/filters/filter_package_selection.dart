@@ -31,16 +31,6 @@ class _FilterPackageSelectionState extends State<FilterPackageSelection> {
         ),
       ),
     ];
-    if (loadUKData) {
-      packages.add(
-        DropdownMenuItem(
-          value: 6,
-          child: Builder(
-            builder: (context) => Text(AppLocalizations.of(context)!.packageUK),
-          ),
-        ),
-      );
-    }
     if (loadFrenchData) {
       packages.add(
         DropdownMenuItem(
@@ -74,6 +64,18 @@ class _FilterPackageSelectionState extends State<FilterPackageSelection> {
         ),
       );
     }
+
+    if (loadPortugueseData) {
+      packages.add(
+        DropdownMenuItem(
+          value: 5,
+          child: Builder(
+            builder: (context) =>
+                Text(AppLocalizations.of(context)!.packagePortugal),
+          ),
+        ),
+      );
+    }
     if (loadSpanishData) {
       packages.add(
         DropdownMenuItem(
@@ -85,13 +87,12 @@ class _FilterPackageSelectionState extends State<FilterPackageSelection> {
         ),
       );
     }
-    if (loadPortugueseData) {
+    if (loadUKData) {
       packages.add(
         DropdownMenuItem(
-          value: 5,
+          value: 6,
           child: Builder(
-            builder: (context) =>
-                Text(AppLocalizations.of(context)!.packagePortugal),
+            builder: (context) => Text(AppLocalizations.of(context)!.packageUK),
           ),
         ),
       );
@@ -106,17 +107,24 @@ class _FilterPackageSelectionState extends State<FilterPackageSelection> {
       listen: false,
     )!.value;
     return _packages.length > 1
-        ? DropdownButton<int>(
-            value: editor.selectedPackage.index,
-            items: _packages,
-            onChanged: (value) {
-              if (value != null) {
-                final newPackage = UniversitiesPackage.values[value];
-                setState(() {
-                  editor.selectedPackage = newPackage;
-                });
-              }
-            },
+        ? Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              Text(AppLocalizations.of(context)!.filterArea),
+              DropdownButton<int>(
+                value: editor.selectedPackage.index,
+                items: _packages,
+                onChanged: (value) {
+                  if (value != null) {
+                    final newPackage = UniversitiesPackage.values[value];
+                    setState(() {
+                      editor.selectedPackage = newPackage;
+                    });
+                  }
+                },
+              ),
+            ],
           )
         : const SizedBox.shrink();
   }

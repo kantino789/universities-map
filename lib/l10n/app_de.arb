@@ -19,6 +19,8 @@
   "rateApp": "App bewerten",
   "errorOccurred": "Ein Fehler ist aufgetreten",
   "filterOptions": "Filteroptionen",
+  "filterArea": "Region",
+  "filterCategory": "Kategorie",
   "packageWorld": "Welt",
   "packageFrance": "Frankreich",
   "packageGermany": "Deutschland",
