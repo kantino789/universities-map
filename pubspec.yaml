@@ -16,7 +16,7 @@ publish_to: 'none' # Remove this line if you wish to publish to pub.dev
 # https://developer.apple.com/library/archive/documentation/General/Reference/InfoPlistKeyReference/Articles/CoreFoundationKeys.html
 # In Windows, build-name is used as the major, minor, and patch parts
 # of the product and file versions while build-number is used as the build suffix.
-version: 1.0.0+10
+version: 1.0.0+14
 
 environment:
   sdk: ^3.13.5
@@ -53,6 +53,7 @@ dependencies:
   flutter_launcher_icons: ^0.14.4
   in_app_purchase: ^3.3.1
   collection: ^1.19.1
+  http: ^1.6.0
 
 dev_dependencies:
   flutter_test:
@@ -76,6 +77,9 @@ flutter_launcher_icons:
   android: true
   ios: true
   image_path: "assets/ic_launcher.png"
+  adaptive_icon_background: "assets/adaptive_icon_background.png"
+  adaptive_icon_foreground: "assets/adaptive_icon_foreground.png"
+  adaptive_icon_foreground_inset: 16
   min_sdk_android: 21 # android min sdk min:16, default 21
   web:
     generate: false
@@ -102,6 +106,7 @@ flutter:
     - assets/spanish_universities.json
     - assets/portuguese_universities.json
     - assets/uk_universities.json
+    - assets/icons_calendar.png
 
   # An image asset can refer to one or more resolution-specific "variants", see
   # https://flutter.dev/to/resolution-aware-images
