@@ -45,7 +45,7 @@ class _PoiDetailsState extends State<PoiDetails> {
     )!.value;
     return SafeArea(
       child: Padding(
-        padding: const EdgeInsets.all(24),
+        padding: const EdgeInsets.fromLTRB(24, 48, 24, 24),
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           spacing: 12,

@@ -9,7 +9,7 @@ class AppLocalizationsDe extends AppLocalizations {
   AppLocalizationsDe([String locale = 'de']) : super(locale);
 
   @override
-  String get appTitle => 'Universitätskarte';
+  String get appTitle => 'UniversiMap';
 
   @override
   String get mapTab => 'Karte';

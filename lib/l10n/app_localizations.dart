@@ -106,7 +106,7 @@ abstract class AppLocalizations {
   /// No description provided for @appTitle.
   ///
   /// In en, this message translates to:
-  /// **'Universities Map'**
+  /// **'UniversiMap'**
   String get appTitle;
 
   /// No description provided for @mapTab.
