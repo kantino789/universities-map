@@ -35,7 +35,7 @@ class NoteWidget extends StatelessWidget {
       context,
       listen: false,
     )!.value;
-    final poi = editor.getPoiById(note.poiId);
+    final poi = editor.getPoiWithNotesById(note.poiId);
 
     return poi != null
         ? Card(

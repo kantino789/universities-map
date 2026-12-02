@@ -2,20 +2,21 @@ import 'package:flutter/material.dart';
 import 'package:universities_map/l10n/app_localizations.dart';
 import 'package:property_change_notifier/property_change_notifier.dart';
 import 'package:universities_map/model/editor.dart';
+import 'package:universities_map/model/poi.dart';
 import 'package:universities_map/model/poi_note.dart';
 import 'package:universities_map/view/activity_page/poi_note_widget.dart';
 
 class PoiNotesList extends StatefulWidget {
-  const PoiNotesList({super.key, required this.poiId});
+  const PoiNotesList({super.key, required this.poi});
 
-  final String poiId;
+  final Poi poi;
 
   @override
   State<PoiNotesList> createState() => _PoiNotesListState();
 }
 
 class _PoiNotesListState extends State<PoiNotesList> {
-  String get poiId => widget.poiId;
+  Poi get poi => widget.poi;
   final TextEditingController _noteController = TextEditingController();
 
   @override
@@ -30,7 +31,7 @@ class _PoiNotesListState extends State<PoiNotesList> {
       context,
       properties: [Editor.poiNotesChanged],
     )!.value;
-    final notes = editor.getPoiNotesForId(poiId).toList();
+    final notes = editor.getPoiNotesForId(poi.id).toList();
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       mainAxisSize: MainAxisSize.min,
@@ -59,12 +60,12 @@ class _PoiNotesListState extends State<PoiNotesList> {
                 : () async {
                     final noteText = _noteController.text.trim();
                     final newNote = PoiNote(
-                      poiId: poiId,
+                      poiId: poi.id,
                       id: DateTime.now().millisecondsSinceEpoch.toString(),
                       note: noteText,
                       createdAt: DateTime.now(),
                     );
-                    await editor.addNotes(newNote);
+                    await editor.addNotes(newNote, poi);
                     _noteController.clear();
                     setState(() {});
                     FocusManager.instance.primaryFocus?.unfocus();

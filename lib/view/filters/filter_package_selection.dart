@@ -1,10 +1,10 @@
 import 'package:flag/flag_widget.dart';
 import 'package:flutter/material.dart';
 import 'package:property_change_notifier/property_change_notifier.dart';
-import 'package:universities_map/config.dart';
 import 'package:universities_map/l10n/app_localizations.dart';
 import 'package:universities_map/model/editor.dart';
 import 'package:universities_map/model/universities_package_enum.dart';
+import 'package:universities_map/purchase/purchase.dart';
 
 class FilterPackageSelection extends StatefulWidget {
   const FilterPackageSelection({super.key});
@@ -37,7 +37,7 @@ class _FilterPackageSelectionState extends State<FilterPackageSelection> {
         ),
       ),
     ];
-    if (loadFrenchData) {
+    if (hasUserPurchasedAllInOnePack() || hasUserPurchasedFrancePack()) {
       packages.add(
         DropdownMenuItem(
           value: 1,
@@ -53,7 +53,7 @@ class _FilterPackageSelectionState extends State<FilterPackageSelection> {
         ),
       );
     }
-    if (loadGermanData) {
+    if (hasUserPurchasedAllInOnePack() || hasUserPurchasedGermanPack()) {
       packages.add(
         DropdownMenuItem(
           value: 2,
@@ -69,7 +69,7 @@ class _FilterPackageSelectionState extends State<FilterPackageSelection> {
         ),
       );
     }
-    if (loadItalianData) {
+    if (hasUserPurchasedAllInOnePack() || hasUserPurchasedItalyPack()) {
       packages.add(
         DropdownMenuItem(
           value: 3,
@@ -86,7 +86,8 @@ class _FilterPackageSelectionState extends State<FilterPackageSelection> {
       );
     }
 
-    if (loadPortugueseData) {
+    if (hasUserPurchasedAllInOnePack() ||
+        hasUserPurchasedPortugalAndSpainPack()) {
       packages.add(
         DropdownMenuItem(
           value: 5,
@@ -102,7 +103,8 @@ class _FilterPackageSelectionState extends State<FilterPackageSelection> {
         ),
       );
     }
-    if (loadSpanishData) {
+    if (hasUserPurchasedAllInOnePack() ||
+        hasUserPurchasedPortugalAndSpainPack()) {
       packages.add(
         DropdownMenuItem(
           value: 4,
@@ -118,7 +120,7 @@ class _FilterPackageSelectionState extends State<FilterPackageSelection> {
         ),
       );
     }
-    if (loadUKData) {
+    if (hasUserPurchasedAllInOnePack() || hasUserPurchasedUKPack()) {
       packages.add(
         DropdownMenuItem(
           value: 6,
@@ -152,9 +154,10 @@ class _FilterPackageSelectionState extends State<FilterPackageSelection> {
               DropdownButton<int>(
                 value: editor.selectedPackage.index,
                 items: _packages,
-                onChanged: (value) {
+                onChanged: (value) async {
                   if (value != null) {
                     final newPackage = UniversitiesPackage.values[value];
+                    await editor.loadDataPackage(newPackage);
                     setState(() {
                       editor.selectedPackage = newPackage;
                     });

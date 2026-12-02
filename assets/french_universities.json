@@ -534,7 +534,7 @@
     },
     {
         "id": 10038,
-        "type": "École d'ingénieurs",
+        "type": "Université",
         "title": "Université des Antilles",
         "location": "16.23070, -61.53320",
         "country": "FR",
@@ -988,7 +988,7 @@
     },
     {
         "id": 10068,
-        "type": "École d'ingénieurs",
+        "type": "Université",
         "title": "Université de Perpignan",
         "location": "42.70470, 2.89310",
         "country": "FR",
@@ -1921,7 +1921,7 @@
     },
     {
         "id": 10136,
-        "type": "École d'ingénieurs",
+        "type": "Université",
         "title": "Université de Strasbourg",
         "location": "48.58390, 7.74550",
         "country": "FR",

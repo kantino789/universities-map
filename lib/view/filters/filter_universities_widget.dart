@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
+import 'package:universities_map/purchase/purchase.dart';
 import 'package:universities_map/view/filters/filter_package_categories_selection.dart';
 import 'package:universities_map/view/filters/filter_package_selection.dart';
-import 'package:universities_map/config.dart';
 import 'package:universities_map/l10n/app_localizations.dart';
 import 'package:universities_map/model/subjects_groups_maps.dart';
 import 'package:universities_map/view/filters/filter_section.dart';
@@ -23,12 +23,7 @@ class FilterUniversitiesWidget extends StatelessWidget {
         mainAxisSize: MainAxisSize.min,
         spacing: 16,
         children: [
-          if (loadFrenchData ||
-              loadGermanData ||
-              loadItalianData ||
-              loadSpanishData ||
-              loadPortugueseData ||
-              loadUKData) ...[
+          if (hasUserPurchasedAnyPack()) ...[
             FilterPackageSelection(),
             FilterPackageCategoriesSelection(),
           ],

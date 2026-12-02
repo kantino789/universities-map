@@ -7,6 +7,7 @@ import 'package:universities_map/app_info.dart';
 import 'package:universities_map/config.dart' show config;
 import 'package:universities_map/data/data_provider_factory.dart';
 import 'package:universities_map/l10n/app_localizations.dart';
+import 'package:universities_map/purchase/purchase.dart';
 import 'package:universities_map/shared_preferences.dart';
 import 'package:universities_map/translations.dart';
 import 'package:universities_map/view/pages/main_page.dart';
@@ -15,7 +16,6 @@ import 'package:universities_map/view/settings_page/view_settings.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
-  await initGoogleMobileAds();
   SharedPreferences sharedPreferences = await SharedPreferences.getInstance();
   sharedPreferencesInstance = SharedPreferencesInstance(sharedPreferences);
   if (sharedPreferences.getBool(
@@ -24,6 +24,7 @@ Future<void> main() async {
       null) {
     sharedPreferencesInstance.setSettingsToDefault();
   }
+  await Future.wait([initializePurchases(), initGoogleMobileAds()]);
   viewSettings = ViewSettings(sharedPreferencesInstance);
   viewSettings.addListener(
     sharedPreferencesInstance.onViewSettingsChangedNotifications,

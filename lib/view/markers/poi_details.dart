@@ -143,7 +143,7 @@ class _PoiDetailsState extends State<PoiDetails> {
                       ),
                     ],
                     SizedBox(height: 12),
-                    PoiNotesList(poiId: poi.id),
+                    PoiNotesList(poi: poi),
                   ],
                 ),
               ),
