@@ -50,7 +50,7 @@ class _SettingsPage extends State<SettingsPage> {
                       ),
                     ],
                   ),
-                  Flex(direction: Axis.vertical, children: [ShoppingTab()]),
+                  ShoppingTab(),
                   AboutSettingsTabWidget(),
                 ],
               ),
