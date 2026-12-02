@@ -6,20 +6,20 @@ import 'package:flutter/foundation.dart';
 import 'package:in_app_purchase/in_app_purchase.dart';
 import 'package:universities_map/shared_preferences.dart';
 
-const String _francePackID = "france_pack";
-const String _germanPackID = "german_pack";
-const String _portugalAndSpainPackID = "portugal_and_spain_pack";
-const String _italyPackID = "italy_pack";
-const String _ukPackID = "uk_pack";
-const String _allInOnePackID = "all_in_one_pack";
+const String francePackID = "france_pack";
+const String germanPackID = "german_pack";
+const String portugalAndSpainPackID = "portugal_and_spain_pack";
+const String italyPackID = "italy_pack";
+const String ukPackID = "uk_pack";
+const String allInOnePackID = "all_in_one_pack";
 
 const Set<String> _productIds = {
-  _francePackID,
-  _germanPackID,
-  _portugalAndSpainPackID,
-  _italyPackID,
-  _ukPackID,
-  _allInOnePackID,
+  francePackID,
+  germanPackID,
+  portugalAndSpainPackID,
+  italyPackID,
+  ukPackID,
+  allInOnePackID,
 };
 
 // Instantiates inAppPurchase
@@ -34,35 +34,34 @@ bool _isStoreAvailable = false;
 bool get isStoreAvailable => _isStoreAvailable;
 
 bool hasUserPurchasedAllInOnePack() {
-  return true; // sharedPreferencesInstance.sharedPreferences.getBool(_allInOnePackID) ??
-  // false;
+  return sharedPreferencesInstance.sharedPreferences.getBool(allInOnePackID) ??
+      false;
 }
 
 bool hasUserPurchasedFrancePack() {
-  return sharedPreferencesInstance.sharedPreferences.getBool(_francePackID) ??
+  return sharedPreferencesInstance.sharedPreferences.getBool(francePackID) ??
       false;
 }
 
 bool hasUserPurchasedGermanPack() {
-  return sharedPreferencesInstance.sharedPreferences.getBool(_germanPackID) ??
+  return sharedPreferencesInstance.sharedPreferences.getBool(germanPackID) ??
       false;
 }
 
 bool hasUserPurchasedPortugalAndSpainPack() {
   return sharedPreferencesInstance.sharedPreferences.getBool(
-        _portugalAndSpainPackID,
+        portugalAndSpainPackID,
       ) ??
       false;
 }
 
 bool hasUserPurchasedItalyPack() {
-  return sharedPreferencesInstance.sharedPreferences.getBool(_italyPackID) ??
+  return sharedPreferencesInstance.sharedPreferences.getBool(italyPackID) ??
       false;
 }
 
 bool hasUserPurchasedUKPack() {
-  return sharedPreferencesInstance.sharedPreferences.getBool(_ukPackID) ??
-      false;
+  return sharedPreferencesInstance.sharedPreferences.getBool(ukPackID) ?? false;
 }
 
 bool hasUserPurchasedAnyPack() {

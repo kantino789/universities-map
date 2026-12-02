@@ -7,6 +7,7 @@
   "settingsTab": "Settings",
   "generalTab": "General",
   "aboutTab": "About",
+  "shopTab": "Shop",
   "darkMode": "Dark mode",
   "use24Hours": "24 hours time format",
   "monthBeforeDay": "Display month before day",

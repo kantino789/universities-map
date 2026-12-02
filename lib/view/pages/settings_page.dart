@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:universities_map/l10n/app_localizations.dart';
 import 'package:universities_map/view/settings_page/about_settings_tab_widget.dart';
+import 'package:universities_map/view/settings_page/shopping_tab.dart';
 import 'package:universities_map/view/settings_page/switchs_settings_tab_widget.dart';
 import 'package:universities_map/view/settings_page/view_settings.dart';
 
@@ -17,17 +18,20 @@ class _SettingsPage extends State<SettingsPage> {
     return Padding(
       padding: const EdgeInsets.symmetric(horizontal: 4),
       child: DefaultTabController(
-        length: 2,
+        length: 3,
         child: Column(
           mainAxisSize: MainAxisSize.min,
           children: [
-            //const AdBannerWidget(),
             TabBar(
               labelColor: Theme.of(context).iconTheme.color,
               tabs: [
                 Tab(
                   text: AppLocalizations.of(context)!.generalTab,
                   icon: const Icon(Icons.toggle_on),
+                ),
+                Tab(
+                  text: AppLocalizations.of(context)!.shopTab,
+                  icon: const Icon(Icons.shopping_cart),
                 ),
                 Tab(
                   text: AppLocalizations.of(context)!.aboutTab,
@@ -46,6 +50,7 @@ class _SettingsPage extends State<SettingsPage> {
                       ),
                     ],
                   ),
+                  Flex(direction: Axis.vertical, children: [ShoppingTab()]),
                   AboutSettingsTabWidget(),
                 ],
               ),

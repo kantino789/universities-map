@@ -30,6 +30,9 @@ class AppLocalizationsIt extends AppLocalizations {
   String get aboutTab => 'Informazioni';
 
   @override
+  String get shopTab => 'Negozio';
+
+  @override
   String get darkMode => 'Modalità scura';
 
   @override

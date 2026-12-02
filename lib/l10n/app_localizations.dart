@@ -145,6 +145,12 @@ abstract class AppLocalizations {
   /// **'About'**
   String get aboutTab;
 
+  /// No description provided for @shopTab.
+  ///
+  /// In en, this message translates to:
+  /// **'Shop'**
+  String get shopTab;
+
   /// No description provided for @darkMode.
   ///
   /// In en, this message translates to:

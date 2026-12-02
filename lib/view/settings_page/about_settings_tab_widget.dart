@@ -5,6 +5,7 @@ import 'package:universities_map/app_info.dart';
 import 'package:universities_map/model/editor.dart';
 import 'package:universities_map/l10n/app_localizations.dart';
 import 'package:universities_map/view/helpers/snackbar_helper.dart';
+import 'package:universities_map/view/settings_page/promo_app_card.dart';
 import 'package:universities_map/view/settings_page/view_settings.dart';
 import 'package:url_launcher/url_launcher.dart';
 
@@ -130,61 +131,26 @@ class AboutSettingsTabWidget extends StatelessWidget {
                   color: Theme.of(context).colorScheme.onSurfaceVariant,
                 ),
               ),
-              _PromoAppCard(
+              PromoAppCard(
                 name: AppLocalizations.of(context)!.iconsCalendarName,
                 description: AppLocalizations.of(context)!
                     .iconsCalendarDescription,
-                iconAsset: "assets/icons_calendar.png",
-                url: Uri.parse(
-                  'https://play.google.com/store/apps/details?id=com.quentin.calendar.icons&hl=$language',
+                leading: Image.asset(
+                  "assets/icons_calendar.png",
+                  width: 72,
+                  height: 72,
+                ),
+                onClick: () => launchUrl(
+                  Uri.parse(
+                    'https://play.google.com/store/apps/details?id=com.quentin.calendar.icons&hl=$language',
+                  ),
+                  mode: LaunchMode.externalApplication,
                 ),
               ),
             ],
           ),
         ),
       ],
-    );
-  }
-}
-
-class _PromoAppCard extends StatelessWidget {
-  const _PromoAppCard({
-    required this.name,
-    required this.description,
-    required this.iconAsset,
-    required this.url,
-  });
-
-  final String name;
-  final String description;
-  final String iconAsset;
-  final Uri url;
-
-  @override
-  Widget build(BuildContext context) {
-    final colorScheme = Theme.of(context).colorScheme;
-    final borderRadius = BorderRadius.circular(16);
-    return Card(
-      elevation: 0,
-      clipBehavior: Clip.antiAlias,
-      color: colorScheme.surfaceContainerLow,
-      margin: EdgeInsets.zero,
-      shape: RoundedRectangleBorder(
-        borderRadius: borderRadius,
-        side: BorderSide(color: colorScheme.outlineVariant),
-      ),
-      child: ListTile(
-        contentPadding: const EdgeInsets.all(12),
-        title: Text(name, style: const TextStyle(fontWeight: FontWeight.w600)),
-        subtitle: Text(
-          description,
-          maxLines: 2,
-          overflow: TextOverflow.ellipsis,
-        ),
-        leading: Image.asset(iconAsset, width: 72, height: 72),
-        trailing: const Icon(Icons.chevron_right),
-        onTap: () => launchUrl(url, mode: LaunchMode.externalApplication),
-      ),
     );
   }
 }
