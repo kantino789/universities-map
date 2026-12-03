@@ -44,8 +44,8 @@ class ShoppingTab extends StatelessWidget {
           ),
           SizedBox(height: _spacing),
           PromoAppCard(
-            name: 'Portugal and Spain Pack',
-            description: 'All the universities in Portugal and Spain.',
+            name: 'Spain and Portugal Pack',
+            description: 'All the universities in Spain and Portugal.',
             leading: Column(
               children: [
                 Flag.fromString('es', width: 24, height: 24),
