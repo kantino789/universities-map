@@ -17,7 +17,10 @@ class ShoppingTab extends StatelessWidget {
       child: Column(
         children: [
           Text(AppLocalizations.of(context)!.shopIntro),
-          Text(AppLocalizations.of(context)!.shopPacksInFilters),
+          Text(
+            AppLocalizations.of(context)!.shopPacksInFilters,
+            textAlign: TextAlign.center,
+          ),
           SizedBox(height: _spacing),
           Expanded(
             child: ListView(
