@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
 import 'package:package_info_plus/package_info_plus.dart';
 import 'package:property_change_notifier/property_change_notifier.dart';
@@ -24,7 +26,8 @@ Future<void> main() async {
       null) {
     sharedPreferencesInstance.setSettingsToDefault();
   }
-  await Future.wait([initializePurchases(), initGoogleMobileAds()]);
+  unawaited(initGoogleMobileAds());
+  await initializePurchases();
   viewSettings = ViewSettings(sharedPreferencesInstance);
   viewSettings.addListener(
     sharedPreferencesInstance.onViewSettingsChangedNotifications,

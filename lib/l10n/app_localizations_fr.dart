@@ -362,4 +362,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get packUK => 'Pack Royaume-Uni';
+
+  @override
+  String get privacySettings => 'Paramètres de confidentialité';
 }

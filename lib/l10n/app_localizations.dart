@@ -804,6 +804,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'UK Pack'**
   String get packUK;
+
+  /// No description provided for @privacySettings.
+  ///
+  /// In en, this message translates to:
+  /// **'Privacy settings'**
+  String get privacySettings;
 }
 
 class _AppLocalizationsDelegate extends LocalizationsDelegate<AppLocalizations> {

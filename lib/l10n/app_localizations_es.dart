@@ -362,4 +362,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get packUK => 'Paquete Reino Unido';
+
+  @override
+  String get privacySettings => 'Ajustes de privacidad';
 }
