@@ -18,84 +18,87 @@ class ShoppingTab extends StatelessWidget {
         children: [
           Text(AppLocalizations.of(context)!.shopIntro),
           Text(AppLocalizations.of(context)!.shopPacksInFilters),
-          ListView(
-            shrinkWrap: true,
-            children: [
-              PromoAppCard(
-                name: AppLocalizations.of(context)!.packAllInOne,
-                description: AppLocalizations.of(context)!
-                    .shopAllInOneDescription,
-                leading: Flag.fromString(
-                  'un',
-                  width: _flagSize,
-                  height: _flagSize,
+          SizedBox(height: _spacing),
+          Expanded(
+            child: ListView(
+              shrinkWrap: true,
+              children: [
+                PromoAppCard(
+                  name: AppLocalizations.of(context)!.packAllInOne,
+                  description: AppLocalizations.of(context)!
+                      .shopAllInOneDescription,
+                  leading: Flag.fromString(
+                    'un',
+                    width: _flagSize,
+                    height: _flagSize,
+                  ),
+                  onClick: () async {
+                    await buyProduct(allInOnePackID);
+                  },
                 ),
-                onClick: () async {
-                  await buyProduct(allInOnePackID);
-                },
-              ),
-              SizedBox(height: _spacing),
-              PromoAppCard(
-                name: AppLocalizations.of(context)!.packFrance,
-                leading: Flag.fromString(
-                  'fr',
-                  width: _flagSize,
-                  height: _flagSize,
+                SizedBox(height: _spacing),
+                PromoAppCard(
+                  name: AppLocalizations.of(context)!.packFrance,
+                  leading: Flag.fromString(
+                    'fr',
+                    width: _flagSize,
+                    height: _flagSize,
+                  ),
+                  onClick: () async {
+                    await buyProduct(francePackID);
+                  },
                 ),
-                onClick: () async {
-                  await buyProduct(francePackID);
-                },
-              ),
-              SizedBox(height: _spacing),
-              PromoAppCard(
-                name: AppLocalizations.of(context)!.packGermany,
-                leading: Flag.fromString(
-                  'de',
-                  width: _flagSize,
-                  height: _flagSize,
+                SizedBox(height: _spacing),
+                PromoAppCard(
+                  name: AppLocalizations.of(context)!.packGermany,
+                  leading: Flag.fromString(
+                    'de',
+                    width: _flagSize,
+                    height: _flagSize,
+                  ),
+                  onClick: () async {
+                    await buyProduct(germanPackID);
+                  },
                 ),
-                onClick: () async {
-                  await buyProduct(germanPackID);
-                },
-              ),
-              SizedBox(height: _spacing),
-              PromoAppCard(
-                name: AppLocalizations.of(context)!.packSpainPortugal,
-                leading: Column(
-                  children: [
-                    Flag.fromString('es', width: 24, height: 24),
-                    Flag.fromString('pt', width: 24, height: 24),
-                  ],
+                SizedBox(height: _spacing),
+                PromoAppCard(
+                  name: AppLocalizations.of(context)!.packSpainPortugal,
+                  leading: Column(
+                    children: [
+                      Flag.fromString('es', width: 24, height: 24),
+                      Flag.fromString('pt', width: 24, height: 24),
+                    ],
+                  ),
+                  onClick: () async {
+                    await buyProduct(portugalAndSpainPackID);
+                  },
                 ),
-                onClick: () async {
-                  await buyProduct(portugalAndSpainPackID);
-                },
-              ),
-              SizedBox(height: _spacing),
-              PromoAppCard(
-                name: AppLocalizations.of(context)!.packItaly,
-                leading: Flag.fromString(
-                  'it',
-                  width: _flagSize,
-                  height: _flagSize,
+                SizedBox(height: _spacing),
+                PromoAppCard(
+                  name: AppLocalizations.of(context)!.packItaly,
+                  leading: Flag.fromString(
+                    'it',
+                    width: _flagSize,
+                    height: _flagSize,
+                  ),
+                  onClick: () async {
+                    await buyProduct(italyPackID);
+                  },
                 ),
-                onClick: () async {
-                  await buyProduct(italyPackID);
-                },
-              ),
-              SizedBox(height: _spacing),
-              PromoAppCard(
-                name: AppLocalizations.of(context)!.packUK,
-                leading: Flag.fromString(
-                  'gb',
-                  width: _flagSize,
-                  height: _flagSize,
+                SizedBox(height: _spacing),
+                PromoAppCard(
+                  name: AppLocalizations.of(context)!.packUK,
+                  leading: Flag.fromString(
+                    'gb',
+                    width: _flagSize,
+                    height: _flagSize,
+                  ),
+                  onClick: () async {
+                    await buyProduct(ukPackID);
+                  },
                 ),
-                onClick: () async {
-                  await buyProduct(ukPackID);
-                },
-              ),
-            ],
+              ],
+            ),
           ),
         ],
       ),
