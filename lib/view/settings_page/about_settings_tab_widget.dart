@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:in_app_review/in_app_review.dart';
 import 'package:property_change_notifier/property_change_notifier.dart';
+import 'package:universities_map/ad_helper.dart';
 import 'package:universities_map/app_info.dart';
 import 'package:universities_map/model/editor.dart';
 import 'package:universities_map/l10n/app_localizations.dart';
@@ -112,6 +113,16 @@ class AboutSettingsTabWidget extends StatelessWidget {
               }
             }
           },
+        ),
+        FutureBuilder<bool>(
+          future: isPrivacyOptionsRequired(),
+          builder: (context, snapshot) => snapshot.data == true
+              ? ListTile(
+                  title: Text(AppLocalizations.of(context)!.privacySettings),
+                  leading: const Icon(Icons.privacy_tip_outlined),
+                  onTap: showPrivacyOptionsForm,
+                )
+              : const SizedBox.shrink(),
         ),
         ListTile(
           title: Text(AppLocalizations.of(context)!.resetApplication),

@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'dart:io';
 
 import 'package:flutter/foundation.dart';
@@ -29,9 +30,77 @@ String get bannerAdUnitId {
   }
 }
 
-Future<InitializationStatus?> initGoogleMobileAds() async {
+/// True once consent allows ad requests and the Mobile Ads SDK is initialized.
+final ValueNotifier<bool> canRequestAdsNotifier = ValueNotifier(false);
+
+bool _mobileAdsInitialized = false;
+
+/// Gathers user consent (UMP) and initializes the Mobile Ads SDK once
+/// consent allows ad requests. Does not need to be awaited: listen to
+/// [canRequestAdsNotifier] instead.
+Future<void> initGoogleMobileAds() async {
   if (kIsWeb) {
-    return null;
+    return;
   }
-  return MobileAds.instance.initialize();
+
+  final completer = Completer<void>();
+  final params = ConsentRequestParameters(
+    // Debug only, remove before release.
+    // consentDebugSettings: ConsentDebugSettings(
+    //   debugGeography: DebugGeography.debugGeographyEea,
+    //   testIdentifiers: ['YOUR-HASHED-DEVICE-ID'],
+    // ),
+  );
+
+  ConsentInformation.instance.requestConsentInfoUpdate(
+    params,
+    () async {
+      await ConsentForm.loadAndShowConsentFormIfRequired((formError) async {
+        if (formError != null) {
+          debugPrint('${formError.errorCode}: ${formError.message}');
+        }
+        await _initializeMobileAdsIfAllowed();
+        if (!completer.isCompleted) completer.complete();
+      });
+    },
+    (FormError error) async {
+      debugPrint('${error.errorCode}: ${error.message}');
+      // The SDK falls back on the consent status of the previous session.
+      await _initializeMobileAdsIfAllowed();
+      if (!completer.isCompleted) completer.complete();
+    },
+  );
+
+  // Consent gathered in a previous session may already allow ad requests.
+  await _initializeMobileAdsIfAllowed();
+  return completer.future;
+}
+
+Future<void> _initializeMobileAdsIfAllowed() async {
+  if (_mobileAdsInitialized) {
+    return;
+  }
+  if (!await ConsentInformation.instance.canRequestAds()) {
+    return;
+  }
+  _mobileAdsInitialized = true;
+  await MobileAds.instance.initialize();
+  canRequestAdsNotifier.value = true;
+}
+
+Future<bool> isPrivacyOptionsRequired() async {
+  if (kIsWeb) {
+    return false;
+  }
+  return await ConsentInformation.instance
+          .getPrivacyOptionsRequirementStatus() ==
+      PrivacyOptionsRequirementStatus.required;
+}
+
+void showPrivacyOptionsForm() {
+  ConsentForm.showPrivacyOptionsForm((formError) {
+    if (formError != null) {
+      debugPrint('${formError.errorCode}: ${formError.message}');
+    }
+  });
 }

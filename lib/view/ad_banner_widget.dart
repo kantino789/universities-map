@@ -12,7 +12,7 @@ class AdBannerWidget extends StatefulWidget {
 }
 
 class _AdBannerWidget extends State<AdBannerWidget> {
-  late BannerAd? bannerAd;
+  BannerAd? bannerAd;
 
   bool isBannerAdReady = false;
 
@@ -20,35 +20,43 @@ class _AdBannerWidget extends State<AdBannerWidget> {
   void initState() {
     super.initState();
     if (kIsWeb) {
-      bannerAd = null;
+      return;
+    }
+    canRequestAdsNotifier.addListener(_loadBannerIfAllowed);
+    _loadBannerIfAllowed();
+  }
+
+  void _loadBannerIfAllowed() {
+    if (bannerAd != null || !canRequestAdsNotifier.value) {
       return;
     }
     String adUnitId = bannerAdUnitId;
-    if (adUnitId.isNotEmpty) {
-      bannerAd = BannerAd(
-        adUnitId: adUnitId,
-        request: const AdRequest(),
-        size: AdSize.banner,
-        listener: BannerAdListener(
-          onAdLoaded: (_) {
-            setState(() {
-              isBannerAdReady = true;
-            });
-          },
-          onAdFailedToLoad: (ad, err) {
-            isBannerAdReady = false;
-            ad.dispose();
-          },
-        ),
-      );
-      bannerAd?.load();
-    } else {
-      bannerAd = null;
+    if (adUnitId.isEmpty) {
+      return;
     }
+    bannerAd = BannerAd(
+      adUnitId: adUnitId,
+      request: const AdRequest(),
+      size: AdSize.banner,
+      listener: BannerAdListener(
+        onAdLoaded: (_) {
+          if (!mounted) return;
+          setState(() {
+            isBannerAdReady = true;
+          });
+        },
+        onAdFailedToLoad: (ad, err) {
+          isBannerAdReady = false;
+          ad.dispose();
+        },
+      ),
+    );
+    bannerAd!.load();
   }
 
   @override
   void dispose() {
+    canRequestAdsNotifier.removeListener(_loadBannerIfAllowed);
     bannerAd?.dispose();
     super.dispose();
   }
