@@ -332,4 +332,34 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get subjectStatistics => 'Statistik';
+
+  @override
+  String get shopIntro => 'Erhalte zusätzliche Universitäten mit unseren Paketen!';
+
+  @override
+  String get shopPacksInFilters => 'Nach dem Kauf sind die Pakete in den Filteroptionen verfügbar.';
+
+  @override
+  String get shopAllInOnePurchased => 'Du hast das Alles-in-einem-Paket bereits gekauft. Du hast Zugriff auf alle Pakete und erhältst neue Pakete automatisch.';
+
+  @override
+  String get shopAllInOneDescription => 'Alle folgenden Pakete in einem.';
+
+  @override
+  String get packAllInOne => 'Alles-in-einem-Paket';
+
+  @override
+  String get packFrance => 'Frankreich-Paket';
+
+  @override
+  String get packGermany => 'Deutschland-Paket';
+
+  @override
+  String get packSpainPortugal => 'Spanien-und-Portugal-Paket';
+
+  @override
+  String get packItaly => 'Italien-Paket';
+
+  @override
+  String get packUK => 'UK-Paket';
 }

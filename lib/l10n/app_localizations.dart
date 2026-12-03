@@ -744,6 +744,66 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Statistics'**
   String get subjectStatistics;
+
+  /// No description provided for @shopIntro.
+  ///
+  /// In en, this message translates to:
+  /// **'Get extra universities with our packs!'**
+  String get shopIntro;
+
+  /// No description provided for @shopPacksInFilters.
+  ///
+  /// In en, this message translates to:
+  /// **'Once purchased, the packs are available in the filtering options.'**
+  String get shopPacksInFilters;
+
+  /// No description provided for @shopAllInOnePurchased.
+  ///
+  /// In en, this message translates to:
+  /// **'You have already purchased the All in One Pack. You have access to all the packs and will get any new pack automatically.'**
+  String get shopAllInOnePurchased;
+
+  /// No description provided for @shopAllInOneDescription.
+  ///
+  /// In en, this message translates to:
+  /// **'All the following packs in one.'**
+  String get shopAllInOneDescription;
+
+  /// No description provided for @packAllInOne.
+  ///
+  /// In en, this message translates to:
+  /// **'All in One Pack'**
+  String get packAllInOne;
+
+  /// No description provided for @packFrance.
+  ///
+  /// In en, this message translates to:
+  /// **'France Pack'**
+  String get packFrance;
+
+  /// No description provided for @packGermany.
+  ///
+  /// In en, this message translates to:
+  /// **'Germany Pack'**
+  String get packGermany;
+
+  /// No description provided for @packSpainPortugal.
+  ///
+  /// In en, this message translates to:
+  /// **'Spain and Portugal Pack'**
+  String get packSpainPortugal;
+
+  /// No description provided for @packItaly.
+  ///
+  /// In en, this message translates to:
+  /// **'Italy Pack'**
+  String get packItaly;
+
+  /// No description provided for @packUK.
+  ///
+  /// In en, this message translates to:
+  /// **'UK Pack'**
+  String get packUK;
 }
 
 class _AppLocalizationsDelegate extends LocalizationsDelegate<AppLocalizations> {

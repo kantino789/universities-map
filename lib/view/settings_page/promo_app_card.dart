@@ -4,13 +4,13 @@ class PromoAppCard extends StatelessWidget {
   const PromoAppCard({
     super.key,
     required this.name,
-    required this.description,
+    this.description,
     this.leading,
     this.onClick,
   });
 
   final String name;
-  final String description;
+  final String? description;
   final Widget? leading;
   final VoidCallback? onClick;
 
@@ -30,11 +30,9 @@ class PromoAppCard extends StatelessWidget {
       child: ListTile(
         contentPadding: const EdgeInsets.all(12),
         title: Text(name, style: const TextStyle(fontWeight: FontWeight.w600)),
-        subtitle: Text(
-          description,
-          maxLines: 2,
-          overflow: TextOverflow.ellipsis,
-        ),
+        subtitle: description != null
+            ? Text(description!, maxLines: 2, overflow: TextOverflow.ellipsis)
+            : null,
         leading: leading,
         trailing: const Icon(Icons.chevron_right),
         onTap: onClick,

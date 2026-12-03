@@ -106,5 +106,15 @@
   "subjectPsychology": "Psychologie",
   "subjectPublicAdministration": "Öffentliche Verwaltung",
   "subjectSociology": "Soziologie",
-  "subjectStatistics": "Statistik"
+  "subjectStatistics": "Statistik",
+  "shopIntro": "Erhalte zusätzliche Universitäten mit unseren Paketen!",
+  "shopPacksInFilters": "Nach dem Kauf sind die Pakete in den Filteroptionen verfügbar.",
+  "shopAllInOnePurchased": "Du hast das Alles-in-einem-Paket bereits gekauft. Du hast Zugriff auf alle Pakete und erhältst neue Pakete automatisch.",
+  "shopAllInOneDescription": "Alle folgenden Pakete in einem.",
+  "packAllInOne": "Alles-in-einem-Paket",
+  "packFrance": "Frankreich-Paket",
+  "packGermany": "Deutschland-Paket",
+  "packSpainPortugal": "Spanien-und-Portugal-Paket",
+  "packItaly": "Italien-Paket",
+  "packUK": "UK-Paket"
 }
